@@ -11,9 +11,10 @@ export function parseTutorReply(raw:string):TutorReply{
  return {kind:v.kind as TutorReply['kind'],reply:text(v.reply,6000),corrections,next:text(v.next,1200),criteria};
 }
 export async function teacherSession(voice:boolean,context:TutorContext,callbacks:{onMessage:(raw:string,source:'ai'|'user')=>void;onDisconnect:()=>void;onError:()=>void}){
+ if(voice&&!navigator.mediaDevices?.getUserMedia)throw Error('Микрофон доступен на HTTPS и в браузерах с поддержкой записи звука.');
  const r=await fetch('/api/tutor/session',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({voice})});const value=await r.json();if(!r.ok)throw Error(value.error??'Учитель пока недоступен.');
  const {Conversation}=await import('@elevenlabs/client');
- return Conversation.startSession({signedUrl:value.signedUrl,mode:voice?'voice':'text',connectionType:'websocket',dynamicVariables:{style:context.style,mode:context.mode.slice(0,80),variant:context.variant.slice(0,80),goal:context.goal.slice(0,200),context:context.context.slice(0,14000)},onMessage:m=>callbacks.onMessage(m.message,m.source),onDisconnect:callbacks.onDisconnect,onError:callbacks.onError});
+ return Conversation.startSession({signedUrl:value.signedUrl,textOnly:!voice,onConversationCreated:conversation=>{if(voice)conversation.setMicMuted(true)},connectionType:'websocket',dynamicVariables:{style:context.style,mode:context.mode.slice(0,80),variant:context.variant.slice(0,80),goal:context.goal.slice(0,200),context:context.context.slice(0,14000)},onMessage:m=>callbacks.onMessage(m.message,m.source),onDisconnect:callbacks.onDisconnect,onError:callbacks.onError});
 }
 export async function askTeacher(prompt:string,context:TutorContext,signal?:AbortSignal):Promise<TutorReply>{
  let session:Awaited<ReturnType<typeof Conversation.startSession>>|null=null;

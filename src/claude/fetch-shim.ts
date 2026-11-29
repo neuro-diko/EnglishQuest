@@ -12,7 +12,7 @@ window.fetch = async (input: RequestInfo | URL, init?: RequestInit) => {
   const [sample, tts] = await Promise.all([getSample(), getTts()]);
   switch (path) {
     case '/api/audio/status': return json({connected: !!tts, conversations: !!sample, model: 'claude'});
-    case '/api/tutor/status': return json({text: !!sample, voice: !!sample});
+    case '/api/tutor/status': return json({text: !!sample, voice: false});
     case '/api/audio/voices': return tts ? json({voices: CLAUDE_VOICES}) : json({error: 'Голос Claude здесь недоступен. Выбери голос браузера.'}, 503);
     case '/api/tutor/session': {
       if (!sample) return json({error: 'ИИ-учитель доступен, когда сайт открыт в Claude.'}, 503);
