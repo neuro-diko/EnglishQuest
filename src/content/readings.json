@@ -1,0 +1,482 @@
+[
+  {
+    "id": "r1",
+    "title": "A quieter morning",
+    "topic": "present",
+    "text": "Emma used to start every morning by checking messages on her phone. She often stayed in bed for twenty minutes and then rushed to work without breakfast. Last month, she decided to try a different routine. Now she leaves her phone in the kitchen at night and puts a book beside her bed. When the alarm rings, she gets up, opens the curtains and drinks a glass of water. Then she makes breakfast and sits near the window. Her breakfast is simple: yoghurt, fruit and a piece of toast. She does not check her messages until she has finished eating. At first, the change felt strange. Emma worried that she might miss something important. After a week, however, she noticed that she felt calmer on the way to work. She still has busy days, but her mornings are no longer a race. This week, she is also trying to walk to the office twice instead of taking the bus. She knows that small changes are easier to keep than a completely new lifestyle.",
+    "questions": [
+      {
+        "id": "r1-q",
+        "topic": "present",
+        "type": "reading",
+        "prompt": "What does Emma do before checking her phone?",
+        "answer": [
+          "She has breakfast."
+        ],
+        "options": [
+          "She has breakfast.",
+          "She reads messages.",
+          "The text does not say."
+        ],
+        "text": "Emma used to start every morning by checking messages on her phone. She often stayed in bed for twenty minutes and then rushed to work without breakfast. Last month, she decided to try a different routine. Now she leaves her phone in the kitchen at night and puts a book beside her bed. When the alarm rings, she gets up, opens the curtains and drinks a glass of water. Then she makes breakfast and sits near the window. Her breakfast is simple: yoghurt, fruit and a piece of toast. She does not check her messages until she has finished eating. At first, the change felt strange. Emma worried that she might miss something important. After a week, however, she noticed that she felt calmer on the way to work. She still has busy days, but her mornings are no longer a race. This week, she is also trying to walk to the office twice instead of taking the bus. She knows that small changes are easier to keep than a completely new lifestyle.",
+        "explanation": "Найди в тексте подтверждение: She has breakfast."
+      },
+      {
+        "id": "r1-inference",
+        "topic": "present",
+        "type": "reading",
+        "prompt": "What is the main lesson of Emma's experience?",
+        "answer": [
+          "Small routines can make mornings calmer."
+        ],
+        "options": [
+          "A new routine must change everything at once.",
+          "Small routines can make mornings calmer.",
+          "There is no information about this."
+        ],
+        "text": "Emma used to start every morning by checking messages on her phone. She often stayed in bed for twenty minutes and then rushed to work without breakfast. Last month, she decided to try a different routine. Now she leaves her phone in the kitchen at night and puts a book beside her bed. When the alarm rings, she gets up, opens the curtains and drinks a glass of water. Then she makes breakfast and sits near the window. Her breakfast is simple: yoghurt, fruit and a piece of toast. She does not check her messages until she has finished eating. At first, the change felt strange. Emma worried that she might miss something important. After a week, however, she noticed that she felt calmer on the way to work. She still has busy days, but her mornings are no longer a race. This week, she is also trying to walk to the office twice instead of taking the bus. She knows that small changes are easier to keep than a completely new lifestyle.",
+        "explanation": "Смысл истории: Small routines can make mornings calmer."
+      }
+    ]
+  },
+  {
+    "id": "r2",
+    "title": "The wrong platform",
+    "topic": "past",
+    "text": "Last Saturday, Leo travelled to a small seaside town to visit his cousin. He bought his ticket online the night before and arrived at the station early. The information board showed platform four, so he went there and bought a coffee. While he was waiting, he listened to a podcast through his headphones. He did not hear an announcement about a platform change. When a train arrived, he noticed that its destination was different from the name on his ticket. A station worker explained that his train had left from platform two five minutes earlier. Leo felt annoyed with himself, but the worker was kind. She checked his ticket and said he could take the next train without paying again. Leo called his cousin and explained the delay. He spent the next forty minutes reading a book near the information board. This time, he kept his headphones in his bag. His cousin met him at the station, and they laughed about the mistake over lunch. Leo now checks the board twice before every journey.",
+    "questions": [
+      {
+        "id": "r2-q",
+        "topic": "past",
+        "type": "reading",
+        "prompt": "Why did Leo miss the first train?",
+        "answer": [
+          "He waited on the wrong platform."
+        ],
+        "options": [
+          "He waited on the wrong platform.",
+          "He forgot his ticket.",
+          "The text does not say."
+        ],
+        "text": "Last Saturday, Leo travelled to a small seaside town to visit his cousin. He bought his ticket online the night before and arrived at the station early. The information board showed platform four, so he went there and bought a coffee. While he was waiting, he listened to a podcast through his headphones. He did not hear an announcement about a platform change. When a train arrived, he noticed that its destination was different from the name on his ticket. A station worker explained that his train had left from platform two five minutes earlier. Leo felt annoyed with himself, but the worker was kind. She checked his ticket and said he could take the next train without paying again. Leo called his cousin and explained the delay. He spent the next forty minutes reading a book near the information board. This time, he kept his headphones in his bag. His cousin met him at the station, and they laughed about the mistake over lunch. Leo now checks the board twice before every journey.",
+        "explanation": "Найди в тексте подтверждение: He waited on the wrong platform."
+      },
+      {
+        "id": "r2-inference",
+        "topic": "past",
+        "type": "reading",
+        "prompt": "What did Leo learn from his mistake?",
+        "answer": [
+          "He should pay attention to station information."
+        ],
+        "options": [
+          "He should never travel by train again.",
+          "He should pay attention to station information.",
+          "There is no information about this."
+        ],
+        "text": "Last Saturday, Leo travelled to a small seaside town to visit his cousin. He bought his ticket online the night before and arrived at the station early. The information board showed platform four, so he went there and bought a coffee. While he was waiting, he listened to a podcast through his headphones. He did not hear an announcement about a platform change. When a train arrived, he noticed that its destination was different from the name on his ticket. A station worker explained that his train had left from platform two five minutes earlier. Leo felt annoyed with himself, but the worker was kind. She checked his ticket and said he could take the next train without paying again. Leo called his cousin and explained the delay. He spent the next forty minutes reading a book near the information board. This time, he kept his headphones in his bag. His cousin met him at the station, and they laughed about the mistake over lunch. Leo now checks the board twice before every journey.",
+        "explanation": "Смысл истории: He should pay attention to station information."
+      }
+    ]
+  },
+  {
+    "id": "r3",
+    "title": "The shared garden",
+    "topic": "future",
+    "text": "There is an empty piece of land behind Nina's building. For years, people left old furniture and rubbish there. One evening, Nina suggested turning it into a shared garden. Several neighbours liked the idea, but nobody knew where to begin. They met in the building's entrance hall and made a simple plan. Next Saturday, they are meeting at nine to clean the space. A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools. They are going to start with herbs and tomatoes because these plants do not need much space. Each family will look after one box, but everyone can share the vegetables when they are ready. Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers. Nina hopes the garden will help people get to know each other. She says the most important thing is not how many tomatoes they grow, but how often people stop to talk. If the project works, they will add flowers next spring.",
+    "questions": [
+      {
+        "id": "r3-q",
+        "topic": "future",
+        "type": "reading",
+        "prompt": "What will the neighbours grow first?",
+        "answer": [
+          "Herbs and tomatoes."
+        ],
+        "options": [
+          "Herbs and tomatoes.",
+          "Apple trees.",
+          "The text does not say."
+        ],
+        "text": "There is an empty piece of land behind Nina's building. For years, people left old furniture and rubbish there. One evening, Nina suggested turning it into a shared garden. Several neighbours liked the idea, but nobody knew where to begin. They met in the building's entrance hall and made a simple plan. Next Saturday, they are meeting at nine to clean the space. A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools. They are going to start with herbs and tomatoes because these plants do not need much space. Each family will look after one box, but everyone can share the vegetables when they are ready. Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers. Nina hopes the garden will help people get to know each other. She says the most important thing is not how many tomatoes they grow, but how often people stop to talk. If the project works, they will add flowers next spring.",
+        "explanation": "Найди в тексте подтверждение: Herbs and tomatoes."
+      },
+      {
+        "id": "r3-inference",
+        "topic": "future",
+        "type": "reading",
+        "prompt": "What matters most to Nina?",
+        "answer": [
+          "Neighbours getting to know each other."
+        ],
+        "options": [
+          "Growing more food than anyone else.",
+          "Neighbours getting to know each other.",
+          "There is no information about this."
+        ],
+        "text": "There is an empty piece of land behind Nina's building. For years, people left old furniture and rubbish there. One evening, Nina suggested turning it into a shared garden. Several neighbours liked the idea, but nobody knew where to begin. They met in the building's entrance hall and made a simple plan. Next Saturday, they are meeting at nine to clean the space. A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools. They are going to start with herbs and tomatoes because these plants do not need much space. Each family will look after one box, but everyone can share the vegetables when they are ready. Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers. Nina hopes the garden will help people get to know each other. She says the most important thing is not how many tomatoes they grow, but how often people stop to talk. If the project works, they will add flowers next spring.",
+        "explanation": "Смысл истории: Neighbours getting to know each other."
+      }
+    ]
+  },
+  {
+    "id": "r4",
+    "title": "A meal without waste",
+    "topic": "quantity",
+    "text": "Sam enjoys cooking, but he used to throw away a lot of food. He often bought ingredients for new recipes and forgot about the vegetables already in his fridge. One Sunday, he decided to change this habit. Before going to the supermarket, he checked every shelf and wrote down what he had. There were three carrots, half an onion, some rice and a little cheese. Instead of buying everything on a recipe list, he searched for a meal that used those ingredients. He made vegetable rice and saved the rest for lunch the next day. Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends. He also keeps a small box in the fridge for food that needs to be eaten soon. This does not mean he never wastes anything, but his shopping bills are lower. He has discovered that planning makes cooking easier rather than less interesting. His favourite challenge is making something delicious from whatever is already at home.",
+    "questions": [
+      {
+        "id": "r4-q",
+        "topic": "quantity",
+        "type": "reading",
+        "prompt": "What did Sam do before shopping?",
+        "answer": [
+          "He checked his kitchen."
+        ],
+        "options": [
+          "He checked his kitchen.",
+          "He ordered dinner.",
+          "The text does not say."
+        ],
+        "text": "Sam enjoys cooking, but he used to throw away a lot of food. He often bought ingredients for new recipes and forgot about the vegetables already in his fridge. One Sunday, he decided to change this habit. Before going to the supermarket, he checked every shelf and wrote down what he had. There were three carrots, half an onion, some rice and a little cheese. Instead of buying everything on a recipe list, he searched for a meal that used those ingredients. He made vegetable rice and saved the rest for lunch the next day. Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends. He also keeps a small box in the fridge for food that needs to be eaten soon. This does not mean he never wastes anything, but his shopping bills are lower. He has discovered that planning makes cooking easier rather than less interesting. His favourite challenge is making something delicious from whatever is already at home.",
+        "explanation": "Найди в тексте подтверждение: He checked his kitchen."
+      },
+      {
+        "id": "r4-inference",
+        "topic": "quantity",
+        "type": "reading",
+        "prompt": "How has planning affected Sam?",
+        "answer": [
+          "It has made cooking easier and reduced waste."
+        ],
+        "options": [
+          "It has made every meal less interesting.",
+          "It has made cooking easier and reduced waste.",
+          "There is no information about this."
+        ],
+        "text": "Sam enjoys cooking, but he used to throw away a lot of food. He often bought ingredients for new recipes and forgot about the vegetables already in his fridge. One Sunday, he decided to change this habit. Before going to the supermarket, he checked every shelf and wrote down what he had. There were three carrots, half an onion, some rice and a little cheese. Instead of buying everything on a recipe list, he searched for a meal that used those ingredients. He made vegetable rice and saved the rest for lunch the next day. Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends. He also keeps a small box in the fridge for food that needs to be eaten soon. This does not mean he never wastes anything, but his shopping bills are lower. He has discovered that planning makes cooking easier rather than less interesting. His favourite challenge is making something delicious from whatever is already at home.",
+        "explanation": "Смысл истории: It has made cooking easier and reduced waste."
+      }
+    ]
+  },
+  {
+    "id": "r5",
+    "title": "Learning to rest",
+    "topic": "modals",
+    "text": "Maya works from home as a designer. She likes her job, but recently she has been getting headaches in the afternoon. At first, she thought she needed stronger coffee. She started drinking three or four cups a day and worked through lunch to finish earlier. However, she felt even more tired by the evening. At a routine appointment, a nurse asked about her working day. Maya explained that she usually sat at her desk for several hours without moving. The nurse suggested taking regular short breaks, drinking water and looking away from the screen. Maya decided to set a quiet reminder every hour. When it rings, she stands up, stretches and walks around her flat. She also eats lunch in the kitchen instead of at her desk. After two weeks, she has fewer headaches and feels more focused. She still has deadlines, but she understands that resting is part of working well. On busy days, she reminds herself that a five-minute break will not ruin a project.",
+    "questions": [
+      {
+        "id": "r5-q",
+        "topic": "modals",
+        "type": "reading",
+        "prompt": "What advice did the nurse give Maya?",
+        "answer": [
+          "Take regular breaks."
+        ],
+        "options": [
+          "Take regular breaks.",
+          "Work later at night.",
+          "The text does not say."
+        ],
+        "text": "Maya works from home as a designer. She likes her job, but recently she has been getting headaches in the afternoon. At first, she thought she needed stronger coffee. She started drinking three or four cups a day and worked through lunch to finish earlier. However, she felt even more tired by the evening. At a routine appointment, a nurse asked about her working day. Maya explained that she usually sat at her desk for several hours without moving. The nurse suggested taking regular short breaks, drinking water and looking away from the screen. Maya decided to set a quiet reminder every hour. When it rings, she stands up, stretches and walks around her flat. She also eats lunch in the kitchen instead of at her desk. After two weeks, she has fewer headaches and feels more focused. She still has deadlines, but she understands that resting is part of working well. On busy days, she reminds herself that a five-minute break will not ruin a project.",
+        "explanation": "Найди в тексте подтверждение: Take regular breaks."
+      },
+      {
+        "id": "r5-inference",
+        "topic": "modals",
+        "type": "reading",
+        "prompt": "What has Maya discovered?",
+        "answer": [
+          "Breaks can help her work better."
+        ],
+        "options": [
+          "More coffee is always the best solution.",
+          "Breaks can help her work better.",
+          "There is no information about this."
+        ],
+        "text": "Maya works from home as a designer. She likes her job, but recently she has been getting headaches in the afternoon. At first, she thought she needed stronger coffee. She started drinking three or four cups a day and worked through lunch to finish earlier. However, she felt even more tired by the evening. At a routine appointment, a nurse asked about her working day. Maya explained that she usually sat at her desk for several hours without moving. The nurse suggested taking regular short breaks, drinking water and looking away from the screen. Maya decided to set a quiet reminder every hour. When it rings, she stands up, stretches and walks around her flat. She also eats lunch in the kitchen instead of at her desk. After two weeks, she has fewer headaches and feels more focused. She still has deadlines, but she understands that resting is part of working well. On busy days, she reminds herself that a five-minute break will not ruin a project.",
+        "explanation": "Смысл истории: Breaks can help her work better."
+      }
+    ]
+  },
+  {
+    "id": "r6",
+    "title": "The second-hand jacket",
+    "topic": "comparatives",
+    "text": "Oliver needed a warm jacket for a winter trip. He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend. The assistant showed him several other options, but they were either too short or too heavy. On his way home, he noticed a small second-hand shop. He had walked past it many times without going inside. The shop was quieter than the department store, and the owner helped him find three jackets in his size. One dark green jacket fitted perfectly. It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket. There was a small mark on one sleeve, which did not bother him. Oliver bought it and wore it throughout the trip. Later, he returned to the shop with some clothes he no longer used. He discovered that buying second-hand could save money and give useful things a longer life.",
+    "questions": [
+      {
+        "id": "r6-q",
+        "topic": "comparatives",
+        "type": "reading",
+        "prompt": "Why did Oliver choose the second-hand jacket?",
+        "answer": [
+          "It fitted well and cost less."
+        ],
+        "options": [
+          "It fitted well and cost less.",
+          "It was a famous brand.",
+          "The text does not say."
+        ],
+        "text": "Oliver needed a warm jacket for a winter trip. He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend. The assistant showed him several other options, but they were either too short or too heavy. On his way home, he noticed a small second-hand shop. He had walked past it many times without going inside. The shop was quieter than the department store, and the owner helped him find three jackets in his size. One dark green jacket fitted perfectly. It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket. There was a small mark on one sleeve, which did not bother him. Oliver bought it and wore it throughout the trip. Later, he returned to the shop with some clothes he no longer used. He discovered that buying second-hand could save money and give useful things a longer life.",
+        "explanation": "Найди в тексте подтверждение: It fitted well and cost less."
+      },
+      {
+        "id": "r6-inference",
+        "topic": "comparatives",
+        "type": "reading",
+        "prompt": "What does the story suggest about second-hand shopping?",
+        "answer": [
+          "It can save money and extend the life of useful things."
+        ],
+        "options": [
+          "It is only useful for finding famous brands.",
+          "It can save money and extend the life of useful things.",
+          "There is no information about this."
+        ],
+        "text": "Oliver needed a warm jacket for a winter trip. He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend. The assistant showed him several other options, but they were either too short or too heavy. On his way home, he noticed a small second-hand shop. He had walked past it many times without going inside. The shop was quieter than the department store, and the owner helped him find three jackets in his size. One dark green jacket fitted perfectly. It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket. There was a small mark on one sleeve, which did not bother him. Oliver bought it and wore it throughout the trip. Later, he returned to the shop with some clothes he no longer used. He discovered that buying second-hand could save money and give useful things a longer life.",
+        "explanation": "Смысл истории: It can save money and extend the life of useful things."
+      }
+    ]
+  },
+  {
+    "id": "r7",
+    "title": "The first conversation",
+    "topic": "perfect",
+    "text": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city. She could complete grammar exercises easily, yet real conversations made her nervous. One afternoon, a tourist stopped her near the museum and asked for directions. Anna almost pointed at her phone, but then she decided to try speaking. She explained that the museum entrance was around the corner and that tickets were sold inside. She forgot the word for crossing, so she described the place where people could safely walk across the road. The visitor understood and thanked her. The conversation lasted less than two minutes, but Anna felt proud for the rest of the day. She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully. Since then, she has started practising short conversations aloud at home. Her new goal is not to speak perfectly. It is to keep speaking even when she has to find another way to explain an idea.",
+    "questions": [
+      {
+        "id": "r7-q",
+        "topic": "perfect",
+        "type": "reading",
+        "prompt": "What made Anna proud?",
+        "answer": [
+          "She continued speaking despite mistakes."
+        ],
+        "options": [
+          "She continued speaking despite mistakes.",
+          "She spoke without any mistakes.",
+          "The text does not say."
+        ],
+        "text": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city. She could complete grammar exercises easily, yet real conversations made her nervous. One afternoon, a tourist stopped her near the museum and asked for directions. Anna almost pointed at her phone, but then she decided to try speaking. She explained that the museum entrance was around the corner and that tickets were sold inside. She forgot the word for crossing, so she described the place where people could safely walk across the road. The visitor understood and thanked her. The conversation lasted less than two minutes, but Anna felt proud for the rest of the day. She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully. Since then, she has started practising short conversations aloud at home. Her new goal is not to speak perfectly. It is to keep speaking even when she has to find another way to explain an idea.",
+        "explanation": "Найди в тексте подтверждение: She continued speaking despite mistakes."
+      },
+      {
+        "id": "r7-inference",
+        "topic": "perfect",
+        "type": "reading",
+        "prompt": "What is Anna's new goal?",
+        "answer": [
+          "To communicate even when she makes mistakes."
+        ],
+        "options": [
+          "To wait until her English is perfect.",
+          "To communicate even when she makes mistakes.",
+          "There is no information about this."
+        ],
+        "text": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city. She could complete grammar exercises easily, yet real conversations made her nervous. One afternoon, a tourist stopped her near the museum and asked for directions. Anna almost pointed at her phone, but then she decided to try speaking. She explained that the museum entrance was around the corner and that tickets were sold inside. She forgot the word for crossing, so she described the place where people could safely walk across the road. The visitor understood and thanked her. The conversation lasted less than two minutes, but Anna felt proud for the rest of the day. She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully. Since then, she has started practising short conversations aloud at home. Her new goal is not to speak perfectly. It is to keep speaking even when she has to find another way to explain an idea.",
+        "explanation": "Смысл истории: To communicate even when she makes mistakes."
+      }
+    ]
+  },
+  {
+    "id": "r8",
+    "title": "A weekend offline",
+    "topic": "phrasal",
+    "text": "Ben and his friends planned a weekend in a village near the mountains. They wanted a break from work, so they agreed to put away their phones except for emergencies. On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch. Usually, Ben would look it up immediately. Instead, they asked a woman working in her garden. She described two cafes and recommended the smaller one near the bridge. The friends followed her directions and found a place with homemade soup and fresh bread. While waiting for lunch, they talked to the owner about walking routes. He drew a simple map on the back of a receipt. That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook. When they turned on their phones again on Sunday, there were many messages, but nothing urgent. They decided to have another offline day together the following month.",
+    "questions": [
+      {
+        "id": "r8-q",
+        "topic": "phrasal",
+        "type": "reading",
+        "prompt": "How did the friends find the cafe?",
+        "answer": [
+          "They asked a local person."
+        ],
+        "options": [
+          "They asked a local person.",
+          "They used a map app.",
+          "The text does not say."
+        ],
+        "text": "Ben and his friends planned a weekend in a village near the mountains. They wanted a break from work, so they agreed to put away their phones except for emergencies. On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch. Usually, Ben would look it up immediately. Instead, they asked a woman working in her garden. She described two cafes and recommended the smaller one near the bridge. The friends followed her directions and found a place with homemade soup and fresh bread. While waiting for lunch, they talked to the owner about walking routes. He drew a simple map on the back of a receipt. That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook. When they turned on their phones again on Sunday, there were many messages, but nothing urgent. They decided to have another offline day together the following month.",
+        "explanation": "Найди в тексте подтверждение: They asked a local person."
+      },
+      {
+        "id": "r8-inference",
+        "topic": "phrasal",
+        "type": "reading",
+        "prompt": "What did the offline weekend help the friends do?",
+        "answer": [
+          "Talk to local people and discover a new path."
+        ],
+        "options": [
+          "Avoid talking to anyone outside their group.",
+          "Talk to local people and discover a new path.",
+          "There is no information about this."
+        ],
+        "text": "Ben and his friends planned a weekend in a village near the mountains. They wanted a break from work, so they agreed to put away their phones except for emergencies. On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch. Usually, Ben would look it up immediately. Instead, they asked a woman working in her garden. She described two cafes and recommended the smaller one near the bridge. The friends followed her directions and found a place with homemade soup and fresh bread. While waiting for lunch, they talked to the owner about walking routes. He drew a simple map on the back of a receipt. That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook. When they turned on their phones again on Sunday, there were many messages, but nothing urgent. They decided to have another offline day together the following month.",
+        "explanation": "Смысл истории: Talk to local people and discover a new path."
+      }
+    ]
+  },
+  {
+    "id": "r9",
+    "title": "A useful mistake",
+    "topic": "gerund",
+    "text": "Daniel wanted to learn enough Spanish to visit his partner's family. He downloaded several apps and bought a thick grammar book. For the first week, he studied for two hours every evening. By the second week, he was tired and began to avoid studying altogether. He felt disappointed because he thought he was simply bad at languages. A friend asked him to describe his routine and suggested making it smaller. Daniel decided to practise for fifteen minutes after breakfast instead. He wrote five useful phrases in a notebook and used them aloud during the day. He also stopped trying to remember every new word he met. Instead, he chose words he could use in real conversations about food, family and travel. After a month, he could introduce himself and ask simple questions more confidently. He still used his grammar book, but only when he needed an explanation. Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "questions": [
+      {
+        "id": "r9-q",
+        "topic": "gerund",
+        "type": "reading",
+        "prompt": "How did Daniel change his learning method?",
+        "answer": [
+          "He practised a little every day."
+        ],
+        "options": [
+          "He practised a little every day.",
+          "He memorised everything once a week.",
+          "The text does not say."
+        ],
+        "text": "Daniel wanted to learn enough Spanish to visit his partner's family. He downloaded several apps and bought a thick grammar book. For the first week, he studied for two hours every evening. By the second week, he was tired and began to avoid studying altogether. He felt disappointed because he thought he was simply bad at languages. A friend asked him to describe his routine and suggested making it smaller. Daniel decided to practise for fifteen minutes after breakfast instead. He wrote five useful phrases in a notebook and used them aloud during the day. He also stopped trying to remember every new word he met. Instead, he chose words he could use in real conversations about food, family and travel. After a month, he could introduce himself and ask simple questions more confidently. He still used his grammar book, but only when he needed an explanation. Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+        "explanation": "Найди в тексте подтверждение: He practised a little every day."
+      },
+      {
+        "id": "r9-inference",
+        "topic": "gerund",
+        "type": "reading",
+        "prompt": "What made Daniel's new routine better?",
+        "answer": [
+          "It was smaller and easier to continue."
+        ],
+        "options": [
+          "It required studying for several hours a day.",
+          "It was smaller and easier to continue.",
+          "There is no information about this."
+        ],
+        "text": "Daniel wanted to learn enough Spanish to visit his partner's family. He downloaded several apps and bought a thick grammar book. For the first week, he studied for two hours every evening. By the second week, he was tired and began to avoid studying altogether. He felt disappointed because he thought he was simply bad at languages. A friend asked him to describe his routine and suggested making it smaller. Daniel decided to practise for fifteen minutes after breakfast instead. He wrote five useful phrases in a notebook and used them aloud during the day. He also stopped trying to remember every new word he met. Instead, he chose words he could use in real conversations about food, family and travel. After a month, he could introduce himself and ask simple questions more confidently. He still used his grammar book, but only when he needed an explanation. Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+        "explanation": "Смысл истории: It was smaller and easier to continue."
+      }
+    ]
+  },
+  {
+    "id": "r10",
+    "title": "The library repair club",
+    "topic": "passive",
+    "text": "A new repair club is held at the town library once a month. Visitors bring small broken objects such as lamps, bags and wooden toys. They are welcomed by volunteers who know how to repair different materials. The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment. Last month, twelve objects were repaired, including a child's favourite toy train. The most important rule is that owners must stay and help. They are shown how the repair is done so that they can learn a useful skill. Tools are provided, but people sometimes need to buy replacement parts. The club was started by two neighbours who were worried about waste. Now it is also a place where different generations meet. Older volunteers share practical knowledge, while younger visitors help people find instructions online. The library manager says the club has brought in people who had never visited before. Everyone leaves with either a repaired object or a better understanding of how it works.",
+    "questions": [
+      {
+        "id": "r10-q",
+        "topic": "passive",
+        "type": "reading",
+        "prompt": "Who repairs the objects at the club?",
+        "answer": [
+          "Visitors with help from volunteers."
+        ],
+        "options": [
+          "Visitors with help from volunteers.",
+          "Only professional shop workers.",
+          "The text does not say."
+        ],
+        "text": "A new repair club is held at the town library once a month. Visitors bring small broken objects such as lamps, bags and wooden toys. They are welcomed by volunteers who know how to repair different materials. The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment. Last month, twelve objects were repaired, including a child's favourite toy train. The most important rule is that owners must stay and help. They are shown how the repair is done so that they can learn a useful skill. Tools are provided, but people sometimes need to buy replacement parts. The club was started by two neighbours who were worried about waste. Now it is also a place where different generations meet. Older volunteers share practical knowledge, while younger visitors help people find instructions online. The library manager says the club has brought in people who had never visited before. Everyone leaves with either a repaired object or a better understanding of how it works.",
+        "explanation": "Найди в тексте подтверждение: Visitors with help from volunteers."
+      },
+      {
+        "id": "r10-inference",
+        "topic": "passive",
+        "type": "reading",
+        "prompt": "Why must owners stay during repairs?",
+        "answer": [
+          "So they can help and learn a useful skill."
+        ],
+        "options": [
+          "So volunteers do not have to talk to them.",
+          "So they can help and learn a useful skill.",
+          "There is no information about this."
+        ],
+        "text": "A new repair club is held at the town library once a month. Visitors bring small broken objects such as lamps, bags and wooden toys. They are welcomed by volunteers who know how to repair different materials. The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment. Last month, twelve objects were repaired, including a child's favourite toy train. The most important rule is that owners must stay and help. They are shown how the repair is done so that they can learn a useful skill. Tools are provided, but people sometimes need to buy replacement parts. The club was started by two neighbours who were worried about waste. Now it is also a place where different generations meet. Older volunteers share practical knowledge, while younger visitors help people find instructions online. The library manager says the club has brought in people who had never visited before. Everyone leaves with either a repaired object or a better understanding of how it works.",
+        "explanation": "Смысл истории: So they can help and learn a useful skill."
+      }
+    ]
+  },
+  {
+    "id": "r11",
+    "title": "A cleaner river",
+    "topic": "first-conditional",
+    "text": "Every spring, a group of residents cleans the path beside the river. This year, the organisers want to do more than collect rubbish. They have asked volunteers to record what they find and where they find it. If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins. If they find a lot of plastic bottles, they will ask the council to install a drinking-water station. The group knows that one clean-up cannot solve every problem. However, they believe that useful information can lead to practical changes. Volunteers will meet at the bridge at ten on Sunday. Gloves and bags will be provided, but everyone should wear strong shoes and bring water. Children can join if an adult stays with them. If the weather is dangerous, the event will be moved to the following weekend. Last year, the group collected over fifty bags of rubbish. This year, they hope to collect fewer because less waste has reached the river in the first place.",
+    "questions": [
+      {
+        "id": "r11-q",
+        "topic": "first-conditional",
+        "type": "reading",
+        "prompt": "Why do volunteers record the rubbish they find?",
+        "answer": [
+          "To understand where it comes from."
+        ],
+        "options": [
+          "To understand where it comes from.",
+          "To choose the best volunteer.",
+          "The text does not say."
+        ],
+        "text": "Every spring, a group of residents cleans the path beside the river. This year, the organisers want to do more than collect rubbish. They have asked volunteers to record what they find and where they find it. If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins. If they find a lot of plastic bottles, they will ask the council to install a drinking-water station. The group knows that one clean-up cannot solve every problem. However, they believe that useful information can lead to practical changes. Volunteers will meet at the bridge at ten on Sunday. Gloves and bags will be provided, but everyone should wear strong shoes and bring water. Children can join if an adult stays with them. If the weather is dangerous, the event will be moved to the following weekend. Last year, the group collected over fifty bags of rubbish. This year, they hope to collect fewer because less waste has reached the river in the first place.",
+        "explanation": "Найди в тексте подтверждение: To understand where it comes from."
+      },
+      {
+        "id": "r11-inference",
+        "topic": "first-conditional",
+        "type": "reading",
+        "prompt": "What is the group's long-term aim?",
+        "answer": [
+          "To stop so much waste reaching the river."
+        ],
+        "options": [
+          "To collect more bags every year.",
+          "To stop so much waste reaching the river.",
+          "There is no information about this."
+        ],
+        "text": "Every spring, a group of residents cleans the path beside the river. This year, the organisers want to do more than collect rubbish. They have asked volunteers to record what they find and where they find it. If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins. If they find a lot of plastic bottles, they will ask the council to install a drinking-water station. The group knows that one clean-up cannot solve every problem. However, they believe that useful information can lead to practical changes. Volunteers will meet at the bridge at ten on Sunday. Gloves and bags will be provided, but everyone should wear strong shoes and bring water. Children can join if an adult stays with them. If the weather is dangerous, the event will be moved to the following weekend. Last year, the group collected over fifty bags of rubbish. This year, they hope to collect fewer because less waste has reached the river in the first place.",
+        "explanation": "Смысл истории: To stop so much waste reaching the river."
+      }
+    ]
+  },
+  {
+    "id": "r12",
+    "title": "Friends in a new city",
+    "topic": "relative",
+    "text": "When Sara moved to a new city, she expected to make friends at work. Her colleagues were friendly, but most of them went straight home after the working day. For the first month, she spent many evenings alone. Then she saw a notice for a weekend walking group at the local library. She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer. During the walk, conversations happened naturally because there was always something to look at or ask about. Sara met a woman who had also moved recently and a retired teacher who knew the history of every street. They stopped at a cafe where everyone could sit together. Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards. She realised that friendships often grow through repeated small meetings. Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "questions": [
+      {
+        "id": "r12-q",
+        "topic": "relative",
+        "type": "reading",
+        "prompt": "Where did Sara first meet her new friends?",
+        "answer": [
+          "At a walking group."
+        ],
+        "options": [
+          "At a walking group.",
+          "At her office.",
+          "The text does not say."
+        ],
+        "text": "When Sara moved to a new city, she expected to make friends at work. Her colleagues were friendly, but most of them went straight home after the working day. For the first month, she spent many evenings alone. Then she saw a notice for a weekend walking group at the local library. She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer. During the walk, conversations happened naturally because there was always something to look at or ask about. Sara met a woman who had also moved recently and a retired teacher who knew the history of every street. They stopped at a cafe where everyone could sit together. Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards. She realised that friendships often grow through repeated small meetings. Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+        "explanation": "Найди в тексте подтверждение: At a walking group."
+      },
+      {
+        "id": "r12-inference",
+        "topic": "relative",
+        "type": "reading",
+        "prompt": "How did Sara's friendships develop?",
+        "answer": [
+          "Through regular small meetings."
+        ],
+        "options": [
+          "Through one perfect first conversation.",
+          "Through regular small meetings.",
+          "There is no information about this."
+        ],
+        "text": "When Sara moved to a new city, she expected to make friends at work. Her colleagues were friendly, but most of them went straight home after the working day. For the first month, she spent many evenings alone. Then she saw a notice for a weekend walking group at the local library. She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer. During the walk, conversations happened naturally because there was always something to look at or ask about. Sara met a woman who had also moved recently and a retired teacher who knew the history of every street. They stopped at a cafe where everyone could sit together. Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards. She realised that friendships often grow through repeated small meetings. Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+        "explanation": "Смысл истории: Through regular small meetings."
+      }
+    ]
+  }
+]

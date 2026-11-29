@@ -1,0 +1,4 @@
+import {ElevenLabsClient} from '@elevenlabs/elevenlabs-js';import {readFile,writeFile} from 'node:fs/promises';import {tutorConfig} from '../worker/tutor-config.mjs';
+const client=new ElevenLabsClient();let saved={};try{saved=JSON.parse(await readFile('.openai/elevenlabs-tutor.json','utf8'))}catch{}
+for(const [key,voice] of [['text',false],['voice',true]]){const config=tutorConfig(voice);if(saved[key]){await client.conversationalAi.agents.update(saved[key],config);continue}const page=await client.conversationalAi.agents.list();const found=page.agents?.find(a=>a.name===config.name);saved[key]=found?.agentId??(await client.conversationalAi.agents.create(config)).agentId;if(!saved[key])throw Error('Agent ID missing');await writeFile('.openai/elevenlabs-tutor.json',JSON.stringify(saved,null,2)+'\n')}
+console.log(JSON.stringify(saved));

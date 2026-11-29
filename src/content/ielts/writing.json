@@ -1,0 +1,1034 @@
+[
+  {
+    "id": "ielts-a1-transport",
+    "variant": "academic",
+    "task": 1,
+    "title": "Daily journeys by transport",
+    "prompt": "The table below shows daily journeys by transport in a fictional region in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2010",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Bus",
+          "40%",
+          "34%"
+        ],
+        [
+          "Car",
+          "45%",
+          "38%"
+        ],
+        [
+          "Bicycle",
+          "15%",
+          "28%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares daily journeys by transport in 2010 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in bicycle, whereas car experienced the greatest decline. The leading category was car at the beginning and car at the end.\n\nLooking first at bus, its share moved from 40% in 2010 to 34% in 2025. In comparison, the figure for car was 45% initially and 38% at the end of the period. This represents a change of 7 percentage points for the second category.\n\nThe remaining category, bicycle, accounted for 15% in the first year, compared with 28% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-energy",
+    "variant": "academic",
+    "task": 1,
+    "title": "Household energy sources",
+    "prompt": "The table below shows household energy sources in a fictional region in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2005",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Gas",
+          "55%",
+          "30%"
+        ],
+        [
+          "Electricity",
+          "40%",
+          "45%"
+        ],
+        [
+          "Solar",
+          "5%",
+          "25%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares household energy sources in 2005 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in solar, whereas gas experienced the greatest decline. The leading category was gas at the beginning and electricity at the end.\n\nLooking first at gas, its share moved from 55% in 2005 to 30% in 2025. In comparison, the figure for electricity was 40% initially and 45% at the end of the period. This represents a change of 5 percentage points for the second category.\n\nThe remaining category, solar, accounted for 5% in the first year, compared with 25% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-study",
+    "variant": "academic",
+    "task": 1,
+    "title": "Students choosing courses",
+    "prompt": "The table below shows students choosing courses in a fictional region in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2015",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Science",
+          "30%",
+          "42%"
+        ],
+        [
+          "Arts",
+          "40%",
+          "26%"
+        ],
+        [
+          "Business",
+          "30%",
+          "32%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares students choosing courses in 2015 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in science, whereas arts experienced the greatest decline. The leading category was arts at the beginning and science at the end.\n\nLooking first at science, its share moved from 30% in 2015 to 42% in 2025. In comparison, the figure for arts was 40% initially and 26% at the end of the period. This represents a change of 14 percentage points for the second category.\n\nThe remaining category, business, accounted for 30% in the first year, compared with 32% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-leisure",
+    "variant": "academic",
+    "task": 1,
+    "title": "Weekly leisure activities",
+    "prompt": "The table below shows weekly leisure activities in a fictional region in 2012 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2012",
+        "2024"
+      ],
+      "rows": [
+        [
+          "Reading",
+          "35%",
+          "25%"
+        ],
+        [
+          "Sport",
+          "40%",
+          "45%"
+        ],
+        [
+          "Gaming",
+          "25%",
+          "30%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares weekly leisure activities in 2012 and 2024. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in sport, whereas reading experienced the greatest decline. The leading category was sport at the beginning and sport at the end.\n\nLooking first at reading, its share moved from 35% in 2012 to 25% in 2024. In comparison, the figure for sport was 40% initially and 45% at the end of the period. This represents a change of 5 percentage points for the second category.\n\nThe remaining category, gaming, accounted for 25% in the first year, compared with 30% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-waste",
+    "variant": "academic",
+    "task": 1,
+    "title": "Municipal waste treatment",
+    "prompt": "The table below shows municipal waste treatment in a fictional region in 2000 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2000",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Landfill",
+          "70%",
+          "35%"
+        ],
+        [
+          "Recycling",
+          "20%",
+          "40%"
+        ],
+        [
+          "Composting",
+          "10%",
+          "25%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares municipal waste treatment in 2000 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in recycling, whereas landfill experienced the greatest decline. The leading category was landfill at the beginning and recycling at the end.\n\nLooking first at landfill, its share moved from 70% in 2000 to 35% in 2025. In comparison, the figure for recycling was 20% initially and 40% at the end of the period. This represents a change of 20 percentage points for the second category.\n\nThe remaining category, composting, accounted for 10% in the first year, compared with 25% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-shopping",
+    "variant": "academic",
+    "task": 1,
+    "title": "Purchases by channel",
+    "prompt": "The table below shows purchases by channel in a fictional region in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2010",
+        "2025"
+      ],
+      "rows": [
+        [
+          "High street",
+          "65%",
+          "38%"
+        ],
+        [
+          "Online",
+          "15%",
+          "47%"
+        ],
+        [
+          "Other",
+          "20%",
+          "15%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares purchases by channel in 2010 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in online, whereas high street experienced the greatest decline. The leading category was high street at the beginning and online at the end.\n\nLooking first at high street, its share moved from 65% in 2010 to 38% in 2025. In comparison, the figure for online was 15% initially and 47% at the end of the period. This represents a change of 32 percentage points for the second category.\n\nThe remaining category, other, accounted for 20% in the first year, compared with 15% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-tourism",
+    "variant": "academic",
+    "task": 1,
+    "title": "Visitors by destination",
+    "prompt": "The table below shows visitors by destination in a fictional region in 2014 and 2024. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2014",
+        "2024"
+      ],
+      "rows": [
+        [
+          "Coast",
+          "50%",
+          "42%"
+        ],
+        [
+          "City",
+          "35%",
+          "33%"
+        ],
+        [
+          "Mountains",
+          "15%",
+          "25%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares visitors by destination in 2014 and 2024. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in mountains, whereas coast experienced the greatest decline. The leading category was coast at the beginning and coast at the end.\n\nLooking first at coast, its share moved from 50% in 2014 to 42% in 2024. In comparison, the figure for city was 35% initially and 33% at the end of the period. This represents a change of 2 percentage points for the second category.\n\nThe remaining category, mountains, accounted for 15% in the first year, compared with 25% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-employment",
+    "variant": "academic",
+    "task": 1,
+    "title": "Employment by sector",
+    "prompt": "The table below shows employment by sector in a fictional region in 1995 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "1995",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Manufacturing",
+          "40%",
+          "25%"
+        ],
+        [
+          "Services",
+          "35%",
+          "60%"
+        ],
+        [
+          "Agriculture",
+          "25%",
+          "15%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares employment by sector in 1995 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in services, whereas manufacturing experienced the greatest decline. The leading category was manufacturing at the beginning and services at the end.\n\nLooking first at manufacturing, its share moved from 40% in 1995 to 25% in 2025. In comparison, the figure for services was 35% initially and 60% at the end of the period. This represents a change of 25 percentage points for the second category.\n\nThe remaining category, agriculture, accounted for 25% in the first year, compared with 15% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-water",
+    "variant": "academic",
+    "task": 1,
+    "title": "Water use by purpose",
+    "prompt": "The table below shows water use by purpose in a fictional region in 2000 and 2020. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2000",
+        "2020"
+      ],
+      "rows": [
+        [
+          "Agriculture",
+          "60%",
+          "50%"
+        ],
+        [
+          "Industry",
+          "25%",
+          "25%"
+        ],
+        [
+          "Domestic",
+          "15%",
+          "25%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares water use by purpose in 2000 and 2020. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in domestic, whereas agriculture experienced the greatest decline. The leading category was agriculture at the beginning and agriculture at the end.\n\nLooking first at agriculture, its share moved from 60% in 2000 to 50% in 2020. In comparison, the figure for industry was 25% initially and 25% at the end of the period. This represents a change of 0 percentage points for the second category.\n\nThe remaining category, domestic, accounted for 15% in the first year, compared with 25% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-housing",
+    "variant": "academic",
+    "task": 1,
+    "title": "Homes by tenure",
+    "prompt": "The table below shows homes by tenure in a fictional region in 2005 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2005",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Owned",
+          "60%",
+          "50%"
+        ],
+        [
+          "Rented",
+          "30%",
+          "42%"
+        ],
+        [
+          "Other",
+          "10%",
+          "8%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares homes by tenure in 2005 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in rented, whereas owned experienced the greatest decline. The leading category was owned at the beginning and owned at the end.\n\nLooking first at owned, its share moved from 60% in 2005 to 50% in 2025. In comparison, the figure for rented was 30% initially and 42% at the end of the period. This represents a change of 12 percentage points for the second category.\n\nThe remaining category, other, accounted for 10% in the first year, compared with 8% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-media",
+    "variant": "academic",
+    "task": 1,
+    "title": "Main sources of news",
+    "prompt": "The table below shows main sources of news in a fictional region in 2010 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2010",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Television",
+          "55%",
+          "28%"
+        ],
+        [
+          "Online",
+          "20%",
+          "62%"
+        ],
+        [
+          "Print",
+          "25%",
+          "10%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares main sources of news in 2010 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in online, whereas television experienced the greatest decline. The leading category was television at the beginning and online at the end.\n\nLooking first at television, its share moved from 55% in 2010 to 28% in 2025. In comparison, the figure for online was 20% initially and 62% at the end of the period. This represents a change of 42 percentage points for the second category.\n\nThe remaining category, print, accounted for 25% in the first year, compared with 10% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-a1-commute",
+    "variant": "academic",
+    "task": 1,
+    "title": "Commuting duration categories",
+    "prompt": "The table below shows commuting duration categories in a fictional region in 2015 and 2025. Summarise the information by selecting and reporting the main features, and make comparisons where relevant. All figures are percentages.",
+    "minutes": 20,
+    "minWords": 150,
+    "data": {
+      "headers": [
+        "Category",
+        "2015",
+        "2025"
+      ],
+      "rows": [
+        [
+          "Under 20 min",
+          "45%",
+          "32%"
+        ],
+        [
+          "20–40 min",
+          "35%",
+          "40%"
+        ],
+        [
+          "Over 40 min",
+          "20%",
+          "28%"
+        ]
+      ]
+    },
+    "plan": [
+      "Перефразируй условие без объяснения причин.",
+      "Overview: назови общий сдвиг и лидирующие категории.",
+      "Сравни данные, укажи проценты и процентные пункты."
+    ],
+    "sample": "The table compares commuting duration categories in 2015 and 2025. The figures are percentages, and the three categories together account for the complete distribution in each year.\n\nOverall, the distribution changed considerably over the period. The largest increase was recorded in over 40 min, whereas under 20 min experienced the greatest decline. The leading category was under 20 min at the beginning and 20–40 min at the end.\n\nLooking first at under 20 min, its share moved from 45% in 2015 to 32% in 2025. In comparison, the figure for 20–40 min was 35% initially and 40% at the end of the period. This represents a change of 5 percentage points for the second category.\n\nThe remaining category, over 40 min, accounted for 20% in the first year, compared with 28% in the second. Taken together, the figures show how the relative importance of the categories shifted. However, the table supplies no information about the reasons for these changes or the absolute number of cases, so neither can be established from these percentages alone."
+  },
+  {
+    "id": "ielts-g1-repair",
+    "variant": "general",
+    "task": 1,
+    "title": "A repair request",
+    "prompt": "Write a letter to your landlord. The heating in your flat stopped working. In your letter, explain when the problem began; describe how it affects you; suggest a time for a repair. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to ask you to arrange a repair to the heating system in the flat I rent from you. I have attached a brief description of the checks I have already tried, so the engineer will have a clear starting point.\n\nThe heating stopped working last Tuesday, and the problem has continued despite my checking the thermostat. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nThe rooms are particularly cold in the evening, which makes it difficult to work or rest comfortably. Please let me know if you require any further details before making a decision.\n\nCould you arrange for an engineer to visit on Thursday morning, when I will be at home? Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-course",
+    "variant": "general",
+    "task": 1,
+    "title": "Ask about a course",
+    "prompt": "Write a letter to a language school. You want to join an evening english course. In your letter, explain your goals; ask about the schedule; request information about placement. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to request further information about the evening English courses advertised on your website. I would also be grateful to know the approximate class size and whether students can borrow course materials from the school.\n\nI hope to improve my spoken English so that I can take part confidently in meetings at work. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nI work until five on weekdays, so I would be interested in a class beginning after six. Please let me know if you require any further details before making a decision.\n\nCould you tell me whether I need to complete a placement test before joining? Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-visit",
+    "variant": "general",
+    "task": 1,
+    "title": "Invite a friend",
+    "prompt": "Write a letter to a friend. You would like your friend to visit your city. In your letter, suggest dates; describe activities; explain accommodation. Use an appropriate informal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Alex,\n\nI would love you to come and visit me in my new city this summer. There is a direct train from your town, and I can meet you at the station so you will not need to find your way alone.\n\nThe second weekend in July would be ideal because there is a free music festival in the park. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nWe could explore the old town on Saturday and go cycling by the river on Sunday. I hope this gives you a clearer idea of what I have in mind, and I would be happy to hear what you think.\n\nYou can stay in my spare room, so there is no need to book a hotel. Let me know what would work best for you. I am looking forward to hearing your news and catching up properly soon.\n\nBest wishes,\nSam",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-lost",
+    "variant": "general",
+    "task": 1,
+    "title": "Report a lost item",
+    "prompt": "Write a letter to a train company. You left a bag on a train. In your letter, give journey details; describe the bag; explain how you can collect it. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to ask whether a bag I left on one of your trains has been handed in to lost property. The books and notebook have little financial value, but they contain notes I need for a course, so I would really like to recover them.\n\nI travelled on the 8.15 service from Northbridge to Millford last Friday and sat in the second carriage. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nThe missing item is a small dark-blue backpack containing two books and a green notebook. Please let me know if you require any further details before making a decision.\n\nIf it has been found, I would be grateful if you could keep it at Millford station until Saturday. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-thanks",
+    "variant": "general",
+    "task": 1,
+    "title": "Thank a host",
+    "prompt": "Write a letter to a friend. You stayed at your friend’s home. In your letter, thank the host; mention a memorable experience; invite them to visit. Use an appropriate informal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Alex,\n\nI wanted to write properly to thank you for making my stay at your home so comfortable and enjoyable. I also appreciated your advice about travelling around the city; it made my first few days much easier than they would otherwise have been.\n\nThank you so much for letting me stay with you during my first week in the city. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nThe evening when you introduced me to your neighbours was especially memorable because everyone made me feel welcome. I hope this gives you a clearer idea of what I have in mind, and I would be happy to hear what you think.\n\nI would love you to visit me in August so that I can return the favour. Let me know what would work best for you. I am looking forward to hearing your news and catching up properly soon.\n\nBest wishes,\nSam",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-complaint",
+    "variant": "general",
+    "task": 1,
+    "title": "Complain about a delivery",
+    "prompt": "Write a letter to an online shop. A delivered desk arrived damaged. In your letter, describe the order; explain the damage; request a solution. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to report damage to a desk that I recently purchased from your online shop and to request a replacement. I have kept the original packaging and taken photographs of the damage in case these would help you deal with the matter promptly.\n\nI ordered a wooden desk on 4 May, and it was delivered to my home three days later. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nUnfortunately, one leg is cracked and the top has a deep scratch, so I cannot safely use it. Please let me know if you require any further details before making a decision.\n\nI would like a replacement desk and would appreciate your arranging collection of the damaged one. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-leave",
+    "variant": "general",
+    "task": 1,
+    "title": "Request time off",
+    "prompt": "Write a letter to your manager. You need two days off for a family event. In your letter, explain the reason; state the dates; describe work arrangements. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to request two days of leave in September so that I can attend my sister’s wedding. I have checked the team calendar and there are no scheduled client presentations on those dates, which should make the arrangement easier.\n\nMy sister is getting married in another city, and I would like to attend the ceremony and help with preparations. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nI am requesting leave for 12 and 13 September and will return to work the following Monday. Please let me know if you require any further details before making a decision.\n\nI can complete the monthly report early and leave clear instructions for any urgent customer enquiries. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-neighbour",
+    "variant": "general",
+    "task": 1,
+    "title": "Contact a neighbour",
+    "prompt": "Write a letter to a neighbour. Building work in your flat may cause noise. In your letter, explain the work; give the schedule; offer help. Use an appropriate semi-formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to let you know about some necessary building work in my kitchen and to apologise in advance for any noise. I have asked the builders to keep the shared hallway clear and to remove their equipment at the end of each working day.\n\nI am replacing the damaged floor in my kitchen because several boards have become unsafe. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nThe work is scheduled for next Monday and Tuesday, between ten in the morning and four in the afternoon. Please let me know if you require any further details before making a decision.\n\nPlease let me know if this clashes with an important meeting, and I will ask the builders to adjust their noisiest tasks. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-job",
+    "variant": "general",
+    "task": 1,
+    "title": "Apply for volunteer work",
+    "prompt": "Write a letter to a community centre. You want to volunteer at weekend events. In your letter, explain your interest; describe experience; state availability. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to offer my help as a volunteer at the weekend events run by your community centre. I am comfortable working with people of different ages and would be happy to assist with either preparations or activities during the events.\n\nI would like to help at your weekend activities because I enjoy supporting projects that bring local residents together. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nLast year I helped organise a school fair, where I welcomed visitors and assisted with setting up stalls. Please let me know if you require any further details before making a decision.\n\nI am available on most Saturday mornings and can also attend an introductory meeting after work. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-cancel",
+    "variant": "general",
+    "task": 1,
+    "title": "Cancel an arrangement",
+    "prompt": "Write a letter to a friend. You cannot attend a planned trip. In your letter, apologise; explain the situation; suggest an alternative. Use an appropriate informal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Alex,\n\nI am really sorry to let you down, but I need to change our plans for the walking trip we arranged for Saturday. I know you were looking forward to getting out of the city, and I did not want to leave you waiting until the last minute.\n\nI am really sorry, but I will not be able to join our walking trip this Saturday. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nMy colleague has become ill, and I have agreed to cover an essential shift that cannot be moved. I hope this gives you a clearer idea of what I have in mind, and I would be happy to hear what you think.\n\nCould we arrange a shorter walk next Sunday instead, followed by lunch at the café near the station? Let me know what would work best for you. I am looking forward to hearing your news and catching up properly soon.\n\nBest wishes,\nSam",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-library",
+    "variant": "general",
+    "task": 1,
+    "title": "Suggest a library service",
+    "prompt": "Write a letter to a library manager. You want the library to offer a new service. In your letter, describe the service; explain benefits; suggest how to introduce it. Use an appropriate formal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Sir or Madam,\n\nI am writing to suggest a new service that I believe would be useful to adult English learners who use our local library. The library already has a good selection of suitable books, so the group could make better use of resources that are currently available.\n\nI would like to suggest a weekly evening reading group for adults who are learning English. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nA small discussion group would give learners a friendly place to practise while introducing them to books they can borrow. Please let me know if you require any further details before making a decision.\n\nThe service could begin as a six-week trial led by volunteers in one of the existing meeting rooms. Thank you for taking the time to consider my request. I look forward to hearing from you and hope that we can find a convenient arrangement.\n\nYours faithfully,\nSam Taylor",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-g1-advice",
+    "variant": "general",
+    "task": 1,
+    "title": "Give advice to a friend",
+    "prompt": "Write a letter to a friend. Your friend is starting a new job in your city. In your letter, offer congratulations; give practical advice; suggest meeting. Use an appropriate informal style. You do not need to write any addresses.",
+    "minutes": 20,
+    "minWords": 150,
+    "sample": "Dear Alex,\n\nCongratulations on your new job! I am so pleased that we will soon be living in the same city. It may also be worth visiting a few neighbourhoods before signing a rental agreement, as the atmosphere can vary quite a lot between areas.\n\nCongratulations on your new job! I was delighted to hear that you will be moving here next month. This is important to me, and I wanted to make sure you had enough information to understand the situation properly.\n\nI would recommend looking for a flat near the tram line, since traffic can be very slow during the morning rush. I hope this gives you a clearer idea of what I have in mind, and I would be happy to hear what you think.\n\nOnce you have settled in, let us meet for dinner so I can show you a few of my favourite places. Let me know what would work best for you. I am looking forward to hearing your news and catching up properly soon.\n\nBest wishes,\nSam",
+    "plan": [
+      "Определи адресата и регистр.",
+      "Дай отдельный абзац на каждый из трёх пунктов.",
+      "Закончи уместной просьбой, предложением или благодарностью."
+    ]
+  },
+  {
+    "id": "ielts-w2-remote-work",
+    "variant": "both",
+    "task": 2,
+    "title": "Remote work",
+    "prompt": "More employees now work from home. Do the advantages outweigh the disadvantages?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of remote work has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that remote working gives employees flexibility and reduces unnecessary travel. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a parent can arrange focused work around family commitments while saving the time previously spent commuting. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, working remotely can weaken informal cooperation and blur the boundary between work and home. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that teams can address these risks through agreed availability hours and regular meetings. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-transport",
+    "variant": "both",
+    "task": 2,
+    "title": "Public transport",
+    "prompt": "Governments should spend more on public transport than on new roads. To what extent do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of public transport has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that reliable public transport can move large numbers of people using less urban space. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a frequent bus service can give residents access to jobs even when they cannot afford a car. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, roads still matter for deliveries and people living in areas where frequent services are impractical. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that governments should maintain essential roads while directing more new investment towards effective shared transport. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-homework",
+    "variant": "both",
+    "task": 2,
+    "title": "Homework",
+    "prompt": "Some people think children should not receive homework. Discuss both views and give your opinion.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of homework has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that carefully designed homework allows children to practise skills they have begun learning in class. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a short reading activity can consolidate understanding and show a teacher where further explanation is needed. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, excessive homework takes time away from sleep, play and family life and can widen inequalities. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that schools should set limited purposeful tasks and provide support rather than simply increasing the volume. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-tourism",
+    "variant": "both",
+    "task": 2,
+    "title": "Tourism",
+    "prompt": "International tourism brings benefits but also causes problems. Do the benefits outweigh the problems?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of tourism has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that tourism creates employment and can support the preservation of local heritage. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, income from visitors can help a small museum maintain its collections and employ local guides. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, unmanaged visitor numbers can raise housing costs and damage fragile environments. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that visitor limits and locally directed investment can keep more of the benefits within the community. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-technology",
+    "variant": "both",
+    "task": 2,
+    "title": "Technology in education",
+    "prompt": "Computers are increasingly used in education. Is this a positive or negative development?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of technology in education has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that digital tools can provide accessible resources and immediate opportunities for practice. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a learner who needs more time can replay an explanation without interrupting the rest of the class. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, devices can distract learners and unequal access may leave some students behind. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that technology should support skilled teaching and be accompanied by fair access and clear classroom routines. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-cities",
+    "variant": "both",
+    "task": 2,
+    "title": "Life in cities",
+    "prompt": "More people are moving to large cities. What problems does this cause, and how can they be solved?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of life in cities has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that rapid urban growth can put pressure on housing and essential public services. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a neighbourhood receiving many new residents may face overcrowded clinics and rising rents. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, growth also offers economic opportunities, so simply restricting movement would ignore people’s needs. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that planning affordable housing alongside transport and health facilities can make growth more manageable. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-plastic",
+    "variant": "both",
+    "task": 2,
+    "title": "Plastic waste",
+    "prompt": "Plastic waste is increasing. What are the causes, and what measures could reduce it?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of plastic waste has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that cheap single-use packaging encourages people and businesses to discard material after one use. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a takeaway meal may arrive in several separate containers that cannot easily be recycled together. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, individual recycling efforts are limited when products are difficult to reuse or local collection is poor. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that manufacturers should simplify packaging and governments should make reusable alternatives convenient. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-university",
+    "variant": "both",
+    "task": 2,
+    "title": "University subjects",
+    "prompt": "Students should study subjects they enjoy rather than subjects useful for future jobs. Discuss both views.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of university subjects has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that interest can sustain the effort required to develop deep understanding and strong skills. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a student who enjoys history may learn rigorous research and communication skills with many applications. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, students also need realistic information about employment prospects and the costs of education. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that institutions should combine academic choice with honest careers guidance and opportunities for practical experience. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-sport",
+    "variant": "both",
+    "task": 2,
+    "title": "Professional sport",
+    "prompt": "Too much money is spent on professional sport rather than sport for ordinary people. Do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of professional sport has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that accessible local facilities can improve public health and strengthen social relationships. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, an affordable community swimming pool can serve people of different ages and physical abilities. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, professional sport can inspire participation and support jobs, so its value should not be ignored. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that public funding should prioritise broad access while commercial income supports much of elite competition. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-food",
+    "variant": "both",
+    "task": 2,
+    "title": "Healthy eating",
+    "prompt": "Should governments or individuals be responsible for healthy eating? Discuss both views.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of healthy eating has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that individual choices matter because people decide what they eat in their everyday lives. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, learning to plan balanced meals can help a household make healthier choices on a limited budget. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, choices are constrained when nutritious food is expensive or misleading advertising is widespread. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that governments should improve information and access while individuals take responsibility within those conditions. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-museums",
+    "variant": "both",
+    "task": 2,
+    "title": "Museums",
+    "prompt": "Museums should be free to enter. To what extent do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of museums has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that free entry can remove a financial barrier and make cultural learning available to a wider public. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a family may be more willing to make several short visits when each visit does not require a new ticket. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, museums need stable funding for conservation, staffing and the care of collections. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that a mixed model using public support and optional paid exhibitions can preserve access without ignoring costs. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-languages",
+    "variant": "both",
+    "task": 2,
+    "title": "Learning languages",
+    "prompt": "All children should learn a foreign language in primary school. Discuss the advantages and disadvantages.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of learning languages has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that early language learning can build confidence and encourage curiosity about other cultures. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, simple songs and classroom games can make unfamiliar sounds enjoyable rather than intimidating. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, poorly trained teaching and crowded timetables can turn an early start into ineffective repetition. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that schools should introduce language learning gradually and invest in teachers rather than focus only on starting age. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-advertising",
+    "variant": "both",
+    "task": 2,
+    "title": "Advertising",
+    "prompt": "Advertising makes people buy things they do not need. To what extent do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of advertising has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that advertising often links products with status or happiness rather than practical need. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a campaign may persuade someone to replace a working phone simply to feel up to date. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, advertising can also inform consumers about useful products and allow them to compare alternatives. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that consumer education and transparent claims can reduce manipulation while preserving useful information. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-libraries",
+    "variant": "both",
+    "task": 2,
+    "title": "Libraries",
+    "prompt": "Public libraries are no longer necessary because information is online. Discuss both views.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of libraries has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that online sources provide convenient access to a vast range of material at any time. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a student can consult several references from home without waiting for a building to open. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, libraries provide reliable guidance, quiet study space and access for people without suitable technology. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that libraries should adapt their services to digital life rather than be dismissed as obsolete. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-gap-year",
+    "variant": "both",
+    "task": 2,
+    "title": "A gap year",
+    "prompt": "Some young people take a gap year before university. Do the advantages outweigh the disadvantages?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of a gap year has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that a purposeful gap year can develop independence and help students clarify their goals. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, working in a different environment may teach a young person how to manage money and solve practical problems. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, a poorly planned year may be expensive and make returning to study more difficult. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that students should set realistic goals and a clear date for returning to education. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-environment",
+    "variant": "both",
+    "task": 2,
+    "title": "Environmental responsibility",
+    "prompt": "Environmental problems can only be solved by governments and large companies. Do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of environmental responsibility has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that large organisations have the resources and authority to change infrastructure and production. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a government can improve a national electricity system in ways a single household cannot. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, individual decisions still influence demand and can create pressure for broader change. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that effective progress requires institutional action supported by practical choices from the public. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-online-shopping",
+    "variant": "both",
+    "task": 2,
+    "title": "Online shopping",
+    "prompt": "The growth of online shopping will lead to the closure of all shops. To what extent do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of online shopping has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that online shopping offers convenience and allows consumers to compare many products quickly. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, someone living far from a specialist retailer can order an item without a long journey. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, physical shops still offer immediate access, personal advice and the chance to examine goods. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that retailers are likely to combine online and in-person services rather than disappear entirely. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-older-workers",
+    "variant": "both",
+    "task": 2,
+    "title": "Older workers",
+    "prompt": "People should be allowed to work for as long as they wish. Discuss both views.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of older workers has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that older workers can contribute valuable experience and may benefit from continued social contact. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, an experienced colleague can mentor new staff and help a team avoid familiar mistakes. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, some roles are physically demanding and employers must also provide fair opportunities for younger workers. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that flexible retirement and role adjustments are more sensible than a single compulsory rule. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-news",
+    "variant": "both",
+    "task": 2,
+    "title": "News and public life",
+    "prompt": "Why do many people avoid the news, and how could interest be increased?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of news and public life has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that constant negative coverage can make audiences feel overwhelmed and unable to influence events. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, repeated reports of crises without explanation may encourage someone to stop checking news altogether. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, avoiding information entirely can weaken public understanding and make misinformation harder to recognise. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that news organisations should provide context, practical relevance and transparent reporting alongside urgent headlines. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-travel",
+    "variant": "both",
+    "task": 2,
+    "title": "Travel and culture",
+    "prompt": "Travel is the best way to learn about other cultures. To what extent do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of travel and culture has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that direct contact can challenge assumptions and reveal details that are difficult to learn from a distance. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, sharing everyday activities with local residents can show how customs operate in real situations. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, short tourist visits may remain superficial, while books and conversations at home can offer deeper context. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that travel is valuable when approached thoughtfully but should complement rather than replace other forms of learning. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-arts",
+    "variant": "both",
+    "task": 2,
+    "title": "Arts funding",
+    "prompt": "Governments should fund the arts despite other public needs. Discuss both views.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of arts funding has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that artistic activities preserve cultural expression and can strengthen community identity. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a small grant may allow a local theatre to offer performances and workshops that ticket sales alone cannot support. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, public budgets are limited and essential services such as health and housing require priority. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that governments should use transparent criteria to support accessible arts without neglecting basic services. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-teamwork",
+    "variant": "both",
+    "task": 2,
+    "title": "Teamwork",
+    "prompt": "Working in a team is better than working alone. Discuss both views and give your opinion.",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of teamwork has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that teams can combine different skills and identify weaknesses that an individual may overlook. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a designer and an engineer can improve a product by examining the same problem from different perspectives. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, teamwork can also create delays or unequal workloads when responsibilities are unclear. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that the best approach depends on the task and requires clear roles alongside time for individual concentration. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-rural",
+    "variant": "both",
+    "task": 2,
+    "title": "Rural communities",
+    "prompt": "Young people are leaving rural areas. What are the causes and solutions?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of rural communities has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that limited education and employment opportunities can encourage young adults to move away. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a student may leave because the nearest college or suitable training programme is in a distant city. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, rural communities also offer advantages, but these cannot compensate for the absence of essential services. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that better digital connections and locally relevant training can make staying a realistic choice. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  },
+  {
+    "id": "ielts-w2-science",
+    "variant": "both",
+    "task": 2,
+    "title": "Science and daily life",
+    "prompt": "The main aim of science should be to improve people’s lives. Do you agree?",
+    "minutes": 40,
+    "minWords": 250,
+    "plan": [
+      "Разбери вопрос: мнение, две позиции или проблема/решение.",
+      "Сформулируй прямой ответ и позицию.",
+      "Разверни аргумент с конкретным примером.",
+      "Учти ограничение или вторую позицию и подведи итог."
+    ],
+    "sample": "The question of science and daily life has become increasingly relevant to everyday life. It involves both practical consequences and wider social choices. In my view, a balanced approach is more useful than an absolute rule, because the circumstances in which a policy or activity operates can strongly affect its results.\n\nOne important argument is that research that addresses health, energy and food can bring clear benefits to society. This matters because policies and personal decisions should be judged by the opportunities they create for real people. For example, a practical improvement in water treatment can prevent illness and reduce pressure on local services. Such an example illustrates how a general idea can produce a concrete benefit. However, the benefit does not appear automatically: suitable planning and support are usually needed before it can be shared widely.\n\nAt the same time, basic research may have no immediate application but can lead to important discoveries later. This is a significant consideration rather than a minor inconvenience. If it is ignored, an approach that appears attractive in principle may create avoidable costs or exclude people with different needs. It would therefore be unwise to assume that one solution will work equally well in every setting. Decision-makers should examine both the intended outcome and the conditions required to achieve it.\n\nA practical response is that funding should balance urgent practical needs with curiosity-driven work whose future value is uncertain. This approach recognises the strongest point on each side instead of treating them as completely incompatible. It also leaves room to review the results and make changes if a measure does not work as expected.\n\nIn conclusion, the issue requires a clear view of the benefits as well as the limitations. I favour carefully planned action that protects essential opportunities, addresses the main risks and remains open to adjustment in the light of experience."
+  }
+]

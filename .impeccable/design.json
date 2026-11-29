@@ -1,0 +1,222 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-11-02T17:07:23.201249+00:00",
+  "title": "Design System: EnglishQuest",
+  "extensions": {
+    "colorMeta": {
+      "blue": {
+        "role": "primary",
+        "displayName": "Blue",
+        "canonical": "#275bfb"
+      },
+      "blue-hover": {
+        "role": "primary",
+        "displayName": "Blue Hover",
+        "canonical": "#1949db"
+      },
+      "bg": {
+        "role": "neutral",
+        "displayName": "Bg",
+        "canonical": "#f7f8fa"
+      },
+      "panel": {
+        "role": "neutral",
+        "displayName": "Panel",
+        "canonical": "#fff"
+      },
+      "text": {
+        "role": "neutral",
+        "displayName": "Text",
+        "canonical": "#222630"
+      },
+      "muted": {
+        "role": "neutral",
+        "displayName": "Muted",
+        "canonical": "#747985"
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "#eceef2"
+      },
+      "lavender": {
+        "role": "secondary",
+        "displayName": "Lavender",
+        "canonical": "#ede9fc"
+      },
+      "mint": {
+        "role": "secondary",
+        "displayName": "Mint",
+        "canonical": "#e2f5e9"
+      },
+      "peach": {
+        "role": "secondary",
+        "displayName": "Peach",
+        "canonical": "#ffe8dc"
+      },
+      "yellow": {
+        "role": "secondary",
+        "displayName": "Yellow",
+        "canonical": "#fff3cf"
+      }
+    },
+    "typographyMeta": {
+      "display": {
+        "displayName": "Page heading",
+        "purpose": "39px desktop page titles; 30px below 650px."
+      },
+      "body": {
+        "displayName": "Manrope body",
+        "purpose": "Cyrillic interface and Latin learning content."
+      }
+    },
+    "shadows": [
+      {
+        "name": "panel",
+        "value": "0 6px 24px #22263003",
+        "purpose": "Very subtle ambient surface separation; none in dark mode."
+      },
+      {
+        "name": "button-hover",
+        "value": "0 7px 18px #275bfb20",
+        "purpose": "Primary action hover."
+      }
+    ],
+    "motion": [
+      {
+        "name": "state",
+        "value": ".2s",
+        "purpose": "Buttons, navigation and cards."
+      },
+      {
+        "name": "progress",
+        "value": ".4s",
+        "purpose": "Progress width change."
+      },
+      {
+        "name": "drawer",
+        "value": ".25s",
+        "purpose": "Mobile sidebar transform."
+      },
+      {
+        "name": "reduced-motion",
+        "value": ".01ms",
+        "purpose": "Reduced-motion override; confetti hidden."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "wide",
+        "value": "1500px"
+      },
+      {
+        "name": "compact-desktop",
+        "value": "1190px"
+      },
+      {
+        "name": "tablet",
+        "value": "980px"
+      },
+      {
+        "name": "drawer",
+        "value": "768px"
+      },
+      {
+        "name": "phone",
+        "value": "650px"
+      }
+    ],
+    "themes": {
+      "dark": {
+        "bg": "#151820",
+        "panel": "#1f2430",
+        "text": "#f2f3f8",
+        "muted": "#abb3c5",
+        "line": "#333a49",
+        "lavender": "#343049",
+        "mint": "#243d33",
+        "peach": "#45332f",
+        "yellow": "#423b28",
+        "shadow": "none"
+      }
+    },
+    "responsiveRules": [
+      "232px fixed desktop sidebar and 42px main gutters.",
+      "At 1190px: 205px sidebar, 27px gutters.",
+      "769–980px: dashboard columns stack; stats form two columns.",
+      "At 768px: sidebar becomes drawer, sticky 64px mobile header, no main offset.",
+      "At 650px: 18px gutters; dashboard, topics and settings stack; stats stay two columns.",
+      "At 1500px: 65px gutters and larger hero typography."
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary button",
+      "kind": "button",
+      "refersTo": "button-primary",
+      "description": "Primary button from the implemented learning workspace.",
+      "html": "<button class=\"ds-btn\">Начать занятие</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:12px 21px;border:0;border-radius:50px;font:700 12px/1.4 Manrope,Arial,sans-serif;cursor:pointer;background:var(--blue,#275bfb);color:#fff;transition:background .2s,transform .2s,box-shadow .2s}.ds-btn:hover{background:var(--blue-hover,#1949db);transform:translateY(-2px);box-shadow:0 7px 18px #275bfb20}.ds-btn:focus-visible{outline:3px solid #6587ff;outline-offset:4px}"
+    },
+    {
+      "name": "Secondary button",
+      "kind": "button",
+      "refersTo": "button-secondary",
+      "description": "Secondary button from the implemented learning workspace.",
+      "html": "<button class=\"ds-btn ds-secondary\">Продолжить позже</button>",
+      "css": ".ds-btn{display:inline-flex;align-items:center;justify-content:center;min-height:45px;padding:12px 21px;border:0;border-radius:50px;font:700 12px/1.4 Manrope,Arial,sans-serif;cursor:pointer;background:var(--blue,#275bfb);color:#fff;transition:background .2s,transform .2s,box-shadow .2s}.ds-btn:hover{background:var(--blue-hover,#1949db);transform:translateY(-2px);box-shadow:0 7px 18px #275bfb20}.ds-btn:focus-visible{outline:3px solid #6587ff;outline-offset:4px}.ds-secondary{background:var(--bg,#f7f8fa);color:var(--text,#222630);border:1px solid var(--line,#eceef2)}.ds-secondary:hover{background:var(--lavender,#ede9fc)}"
+    },
+    {
+      "name": "Text field",
+      "kind": "input",
+      "refersTo": "field",
+      "description": "Text field from the implemented learning workspace.",
+      "html": "<input class=\"ds-field\" aria-label=\"Поиск\" placeholder=\"Найти слово\"/>",
+      "css": ".ds-field{font:500 12px Manrope,Arial,sans-serif;border:1px solid var(--line,#eceef2);background:var(--panel,#fff);border-radius:14px;color:var(--text,#222630);padding:12px 15px;caret-color:var(--blue,#275bfb)}.ds-field:focus-visible{outline:3px solid #6587ff;outline-offset:4px}"
+    },
+    {
+      "name": "Navigation",
+      "kind": "nav",
+      "refersTo": "navigation",
+      "description": "Navigation from the implemented learning workspace.",
+      "html": "<nav class=\"ds-nav\"><a href=\"#today\" aria-current=\"page\">Мой день</a><a href=\"#practice\">Практика</a></nav>",
+      "css": ".ds-nav{display:grid;gap:5px;font:600 14px Manrope,Arial,sans-serif}.ds-nav a{padding:13px 16px;border-radius:14px;color:var(--muted,#747985);text-decoration:none;transition:background .2s,color .2s}.ds-nav a[aria-current]{background:#edf1ff;color:var(--blue,#275bfb);font-weight:800}.ds-nav a:hover{background:var(--bg,#f7f8fa);color:var(--blue,#275bfb)}.ds-nav a:focus-visible{outline:3px solid #6587ff;outline-offset:4px}"
+    },
+    {
+      "name": "Tag",
+      "kind": "chip",
+      "refersTo": "tag",
+      "description": "Tag from the implemented learning workspace.",
+      "html": "<span class=\"ds-tag\">Грамматика</span>",
+      "css": ".ds-tag{display:inline-flex;font:600 10px Manrope,Arial,sans-serif;padding:5px 10px;background:var(--bg,#f7f8fa);color:var(--muted,#747985);border-radius:9px}"
+    },
+    {
+      "name": "Panel",
+      "kind": "card",
+      "refersTo": "panel",
+      "description": "Panel from the implemented learning workspace.",
+      "html": "<section class=\"ds-panel\"><h2>Квесты на сегодня</h2><p>Маленькие шаги к уверенному английскому.</p></section>",
+      "css": ".ds-panel{background:var(--panel,#fff);color:var(--text,#222630);border-radius:28px;padding:28px;box-shadow:var(--shadow,0 6px 24px #22263003);font-family:Manrope,Arial,sans-serif}.ds-panel h2{font-size:21px;font-weight:800;letter-spacing:-.035em;margin:0}.ds-panel p{font-size:12px;line-height:1.65;color:var(--muted,#747985)}"
+    }
+  ],
+  "narrative": {
+    "northStar": "Воздушный личный учебный кабинет",
+    "overview": "# Design\nOperate mode. Воздушный светлый кабинет, синий #275BFB, текст #20242C, фон #F7F8FA. Пастельные лаванда #ECE8FF, мята #DFF5E9, персик #FFE9DD, жёлтый #FFF3CC. Скругления 28px, кнопки-пилюли, SVG Lucide. Крупная типографика, спокойная навигация слева, асимметричная bento-сетка. Mobile-first: 375 / 768 / 1440px. Тёмная тема через data-theme. Все данные реальные; стартовые показатели нулевые.",
+    "keyCharacteristics": [
+      "Bright blue primary actions",
+      "Pastel learning surfaces",
+      "Rounded bento panels",
+      "Russian interface with English content"
+    ],
+    "rules": [],
+    "dos": [
+      "Do use the semantic CSS variables so light and dark themes stay coherent.",
+      "Do preserve readable secondary copy on compact screens.",
+      "Do use current persisted progress in learning indicators."
+    ],
+    "donts": [
+      "Do not add sales, contact or social links.",
+      "Do not invent learning progress."
+    ]
+  }
+}

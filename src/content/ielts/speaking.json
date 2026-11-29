@@ -1,0 +1,506 @@
+[
+  {
+    "id": "ielts-sp-place",
+    "title": "A place you enjoy",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a place you enjoy in your life?"
+    ],
+    "cue": "Describe a place you enjoy visiting.",
+    "points": [
+      "Where it is",
+      "When you go there",
+      "What you do there",
+      "Why it matters to you"
+    ],
+    "part3": [
+      "How has the role of a place you enjoy changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-skill",
+    "title": "A skill you learned",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a skill you learned in your life?"
+    ],
+    "cue": "Describe a useful skill you learned.",
+    "points": [
+      "What the skill is",
+      "How you learned it",
+      "What was difficult",
+      "How you use it now"
+    ],
+    "part3": [
+      "How has the role of a skill you learned changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-person",
+    "title": "A helpful person",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a helpful person in your life?"
+    ],
+    "cue": "Describe a person who helped you.",
+    "points": [
+      "Who the person is",
+      "What happened",
+      "What they did",
+      "How you felt"
+    ],
+    "part3": [
+      "How has the role of a helpful person changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-book",
+    "title": "A book you remember",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a book you remember in your life?"
+    ],
+    "cue": "Describe a book you found interesting.",
+    "points": [
+      "What it is about",
+      "When you read it",
+      "Who recommended it",
+      "Why you remember it"
+    ],
+    "part3": [
+      "How has the role of a book you remember changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-journey",
+    "title": "A memorable journey",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a memorable journey in your life?"
+    ],
+    "cue": "Describe a journey you remember well.",
+    "points": [
+      "Where you went",
+      "How you travelled",
+      "Who was with you",
+      "Why it was memorable"
+    ],
+    "part3": [
+      "How has the role of a memorable journey changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-meal",
+    "title": "A special meal",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a special meal in your life?"
+    ],
+    "cue": "Describe a meal you enjoyed with others.",
+    "points": [
+      "Where you ate",
+      "What you ate",
+      "Who was there",
+      "Why it was special"
+    ],
+    "part3": [
+      "How has the role of a special meal changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-gift",
+    "title": "A meaningful gift",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a meaningful gift in your life?"
+    ],
+    "cue": "Describe a gift that was important to you.",
+    "points": [
+      "What it was",
+      "Who gave it to you",
+      "When you received it",
+      "Why it was meaningful"
+    ],
+    "part3": [
+      "How has the role of a meaningful gift changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-goal",
+    "title": "An achieved goal",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of an achieved goal in your life?"
+    ],
+    "cue": "Describe a goal you worked hard to achieve.",
+    "points": [
+      "What the goal was",
+      "Why you chose it",
+      "What you did",
+      "How you felt afterward"
+    ],
+    "part3": [
+      "How has the role of an achieved goal changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-technology",
+    "title": "Useful technology",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of useful technology in your life?"
+    ],
+    "cue": "Describe a piece of technology you often use.",
+    "points": [
+      "What it is",
+      "When you started using it",
+      "How it helps",
+      "What you would change"
+    ],
+    "part3": [
+      "How has the role of useful technology changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-event",
+    "title": "A community event",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a community event in your life?"
+    ],
+    "cue": "Describe an event in your community.",
+    "points": [
+      "What the event was",
+      "Where it happened",
+      "Who took part",
+      "Why it was worthwhile"
+    ],
+    "part3": [
+      "How has the role of a community event changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-work",
+    "title": "An interesting job",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of an interesting job in your life?"
+    ],
+    "cue": "Describe a job you would like to try.",
+    "points": [
+      "What the job involves",
+      "How you learned about it",
+      "What skills it needs",
+      "Why it interests you"
+    ],
+    "part3": [
+      "How has the role of an interesting job changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-nature",
+    "title": "A natural place",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a natural place in your life?"
+    ],
+    "cue": "Describe a natural place you have visited.",
+    "points": [
+      "Where it is",
+      "What it looks like",
+      "What you did",
+      "Why you liked it"
+    ],
+    "part3": [
+      "How has the role of a natural place changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-decision",
+    "title": "An important decision",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of an important decision in your life?"
+    ],
+    "cue": "Describe a decision that changed something in your life.",
+    "points": [
+      "What you decided",
+      "What options you had",
+      "Who advised you",
+      "What happened afterward"
+    ],
+    "part3": [
+      "How has the role of an important decision changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-friend",
+    "title": "A friendship",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a friendship in your life?"
+    ],
+    "cue": "Describe a friend you enjoy spending time with.",
+    "points": [
+      "How you met",
+      "What you do together",
+      "What they are like",
+      "Why you get along"
+    ],
+    "part3": [
+      "How has the role of a friendship changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-change",
+    "title": "A positive change",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a positive change in your life?"
+    ],
+    "cue": "Describe a positive change in your routine.",
+    "points": [
+      "What changed",
+      "Why you made the change",
+      "How difficult it was",
+      "How it helped"
+    ],
+    "part3": [
+      "How has the role of a positive change changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-sport",
+    "title": "An enjoyable activity",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of an enjoyable activity in your life?"
+    ],
+    "cue": "Describe a physical activity you enjoy.",
+    "points": [
+      "What it is",
+      "How often you do it",
+      "Who you do it with",
+      "Why you enjoy it"
+    ],
+    "part3": [
+      "How has the role of an enjoyable activity changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-photo",
+    "title": "A photograph",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a photograph in your life?"
+    ],
+    "cue": "Describe a photograph you value.",
+    "points": [
+      "What it shows",
+      "Who took it",
+      "When it was taken",
+      "Why it matters"
+    ],
+    "part3": [
+      "How has the role of a photograph changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-course",
+    "title": "An enjoyable lesson",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of an enjoyable lesson in your life?"
+    ],
+    "cue": "Describe a lesson you particularly enjoyed.",
+    "points": [
+      "What you studied",
+      "Who taught it",
+      "What happened",
+      "Why it helped you"
+    ],
+    "part3": [
+      "How has the role of an enjoyable lesson changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-shop",
+    "title": "A local business",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a local business in your life?"
+    ],
+    "cue": "Describe a local shop or business you like.",
+    "points": [
+      "Where it is",
+      "What it sells or does",
+      "How often you visit",
+      "Why you recommend it"
+    ],
+    "part3": [
+      "How has the role of a local business changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-home",
+    "title": "A home you know",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a home you know in your life?"
+    ],
+    "cue": "Describe a home where you felt comfortable.",
+    "points": [
+      "Whose home it is",
+      "What it looks like",
+      "What you did there",
+      "Why it felt comfortable"
+    ],
+    "part3": [
+      "How has the role of a home you know changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-music",
+    "title": "A piece of music",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a piece of music in your life?"
+    ],
+    "cue": "Describe a song or piece of music you enjoy.",
+    "points": [
+      "What it is",
+      "When you first heard it",
+      "When you listen to it",
+      "Why you like it"
+    ],
+    "part3": [
+      "How has the role of a piece of music changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-advice",
+    "title": "Useful advice",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of useful advice in your life?"
+    ],
+    "cue": "Describe some advice that helped you.",
+    "points": [
+      "Who gave it",
+      "What the situation was",
+      "What they suggested",
+      "How it helped"
+    ],
+    "part3": [
+      "How has the role of useful advice changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-waiting",
+    "title": "A time you waited",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a time you waited in your life?"
+    ],
+    "cue": "Describe a time when you had to wait.",
+    "points": [
+      "What you waited for",
+      "Where you were",
+      "How you spent the time",
+      "How you felt"
+    ],
+    "part3": [
+      "How has the role of a time you waited changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  },
+  {
+    "id": "ielts-sp-surprise",
+    "title": "A pleasant surprise",
+    "part1": [
+      "Do you work or study?",
+      "What do you enjoy about your daily routine?",
+      "How important is the topic of a pleasant surprise in your life?"
+    ],
+    "cue": "Describe something that pleasantly surprised you.",
+    "points": [
+      "What happened",
+      "When it happened",
+      "Who was involved",
+      "Why you were surprised"
+    ],
+    "part3": [
+      "How has the role of a pleasant surprise changed compared with the past?",
+      "Do younger and older people tend to have different views about this? Why?",
+      "What changes do you think we might see in the future?"
+    ]
+  }
+]

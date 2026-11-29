@@ -1,0 +1,3198 @@
+[
+  {
+    "id": "ielts-ar1",
+    "variant": "academic",
+    "skill": "Reading",
+    "title": "Academic Reading · Технологии и окружающая среда",
+    "minutes": 60,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-ar1-s1",
+        "title": "Borrowed heat",
+        "text": "A. On a cold morning in the northern town of Maren, steam rises from a former furniture factory. The building now contains pumps rather than saws. Water arriving from a nearby data centre passes through heat exchangers before entering a network of insulated pipes. The water itself never mixes with the water in residents' radiators. What crosses between the two systems is energy. For the town's engineers, this distinction matters: a leak in one circuit need not contaminate the other. The project supplies several public buildings and a group of flats, demonstrating that useful heat can come from activities that were not designed to produce it.\n\nB. District heating is not a new idea. In older systems, one central boiler burned fuel and sent hot water to many buildings. Such arrangements made it easier to maintain equipment and control smoke than thousands of separate fires. Yet they were not automatically efficient. Early pipes sometimes lost considerable heat beneath the streets, especially when insulation became wet. Modern networks use better materials and, where possible, operate at lower temperatures. Lower temperatures reduce losses, but buildings must also be able to stay comfortable with cooler water. A network upgrade may therefore require changes inside homes as well as below the road.\n\nC. Maren's unusual source is a data centre, where computers run around the clock. Most electricity consumed by those computers eventually becomes heat. Previously, cooling equipment released that heat into the outside air. Now a heat pump raises its temperature to a useful level. The pump still needs electricity, so the heat is not free in either an economic or an environmental sense. Its value depends partly on how the electricity is generated. The town also keeps a conventional backup boiler for the coldest days and for periods when maintenance interrupts the supply from the data centre.\n\nD. Choosing the first customers was a practical decision rather than a popularity contest. The swimming pool needs warm water throughout the year, even when homes need little space heating. Connecting it creates a steady summer demand. A school and a library were added next because they stood close to the proposed pipe route. Engineers rejected an early plan to connect a distant sports hall: digging a long trench for one building would have cost too much. The distance between source and customer can be as important as the amount of heat available. A large source far from town may be less attractive than a smaller source beside existing buildings.\n\nE. Contracts were harder to arrange than the machinery. The data centre wanted freedom to replace its computers and change its operations. The council wanted confidence that heat would remain available for many years. Their agreement therefore specifies how much notice each side must give before major changes and who pays for additional backup. Residents were also concerned about depending on a single supplier. In response, the council published the method used to calculate charges and created a committee that includes tenant representatives. The committee does not set the price, but it can request an explanation when costs change.\n\nF. During the first winter, meters recorded lower fuel use in the connected buildings. The engineers are cautious about presenting one season as proof of long-term success, however. The winter was milder than average, and some buildings had received new windows shortly before the network opened. Future reports will compare weather-adjusted energy demand and include the cost of running the pumps. The project's main lesson is not that every town needs a data centre. It is that waste heat should be considered alongside insulation, building design and reliable governance. Recovering energy is useful only when the whole system serves people well.",
+        "questions": [
+          {
+            "id": "ielts-ar1-s1-q1",
+            "kind": "gap",
+            "prompt": "What keeps water from the two circuits separate?",
+            "answer": [
+              "heat exchangers"
+            ],
+            "explanation": "В A вода проходит через heat exchangers; смешивания двух контуров нет.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s1-q2",
+            "kind": "tfng",
+            "prompt": "Water from the data centre flows directly through the residents’ radiators.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "В A прямо сказано, что вода двух систем никогда не смешивается.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q3",
+            "kind": "tfng",
+            "prompt": "The building previously housed a furniture factory.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "В A здание названо former furniture factory; специализация на домашней или офисной мебели не уточняется.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q4",
+            "kind": "tfng",
+            "prompt": "The factory closed because its furniture was too expensive.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "Причина закрытия фабрики не сообщается.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q5",
+            "kind": "gap",
+            "prompt": "What could become wet and increase losses in older systems?",
+            "answer": [
+              "insulation"
+            ],
+            "explanation": "В B ранние трубы теряли тепло, особенно если insulation намокала.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s1-q6",
+            "kind": "choice",
+            "prompt": "Why can a lower-temperature network require work inside homes?",
+            "answer": [
+              "Homes must remain comfortable with cooler water."
+            ],
+            "explanation": "B: здания должны обогреваться водой более низкой температуры.",
+            "options": [
+              "All radiators must use electricity.",
+              "Homes must remain comfortable with cooler water.",
+              "Water must be replaced every day."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q7",
+            "kind": "gap",
+            "prompt": "What raises the recovered heat to a useful temperature?",
+            "answer": [
+              "heat pump"
+            ],
+            "explanation": "В C названа heat pump.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s1-q8",
+            "kind": "tfng",
+            "prompt": "The recovered heat requires no additional energy.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C: насос всё равно потребляет электричество.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q9",
+            "kind": "gap",
+            "prompt": "Which facility provides steady summer demand?",
+            "answer": [
+              "swimming pool"
+            ],
+            "explanation": "D: бассейн нуждается в тёплой воде круглый год.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s1-q10",
+            "kind": "choice",
+            "prompt": "Why was the distant sports hall excluded?",
+            "answer": [
+              "The trench would cost too much."
+            ],
+            "explanation": "D: длинная траншея для одного здания слишком дорога.",
+            "options": [
+              "It did not need heat.",
+              "Its manager opposed the project.",
+              "The trench would cost too much."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q11",
+            "kind": "matching",
+            "prompt": "Which paragraph describes negotiations about future changes?",
+            "answer": [
+              "E"
+            ],
+            "explanation": "В E описаны договор, сроки уведомления и резервное снабжение.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q12",
+            "kind": "tfng",
+            "prompt": "The tenant committee has the power to set heat prices.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E: committee does not set the price.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s1-q13",
+            "kind": "choice",
+            "prompt": "Why do engineers avoid a firm conclusion after the first winter?",
+            "answer": [
+              "Weather and building improvements may also explain the result."
+            ],
+            "explanation": "F упоминает мягкую зиму и новые окна.",
+            "options": [
+              "The meters did not work.",
+              "Weather and building improvements may also explain the result.",
+              "No buildings used the network."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-ar1-s2",
+        "title": "Designing for repair",
+        "text": "A. A kettle that fails after three years may contain only one damaged part. Nevertheless, replacing that part can cost more than buying a whole new kettle. This apparent contradiction has helped turn repairability into a subject for designers, economists and governments. Repairability is not simply the possibility of opening an object. It concerns whether a person can identify a fault, obtain the necessary component, reach it safely and restore the product at a reasonable cost. A device with accessible screws may still be effectively unrepairable if its manufacturer supplies neither replacement parts nor information about how it works.\n\nB. Designers face genuine trade-offs. Adhesives can make a phone thin and resistant to water, but they can also make a battery difficult to remove. A removable panel may improve access while creating another point through which dust can enter. There is no universal arrangement that makes every product easy to repair without affecting other features. The useful question is which compromises are justified. A battery, for example, is expected to wear out sooner than many electronic components. Designing the whole object around a permanently fixed battery treats a predictable event as though it were an exceptional accident.\n\nC. To help buyers compare products, some rating schemes combine several indicators into a single repairability score. Indicators may include the number of steps needed for disassembly, the availability of manuals, the price of important spare parts and the period for which those parts will be sold. Such scores can reveal information that a shop label would otherwise hide. However, their simplicity is also a weakness. Two products may receive the same overall score for very different reasons. One may be easy to open but have expensive parts; another may be awkward to dismantle but inexpensive to maintain once opened.\n\nD. Repair professionals warn that a manual is only useful if it describes the product accurately. Manufacturers sometimes revise internal components without changing the model name visible to customers. A technician following an older diagram may then encounter a connector in an unexpected place. Clear version numbers and searchable documentation reduce this risk. Software can present a separate obstacle. Some devices require a replacement component to be registered through a manufacturer's online system. This procedure may improve security, but it can also prevent an otherwise compatible part from working when the system is unavailable or access is restricted.\n\nE. Community repair events approach the problem from another direction. Volunteers help visitors examine damaged objects, often beginning with simple checks such as the power cable or a blocked filter. The aim is not merely to return appliances to service. Participants learn how objects are assembled and become less reluctant to question an immediate replacement. These events also have limits. Volunteers cannot safely repair every electrical fault, and success rates depend on what visitors bring. Counting repaired objects without recording the types of faults can make comparisons between events misleading. A group receiving mostly loose buttons faces a different challenge from one receiving complex electronic failures.\n\nF. Whether repair reduces environmental impact depends on the product and the replacement it prevents. Extending the life of a table usually avoids the materials and energy needed for a new one. With a very inefficient old refrigerator, the calculation may be more complicated because electricity use during operation can dominate its lifetime impact. Transporting a heavy object a long distance for repair can also matter. Researchers therefore favour assessments that consider manufacturing, transport, use and disposal together. Their argument is not that repair is unimportant, but that a successful policy should encourage durable products, efficient use and informed decisions rather than treating every repaired item as an identical environmental victory.",
+        "questions": [
+          {
+            "id": "ielts-ar1-s2-q1",
+            "kind": "choice",
+            "prompt": "Which description best captures repairability in paragraph A?",
+            "answer": [
+              "A practical chain of diagnosis, parts, access and affordable restoration."
+            ],
+            "explanation": "A перечисляет несколько условий, а не только возможность открыть корпус.",
+            "options": [
+              "The ability to remove any screw.",
+              "A practical chain of diagnosis, parts, access and affordable restoration.",
+              "A guarantee that repairs are free."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q2",
+            "kind": "tfng",
+            "prompt": "Accessible screws alone ensure that a device can be repaired economically.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: даже со screws отсутствие деталей и информации мешает ремонту.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q3",
+            "kind": "gap",
+            "prompt": "What can make a phone water-resistant but harder to open?",
+            "answer": [
+              "adhesives"
+            ],
+            "explanation": "B: adhesives помогают защитить от воды, но затрудняют извлечение батареи.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s2-q4",
+            "kind": "tfng",
+            "prompt": "Every removable panel necessarily allows water into a device.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "B говорит о возможном проникновении пыли, не об обязательном попадании воды.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q5",
+            "kind": "gap",
+            "prompt": "Which component is expected to wear out before many electronic parts?",
+            "answer": [
+              "battery"
+            ],
+            "explanation": "B приводит батарею как предсказуемо изнашиваемую деталь.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s2-q6",
+            "kind": "matching",
+            "prompt": "Which paragraph explains a limitation of combining indicators?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "В C один итоговый балл может скрывать разные недостатки.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q7",
+            "kind": "tfng",
+            "prompt": "Two products with the same score may differ in spare-part prices.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "C противопоставляет дорогие детали и сложную разборку.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q8",
+            "kind": "gap",
+            "prompt": "What can identify internal revisions more clearly?",
+            "answer": [
+              "version numbers"
+            ],
+            "explanation": "D: clear version numbers reduce the risk.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s2-q9",
+            "kind": "choice",
+            "prompt": "What software-related problem does paragraph D identify?",
+            "answer": [
+              "A replacement may depend on access to an online registration system."
+            ],
+            "explanation": "D: совместимая деталь иногда требует регистрации в системе производителя.",
+            "options": [
+              "All manuals require a paid subscription.",
+              "Technicians cannot read electronic diagrams.",
+              "A replacement may depend on access to an online registration system."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q10",
+            "kind": "tfng",
+            "prompt": "Community events aim only to fix as many objects as possible.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E: цель также в знаниях и уверенности участников.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q11",
+            "kind": "gap",
+            "prompt": "What simple cable check may volunteers begin with?",
+            "answer": [
+              "power cable"
+            ],
+            "explanation": "В E в качестве простого первого шага названа проверка power cable.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s2-q12",
+            "kind": "choice",
+            "prompt": "Why can repair success rates be misleading?",
+            "answer": [
+              "Different events may receive very different kinds of faults."
+            ],
+            "explanation": "E сравнивает свободные пуговицы и сложные электронные поломки.",
+            "options": [
+              "Visitors always exaggerate faults.",
+              "Different events may receive very different kinds of faults.",
+              "Volunteers never record repairs."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s2-q13",
+            "kind": "tfng",
+            "prompt": "Repairing an old refrigerator always has a smaller environmental impact than replacement.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "F: при низкой энергоэффективности расчёт может быть сложнее.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-ar1-s3",
+        "title": "Listening to a landscape",
+        "text": "A. Ecologists have traditionally recorded wildlife by visiting a location and noting what they see or hear. The method remains valuable, but an observer can be in only one place at a time. Automatic sound recorders offer a different view. Small devices attached to trees can collect audio at regular intervals for months, capturing birds, insects, rain, vehicles and human activity. The result is a soundscape rather than a list of species. Interpreting it requires researchers to distinguish meaningful ecological signals from changes caused by weather, equipment or the timing of the recording.\n\nB. The attraction is partly practical. A recorder can sample dawn without requiring a researcher to walk through a site in darkness, and it can operate in several locations simultaneously. It also leaves a permanent record that another scientist can examine later. Yet the device does not hear exactly as a person does. Microphone sensitivity varies, leaves can rub against the case, and wind may overwhelm quiet calls. For comparisons across sites, teams need consistent settings and careful placement. A recorder close to a road cannot simply be compared with one deep in a forest without accounting for their different surroundings.\n\nC. Some projects calculate an acoustic index: a number describing a feature such as the variation of sound across frequencies and time. These indices can summarize huge collections of recordings quickly. A more varied recording, however, does not necessarily indicate more species. Heavy rain may create a complex pattern, while a single loud insect can dominate several frequency bands. Indices are most useful when their relationship to actual biological observations has been tested in the relevant habitat. An index developed for a dry grassland may behave differently in a tropical forest, where rain and insects form much of the background.\n\nD. Identifying individual species presents another challenge. Machine-learning models can recognize familiar calls, but performance often declines when the model encounters a region missing from its training data. A bird's call may differ slightly between populations, and an unknown species may sound similar to a known one. Researchers therefore examine a sample of the model's labels manually rather than accepting every prediction. Equally important is the distinction between presence and abundance. Hearing a species confirms that it was audible near the microphone; it does not directly reveal how many individuals were present. One very vocal bird may produce hundreds of detections.\n\nE. Long-term recordings can reveal changes that a single visit would miss. In one fictional monitoring programme designed for a methods course, students compared woodland audio before and after a nearby road opened. Traffic noise increased, but the number of bird calls did not fall uniformly. Some calls shifted towards quieter periods. This did not prove that every species had adapted successfully: birds might still face other costs, and changes in vegetation could also affect recordings. The exercise taught students to frame several competing explanations before drawing a conclusion. Sound data are strongest when combined with habitat surveys and other observations.\n\nF. Recording continuously also raises questions about people. Microphones near paths may capture conversations even when the research concerns birds. Responsible projects minimize this risk by choosing locations carefully, posting appropriate notices and restricting access to raw files. They may process recordings to retain only the acoustic information needed for the study. Storage is another consideration: thousands of hours of audio require organization, backups and clear metadata. Researchers should know which device recorded a file, where it stood and when it operated. A mysterious sound without that context may be interesting, but it is difficult to use as reliable scientific evidence.",
+        "questions": [
+          {
+            "id": "ielts-ar1-s3-q1",
+            "kind": "gap",
+            "prompt": "What term describes the mixture of sounds collected rather than a species list?",
+            "answer": [
+              "soundscape"
+            ],
+            "explanation": "A называет общий звуковой ландшафт soundscape.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s3-q2",
+            "kind": "tfng",
+            "prompt": "Automatic recorders can collect sounds over several months.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "В A прямо указано for months.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q3",
+            "kind": "tfng",
+            "prompt": "A recorder captures sound in exactly the same way as a person.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: device does not hear exactly as a person does.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q4",
+            "kind": "gap",
+            "prompt": "What may overwhelm quiet calls?",
+            "answer": [
+              "wind"
+            ],
+            "explanation": "B: wind may overwhelm quiet calls.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s3-q5",
+            "kind": "matching",
+            "prompt": "Which paragraph questions whether sound variety equals species variety?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "В C разнообразие записи не обязательно означает больше видов.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q6",
+            "kind": "tfng",
+            "prompt": "An acoustic index developed in one habitat is guaranteed to work in another.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C: индекс сухого луга может иначе работать в тропическом лесу.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q7",
+            "kind": "choice",
+            "prompt": "Why do researchers manually check some machine labels?",
+            "answer": [
+              "Models may make errors with unfamiliar calls or regions."
+            ],
+            "explanation": "D: качество снижается вне обучающих данных и похожие звуки путаются.",
+            "options": [
+              "Manual checking makes microphones louder.",
+              "Models may make errors with unfamiliar calls or regions.",
+              "All species use identical calls."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q8",
+            "kind": "gap",
+            "prompt": "What does hearing a species establish more directly than abundance?",
+            "answer": [
+              "presence"
+            ],
+            "explanation": "D различает presence и abundance.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar1-s3-q9",
+            "kind": "tfng",
+            "prompt": "One bird may be responsible for many detections.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "D: one very vocal bird may produce hundreds of detections.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q10",
+            "kind": "tfng",
+            "prompt": "The monitoring programme mentioned in paragraph E was a government-funded field trial.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E называет программу fictional и разработанной для methods course.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q11",
+            "kind": "choice",
+            "prompt": "What did the students learn from the road exercise?",
+            "answer": [
+              "They should consider competing explanations before concluding."
+            ],
+            "explanation": "E: frame several competing explanations before drawing a conclusion.",
+            "options": [
+              "Every bird species adapts to traffic.",
+              "Noise has no effect on birds.",
+              "They should consider competing explanations before concluding."
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q12",
+            "kind": "gap",
+            "prompt": "What type of surveys should sound data be combined with?",
+            "answer": [
+              "habitat surveys"
+            ],
+            "explanation": "E указывает habitat surveys and other observations.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar1-s3-q13",
+            "kind": "tfng",
+            "prompt": "The researchers in paragraph F store recordings for exactly five years.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "F обсуждает хранение, но срок в годах не задан.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar1-s3-q14",
+            "kind": "choice",
+            "prompt": "Why are device, location and time records important?",
+            "answer": [
+              "They provide context needed for reliable scientific use."
+            ],
+            "explanation": "F: без контекста звук трудно использовать как надёжное доказательство.",
+            "options": [
+              "They eliminate all background noise.",
+              "They provide context needed for reliable scientific use.",
+              "They identify every species automatically."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-ar2",
+    "variant": "academic",
+    "skill": "Reading",
+    "title": "Academic Reading · Города, время и сотрудничество",
+    "minutes": 60,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-ar2-s1",
+        "title": "Flowers between buildings",
+        "text": "A. A strip of flowers beside a city pavement can appear insignificant compared with a nature reserve. For a pollinating insect, however, small patches may form part of a useful network. Urban gardens, railway verges, balconies and parks can offer food at different points in the year. The important issue is not whether a city looks green from above, but whether its plants provide accessible pollen and nectar when insects need them. A large area of closely cut grass may contribute less than a modest garden containing a succession of flowering plants. The value of urban habitat therefore depends on its management as well as its size.\n\nB. Pollination involves transferring pollen between flowers, enabling many plants to produce seeds. Bees are important participants, but they are not the only ones. Flies, beetles, butterflies and moths can also contribute. Different insects have different requirements: a flower suitable for a long-tongued bee may be difficult for a small fly to use. Some ornamental varieties have dense layers of petals that restrict access to the parts containing food. Selecting plants solely for colour can therefore produce a visually impressive display with limited benefit to pollinators. Diversity of flower shape, flowering time and plant structure offers a wider range of opportunities.\n\nC. Food is only one part of the problem. Insects also require places to reproduce and shelter. Certain solitary bees nest in bare soil, while others use hollow stems or existing cavities. Tidying every corner of a garden can remove these resources. Leaving some stems standing over winter and avoiding unnecessary disturbance of suitable ground may be helpful. Commercial bee hotels attract attention, but their design and maintenance matter. Tunnels that remain damp or are difficult to clean can support parasites. A collection of small, well-maintained nesting sites may be more appropriate than one large structure installed mainly as a decoration.\n\nD. Urban researchers must also separate the effects of habitat from the effects of observation. Gardens with enthusiastic owners may be visited by volunteers more often than neglected sites. A place with more recorded species is not necessarily richer if it has simply been searched for longer. Survey protocols therefore specify the length of a visit, the area examined and suitable weather conditions. Rain and strong wind reduce insect activity and make comparisons unreliable. Repeated visits across the flowering season provide a better picture than a single count during an unusually warm afternoon. Even then, identification errors must be considered when interpreting records.\n\nE. Connecting habitats is not always as simple as drawing a green line on a planning map. A road may be easy for one species to cross and a substantial barrier for another. The distance between patches, the availability of resting places and the surrounding buildings all influence movement. Some urban projects focus on stepping stones: small planted areas that reduce the gap between larger sites. These patches cannot replace every function of an extensive habitat, but they can make the wider landscape more usable. Their success should be assessed through actual insect activity rather than the number of containers installed.\n\nF. Public support can determine whether a promising scheme survives. Areas managed for wildlife may look untidy to residents accustomed to short grass and regular trimming. Clear signs explaining the purpose of a site can help, especially when paths and edges are maintained visibly. Councils also need to plan for watering, replacement plants and staff time after the opening ceremony. A flower bed that disappears after one dry summer offers only temporary value. The strongest approach treats urban pollination as a continuing relationship between plants, insects and people. It asks not only what to plant, but who will care for it and how its effects will be measured.",
+        "questions": [
+          {
+            "id": "ielts-ar2-s1-q1",
+            "kind": "choice",
+            "prompt": "What determines the value of green urban land for pollinators?",
+            "answer": [
+              "Useful plants and appropriate management."
+            ],
+            "explanation": "A: важны доступные ресурсы и управление, не только размер.",
+            "options": [
+              "Its appearance in aerial photographs.",
+              "Useful plants and appropriate management.",
+              "Its distance from every building."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q2",
+            "kind": "tfng",
+            "prompt": "Closely cut grass can be less useful than a smaller flowering garden.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "A прямо сравнивает большой газон и скромный цветущий сад.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q3",
+            "kind": "gap",
+            "prompt": "What is transferred between flowers during pollination?",
+            "answer": [
+              "pollen"
+            ],
+            "explanation": "В B дано определение pollination через перенос pollen.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar2-s1-q4",
+            "kind": "tfng",
+            "prompt": "Bees are the only insects that can pollinate plants.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B также называет мух, жуков, бабочек и мотыльков.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q5",
+            "kind": "gap",
+            "prompt": "What may block access to food in some ornamental flowers?",
+            "answer": [
+              "petals"
+            ],
+            "explanation": "B: dense layers of petals restrict access.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-ar2-s1-q6",
+            "kind": "matching",
+            "prompt": "Which paragraph discusses places where insects reproduce?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "C посвящён гнездованию и укрытию.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q7",
+            "kind": "tfng",
+            "prompt": "Every commercial bee hotel improves insect survival.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "C говорит о рисках конструкции, но не приводит сравнение выживаемости всех гостиниц.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q8",
+            "kind": "choice",
+            "prompt": "Why can frequent volunteer visits distort species comparisons?",
+            "answer": [
+              "Some sites are searched for longer than others."
+            ],
+            "explanation": "D: больше записей может отражать больше времени поиска.",
+            "options": [
+              "Volunteers remove all flowers.",
+              "Some sites are searched for longer than others.",
+              "Insects cannot be observed twice."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q9",
+            "kind": "gap",
+            "prompt": "Name one weather condition that reduces insect activity.",
+            "answer": [
+              "rain",
+              "strong wind"
+            ],
+            "explanation": "D указывает rain and strong wind.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s1-q10",
+            "kind": "tfng",
+            "prompt": "A single warm-afternoon count gives the best seasonal picture.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D предпочитает повторные визиты в течение сезона.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q11",
+            "kind": "gap",
+            "prompt": "What are small planted areas between larger sites called?",
+            "answer": [
+              "stepping stones"
+            ],
+            "explanation": "E называет такие участки stepping stones.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s1-q12",
+            "kind": "tfng",
+            "prompt": "The passage gives the exact number of species using urban stepping stones.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "E не приводит численного количества видов.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s1-q13",
+            "kind": "choice",
+            "prompt": "What does paragraph F emphasize?",
+            "answer": [
+              "Long-term care and public understanding are essential."
+            ],
+            "explanation": "F рассматривает поддержку жителей и обслуживание после открытия.",
+            "options": [
+              "Opening ceremonies attract all insects.",
+              "Wildlife sites should never have maintained paths.",
+              "Long-term care and public understanding are essential."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-ar2-s2",
+        "title": "When towns learned to share time",
+        "text": "A. The public clock once provided a shared answer to a surprisingly difficult question: what time is it here? Before portable watches became common, a clock mounted on a church or civic building was both a practical instrument and a public statement. Its face had to be visible, its mechanism reliable and its bell audible. Yet a town did not necessarily share the same time as its neighbour. Local time could be based on the sun's position, so noon occurred slightly earlier in places farther east. Small differences caused little trouble when most journeys were slow and appointments were arranged within a limited area.\n\nB. A mechanical clock did not simply copy the natural movement of the sun. The length of the solar day varies slightly through the year, while a clock is designed to divide time into regular units. Keeping it accurate required attention. Temperature affected metal parts, dust entered mechanisms and lubrication deteriorated. Clock keepers adjusted equipment, wound weights or springs and compared the displayed time with a trusted reference. Their work was often invisible until something failed. An impressive clock tower could dominate a town's skyline while depending on a person climbing narrow stairs to perform ordinary maintenance.\n\nC. Transport made local differences more troublesome. When railways connected distant places, a timetable based on many local times was difficult to read and potentially dangerous to operate. A train leaving one town could arrive at another whose clock used a different reference. Railway companies therefore promoted a common standard. This did not mean that every public clock changed immediately. Familiar practices, civic pride and uncertainty about authority could delay adoption. For a period, some clocks displayed more than one time or used additional hands to distinguish the local convention from railway time. Standardization was a social negotiation as well as a technical improvement.\n\nD. The process also changed how people understood punctuality. A meeting described as taking place after the market or near sunset allowed a range of interpretation. A printed departure at 10:17 offered much less flexibility. Employers and schools increasingly organized activities around precise schedules, although the effects differed between occupations and communities. Historians caution against imagining a single moment when everyone became governed by the clock. Agricultural tasks continued to respond to weather and daylight, and household routines could remain flexible. Clock time spread unevenly, interacting with existing habits rather than simply replacing them overnight.\n\nE. Public clocks still serve purposes beyond providing information. A station clock may help passengers coordinate their movements; a town-hall clock can act as a landmark or meeting point. Restoring an old clock can also become a local heritage project. In such cases, accuracy may compete with the desire to preserve original materials. Replacing a worn mechanism with an electronic unit can make maintenance easier, but it removes part of the object's historical character. Conservation teams must decide whether their priority is an accurate display, an operating historic mechanism or a combination of the two. These goals are related, but they are not identical.\n\nF. Digital networks have made exact time available almost everywhere, yet shared clocks retain symbolic force. People may check a phone for accuracy while still looking towards a familiar tower when a bell rings. The clock connects a private action to a public space. It also reminds us that standards are built and maintained by institutions, infrastructure and people. A number appearing on a screen can seem effortless, but its reliability depends on systems far beyond the screen itself. The history of public time is therefore not merely a story of better machines. It is a story of coordination: how communities decide which signals to trust and how they organize daily life around them.",
+        "questions": [
+          {
+            "id": "ielts-ar2-s2-q1",
+            "kind": "tfng",
+            "prompt": "Local noon traditionally occurred earlier in places farther east.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "A объясняет различие местного солнечного времени.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q2",
+            "kind": "tfng",
+            "prompt": "Most early appointments involved travel across several countries.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: appointments were arranged within a limited area.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q3",
+            "kind": "gap",
+            "prompt": "What natural measure differs slightly in length through the year?",
+            "answer": [
+              "solar day"
+            ],
+            "explanation": "B: the length of the solar day varies slightly.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s2-q4",
+            "kind": "choice",
+            "prompt": "Why was regular maintenance necessary?",
+            "answer": [
+              "Temperature, dust and ageing lubrication affected mechanisms."
+            ],
+            "explanation": "B перечисляет физические причины потери точности.",
+            "options": [
+              "Clock towers were moved weekly.",
+              "Temperature, dust and ageing lubrication affected mechanisms.",
+              "Bells could not ring in winter."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q5",
+            "kind": "gap",
+            "prompt": "Who wound and adjusted the mechanisms?",
+            "answer": [
+              "clock keepers"
+            ],
+            "explanation": "B описывает работу clock keepers.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s2-q6",
+            "kind": "matching",
+            "prompt": "Which paragraph describes temporary use of more than one time?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "C: некоторые часы показывали местное и железнодорожное время.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q7",
+            "kind": "tfng",
+            "prompt": "All towns immediately accepted railway time.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C прямо говорит, что не все общественные часы сменили время немедленно.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q8",
+            "kind": "tfng",
+            "prompt": "The first railway company to standardize time is named.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "Название первой компании в тексте отсутствует.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q9",
+            "kind": "choice",
+            "prompt": "What does the 10:17 departure illustrate?",
+            "answer": [
+              "A precise schedule allows less interpretation."
+            ],
+            "explanation": "D противопоставляет точное отправление гибким природным ориентирам.",
+            "options": [
+              "All journeys took seventeen minutes.",
+              "A precise schedule allows less interpretation.",
+              "People stopped using printed information."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q10",
+            "kind": "tfng",
+            "prompt": "The influence of clock time spread uniformly across all occupations.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D подчёркивает различия между профессиями и сообществами.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q11",
+            "kind": "gap",
+            "prompt": "What modern replacement can simplify maintenance of an old clock?",
+            "answer": [
+              "electronic unit"
+            ],
+            "explanation": "E: replacing the worn mechanism with an electronic unit.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s2-q12",
+            "kind": "choice",
+            "prompt": "What conflict may conservation teams face?",
+            "answer": [
+              "Accuracy versus preserving historical mechanisms."
+            ],
+            "explanation": "E различает точный дисплей и сохранённый исторический механизм.",
+            "options": [
+              "Passengers versus farmers.",
+              "Different bell colours.",
+              "Accuracy versus preserving historical mechanisms."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s2-q13",
+            "kind": "tfng",
+            "prompt": "According to paragraph F, accurate digital time depends on systems beyond the screen.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "F прямо указывает инфраструктуру и людей за внешней простотой экрана.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-ar2-s3",
+        "title": "Who knows what?",
+        "text": "A. A team can possess extensive knowledge and still struggle to use it. During a complicated project, one person may know how a machine was configured, another may remember why a client rejected an early proposal, and a third may hold the only reliable estimate of a delivery time. The difficulty is not always a lack of information. It may be a lack of knowledge about who knows what. Researchers use the term transactive memory to describe a system in which people distribute knowledge while maintaining an understanding of where different expertise can be found. The team remembers partly through its relationships.\n\nB. Such a system does not require every member to learn every detail. In fact, specialization can reduce unnecessary duplication. If a colleague is trusted to maintain accurate financial records, others can concentrate on design or communication. However, specialization works only when responsibilities are sufficiently clear and knowledge can be accessed when needed. A team that depends on one person without knowing when that person is unavailable has created a vulnerability rather than an efficient memory system. Useful coordination includes backup arrangements and shared understanding of which questions should be directed to which specialist.\n\nC. Trust develops through evidence, not merely through job titles. Team members learn whether a colleague's advice is accurate, whether uncertainty is acknowledged and whether promises are kept. Someone who gives a confident answer to every question may appear knowledgeable initially but become less useful if errors accumulate. By contrast, a person who says 'I need to check that' can strengthen trust when the later answer is reliable. This does not imply that hesitation is always a sign of expertise. It means that teams benefit from distinguishing honest uncertainty from careless confidence rather than rewarding certainty alone.\n\nD. Shared work can create this understanding gradually. In a laboratory exercise, participants who perform a task together may learn both the procedure and their partners' areas of strength. If the group is later rearranged, its performance can decline even when the individual members retain their skills. The disruption may result from losing an established map of expertise rather than from a sudden loss of ability. Real organizations face similar problems when teams change rapidly. A short handover listing tasks is helpful, but it may not communicate the reasons behind decisions or the informal routes through which difficult questions were resolved.\n\nE. Digital documentation can preserve some of this context, but adding more documents is not automatically the answer. A large archive with unclear titles and outdated versions can make expertise harder to locate. Teams need conventions for naming, ownership and revision. They also need opportunities to explain why a document exists and when it should be used. Search tools help retrieve words; they do not guarantee that a reader understands the assumptions behind them. In a healthy knowledge system, written records and conversation support each other. Neither a private chat nor a shared folder should be treated as a complete substitute for the other.\n\nF. The concept is especially useful when assessing remote work. Physical distance may reduce accidental conversations, but it does not make an effective memory system impossible. Deliberate introductions, visible responsibility lists and regular discussion of unresolved questions can help. At the same time, constant meetings can consume the attention needed for skilled work. The aim is not maximum communication but communication that reveals relevant expertise at the right moment. A capable team knows enough about its collective knowledge to ask well-directed questions, to notice when an important source is missing and to preserve critical understanding when people move on.",
+        "questions": [
+          {
+            "id": "ielts-ar2-s3-q1",
+            "kind": "choice",
+            "prompt": "What problem introduces the passage?",
+            "answer": [
+              "A team may not know where its own knowledge is located."
+            ],
+            "explanation": "A: проблема — who knows what, даже при наличии информации.",
+            "options": [
+              "Every team member lacks technical skills.",
+              "A team may not know where its own knowledge is located.",
+              "Clients refuse all team proposals."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q2",
+            "kind": "gap",
+            "prompt": "What term describes the distributed knowledge system?",
+            "answer": [
+              "transactive memory"
+            ],
+            "explanation": "A даёт термин transactive memory.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s3-q3",
+            "kind": "tfng",
+            "prompt": "The system requires every member to memorize every detail.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B прямо говорит, что каждый не обязан знать все детали.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q4",
+            "kind": "gap",
+            "prompt": "What arrangements reduce dependence on one unavailable specialist?",
+            "answer": [
+              "backup arrangements"
+            ],
+            "explanation": "B указывает backup arrangements.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s3-q5",
+            "kind": "tfng",
+            "prompt": "A specialist’s job title alone guarantees colleagues’ trust.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C: Trust develops through evidence, not merely job titles.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q6",
+            "kind": "choice",
+            "prompt": "Why can admitting uncertainty strengthen trust?",
+            "answer": [
+              "A later checked answer can demonstrate reliability."
+            ],
+            "explanation": "C рассматривает I need to check that и надёжный последующий ответ.",
+            "options": [
+              "It always proves greater intelligence.",
+              "It avoids answering forever.",
+              "A later checked answer can demonstrate reliability."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q7",
+            "kind": "tfng",
+            "prompt": "The passage says hesitation always signals expertise.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C специально отвергает такое заключение.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q8",
+            "kind": "matching",
+            "prompt": "Which paragraph considers disruption caused by rearranging a group?",
+            "answer": [
+              "D"
+            ],
+            "explanation": "D описывает перестановку участников лабораторной группы.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q9",
+            "kind": "tfng",
+            "prompt": "All participants in the laboratory exercise had worked together for ten years.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "D не сообщает длительность их знакомства.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q10",
+            "kind": "gap",
+            "prompt": "What may be lost when a group is rearranged?",
+            "answer": [
+              "map of expertise"
+            ],
+            "explanation": "D: losing an established map of expertise.",
+            "maxWords": 3
+          },
+          {
+            "id": "ielts-ar2-s3-q11",
+            "kind": "choice",
+            "prompt": "What can make a large archive unhelpful?",
+            "answer": [
+              "Unclear titles and outdated versions."
+            ],
+            "explanation": "E прямо называет unclear titles and outdated versions.",
+            "options": [
+              "The use of written language.",
+              "Unclear titles and outdated versions.",
+              "Having more than one author."
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q12",
+            "kind": "tfng",
+            "prompt": "Search tools ensure readers understand a document’s assumptions.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E: search does not guarantee understanding assumptions.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-ar2-s3-q13",
+            "kind": "gap",
+            "prompt": "What kind of conversations may physical distance reduce?",
+            "answer": [
+              "accidental conversations"
+            ],
+            "explanation": "F: distance may reduce accidental conversations.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-ar2-s3-q14",
+            "kind": "choice",
+            "prompt": "What is the main communication goal proposed in paragraph F?",
+            "answer": [
+              "Revealing relevant expertise at the right moment."
+            ],
+            "explanation": "F противопоставляет полезную своевременную связь максимальному количеству коммуникации.",
+            "options": [
+              "Scheduling the largest possible number of meetings.",
+              "Eliminating all informal contact.",
+              "Revealing relevant expertise at the right moment."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-gr1",
+    "variant": "general",
+    "skill": "Reading",
+    "title": "General Training Reading · Сообщество и работа",
+    "minutes": 60,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-gr1-s1",
+        "title": "Community notices",
+        "text": "RIVERSIDE COMMUNITY CENTRE — APRIL NOTICEBOARD\n\nA. Saturday repair table\nBring a small household item to our volunteer repair table on the first Saturday of each month, 10:00–13:00. We can examine clothes, lamps and simple wooden objects. We cannot accept microwaves or gas appliances. There is no charge for advice, but visitors pay for any new parts. Book a twenty-minute appointment through reception; walk-in visitors may have to wait. Please bring the cable if your item needs one.\n\nB. Evening language exchange\nOur informal language exchange takes place every Wednesday from 18:30 in Room 4. It is for adults who want to practise conversation, not a taught course. The first half-hour is in English; after the break, participants choose other languages. No booking is needed. Tea is provided, and you may bring your own reusable cup. The group does not meet during the centre's annual maintenance week, 21–27 April.\n\nC. Tool library\nResidents with a centre membership card may borrow tools for up to seven days. The collection includes drills, gardening tools and a carpet cleaner. A refundable deposit is required for powered tools. All items must be collected and returned at the tool desk, which opens Tuesday and Thursday, 16:00–19:00. Do not leave returns at the main reception. Staff check each tool with you when it is issued and returned. Contact the desk before the due date if you need extra time; extensions depend on other bookings.\n\nD. Quiet study room\nRoom 2 is reserved for quiet study on weekday mornings, 09:00–12:00. You do not need to be a member. Calls and group discussions are not allowed, and headphones must not be audible to other users. Seats cannot be reserved by leaving bags unattended. A printer is available at reception for a small per-page fee. The room is sometimes used for public meetings after noon, so belongings must be removed by 12:00.\n\nE. Neighbourhood walk\nJoin a guide for a two-hour walk along the river on Sunday 13 April, starting at 14:00 outside the centre. The route is mostly level, but one short section has steps. Wear suitable shoes and carry drinking water. Children are welcome with an adult. The walk will go ahead in light rain; a cancellation notice will appear on the centre's entrance door by 11:00 if conditions are unsafe.",
+        "questions": [
+          {
+            "id": "ielts-gr1-s1-q1",
+            "kind": "matching",
+            "prompt": "Which notice offers informal conversation rather than lessons?",
+            "answer": [
+              "B"
+            ],
+            "explanation": "B: language exchange is not a taught course.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q2",
+            "kind": "gap",
+            "prompt": "How long is a repair appointment?",
+            "answer": [
+              "twenty minutes"
+            ],
+            "explanation": "A: twenty-minute appointment.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s1-q3",
+            "kind": "tfng",
+            "prompt": "Advice at the repair table is free.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "A: no charge for advice; новые детали оплачиваются отдельно.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q4",
+            "kind": "tfng",
+            "prompt": "Visitors may bring gas appliances to the repair table.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: cannot accept ... gas appliances.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q5",
+            "kind": "gap",
+            "prompt": "Where is the language exchange held?",
+            "answer": [
+              "Room 4"
+            ],
+            "explanation": "В объявлении B указано место встречи: Room 4. Это номер комнаты, а не время или цена.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s1-q6",
+            "kind": "tfng",
+            "prompt": "The language exchange meets during the annual maintenance week.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: does not meet 21–27 April.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q7",
+            "kind": "matching",
+            "prompt": "Which notice says that membership is needed?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "C: tool library доступна с membership card.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q8",
+            "kind": "gap",
+            "prompt": "What is required for borrowing powered tools?",
+            "answer": [
+              "refundable deposit"
+            ],
+            "explanation": "C: refundable deposit is required.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s1-q9",
+            "kind": "choice",
+            "prompt": "Where should borrowed tools be returned?",
+            "answer": [
+              "The tool desk."
+            ],
+            "explanation": "C прямо запрещает оставлять их на reception.",
+            "options": [
+              "The main reception.",
+              "The tool desk.",
+              "Outside Room 2."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q10",
+            "kind": "tfng",
+            "prompt": "Tool loans can always be extended.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C: extensions depend on other bookings.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q11",
+            "kind": "gap",
+            "prompt": "By what time must belongings leave the study room?",
+            "answer": [
+              "12:00"
+            ],
+            "explanation": "D: belongings removed by 12:00.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr1-s1-q12",
+            "kind": "tfng",
+            "prompt": "The guided walk is cancelled whenever it rains.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E: walk goes ahead in light rain.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s1-q13",
+            "kind": "tfng",
+            "prompt": "The neighbourhood walk includes a free lunch.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "В E говорится о воде и обуви, но не об обеде.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-gr1-s2",
+        "title": "Starting a new job",
+        "text": "NORTHFIELD SERVICES — A GUIDE FOR NEW EMPLOYEES\n\nA. Your first week\nReport to the staff entrance at 08:45 on your first day. Your supervisor will meet you there and issue a temporary badge. Permanent badges are supplied after your identity documents have been checked. Do not lend either badge to another person. If you lose it, inform reception immediately, even if you think it is somewhere inside the building. You will attend a safety briefing before beginning any work in the warehouse.\n\nB. Working hours and breaks\nThe normal working day is 09:00–17:00, with a thirty-minute unpaid lunch break. Team leaders agree break times so that customer support remains available. If you need to change your starting time for a single day, ask your team leader in advance. Repeated changes require written approval from the department manager. Overtime must be authorized before it is worked; recording extra hours without approval does not guarantee payment.\n\nC. Travel and expenses\nEmployees using public transport for an approved business journey can claim the fare by attaching a receipt to the online expense form. Submit the form within thirty days of the journey. The daily journey between your home and normal workplace is not a business journey. Taxi use requires prior approval unless there is an emergency. For any missing receipt, explain the reason in the form rather than attaching a bank statement containing unrelated personal purchases.\n\nD. Learning and equipment\nTraining requests should be discussed at the monthly development meeting. The company may pay course fees when the course supports your current role or an agreed future responsibility. Funding is not automatic. Shared laptops must be booked on the equipment calendar and returned to the IT desk before 16:30 on the final booking day. Save work to the approved company drive, not solely to a borrowed laptop. Report damage to IT; do not attempt repairs yourself.\n\nE. Absence and wellbeing\nIf you are too unwell to work, telephone your team leader before 08:30. An email alone is not enough unless a call is impossible. You should give an expected return date if you can, but you are not required to discuss private medical details with colleagues. For planned appointments, request leave through the staff portal. The quiet room on the second floor is available for short breaks, but it must not be used as an unbooked meeting room.",
+        "questions": [
+          {
+            "id": "ielts-gr1-s2-q1",
+            "kind": "gap",
+            "prompt": "Where should a new employee arrive on the first day?",
+            "answer": [
+              "staff entrance"
+            ],
+            "explanation": "A: report to the staff entrance.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s2-q2",
+            "kind": "tfng",
+            "prompt": "A permanent badge is issued before identity documents are checked.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: permanent badges supplied after checking documents.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q3",
+            "kind": "choice",
+            "prompt": "What should an employee do after losing a badge?",
+            "answer": [
+              "Inform reception immediately."
+            ],
+            "explanation": "A: сообщить сразу, даже если бейдж, вероятно, внутри здания.",
+            "options": [
+              "Wait until the next development meeting.",
+              "Borrow a colleague’s badge.",
+              "Inform reception immediately."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q4",
+            "kind": "gap",
+            "prompt": "What must warehouse staff attend before beginning work?",
+            "answer": [
+              "safety briefing"
+            ],
+            "explanation": "A: safety briefing before warehouse work.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s2-q5",
+            "kind": "tfng",
+            "prompt": "Lunch is a paid thirty-minute break.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: thirty-minute unpaid lunch break.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q6",
+            "kind": "matching",
+            "prompt": "Which section explains approval for changes to working times?",
+            "answer": [
+              "B"
+            ],
+            "explanation": "B описывает single-day и repeated changes.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q7",
+            "kind": "tfng",
+            "prompt": "All recorded overtime is guaranteed to be paid.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: without approval payment is not guaranteed.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q8",
+            "kind": "gap",
+            "prompt": "Within how many days should an expense form be submitted?",
+            "answer": [
+              "thirty days"
+            ],
+            "explanation": "C: within thirty days of the journey.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s2-q9",
+            "kind": "tfng",
+            "prompt": "Travel from home to the normal workplace can be claimed as a business journey.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C прямо исключает обычную дорогу на работу.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q10",
+            "kind": "choice",
+            "prompt": "What should accompany an approved public-transport expense claim?",
+            "answer": [
+              "A receipt."
+            ],
+            "explanation": "C: attach a receipt to online form.",
+            "options": [
+              "A receipt.",
+              "A colleague’s timetable.",
+              "A complete personal bank statement."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q11",
+            "kind": "gap",
+            "prompt": "Where must borrowed laptops be returned?",
+            "answer": [
+              "IT desk"
+            ],
+            "explanation": "D: returned to the IT desk.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s2-q12",
+            "kind": "tfng",
+            "prompt": "Every requested training course is funded by the company.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D: funding is not automatic.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s2-q13",
+            "kind": "gap",
+            "prompt": "Before what time should an unwell employee call?",
+            "answer": [
+              "08:30"
+            ],
+            "explanation": "E: telephone before 08:30.",
+            "maxWords": 1
+          }
+        ]
+      },
+      {
+        "id": "ielts-gr1-s3",
+        "title": "A guide that opens a path",
+        "text": "A. When I offered to help record a coastal walking route, I imagined spending most of my time admiring the sea. Instead, the first morning involved measuring the distance from a bus stop to a public toilet. Our small volunteer group was updating a guide for people who wanted to walk independently, including visitors who might find an unexpected step or a locked gate difficult. Attractive photographs were welcome, but reliable practical information was our priority. We soon learned that saying a path was easy told readers much less than describing its surface, width and steepest slope.\n\nB. Our coordinator gave us a recording sheet and asked us to avoid vague judgments. We noted whether a gate opened towards the walker, whether its latch could be reached from a seated position and whether a resting place had a back support. We also timed the crossing at a busy road. A fast walker might not notice that the green signal was brief, but someone moving slowly needed to know before arriving there. We did not describe the whole route as suitable or unsuitable for everyone. Our task was to provide details so that each reader could make an informed decision based on their own circumstances.\n\nC. Finding those details sometimes required asking uncomfortable questions. At one café, the manager initially described the entrance as step-free. There was indeed no step at the front door, but the route from the pavement crossed a deep gravel area. After we explained why that mattered, the manager showed us a firmer side entrance used for deliveries. It could be made available to customers, provided staff were told in advance. We recorded both the arrangement and the need to contact the café. An alternative that exists only in a staff member's memory is of limited use to a visitor who arrives without knowing to ask.\n\nD. Weather complicated the survey. A firm-looking track after several dry days became muddy when we returned in November. The winter visit also revealed that a public toilet advertised on an old map was closed outside the summer season. We therefore added dates to our observations and distinguished permanent features from conditions that could change. The guide could not promise the exact state of every metre of path on every day. It could explain likely problems, identify where information had last been checked and tell readers whom to contact for an update. That seemed more honest than pretending uncertainty could be removed.\n\nE. We asked local residents and walking groups to review the draft. Their comments uncovered a mistake in our own assumptions: we had emphasized benches while overlooking a long stretch with no shelter from wind. Another reader wanted information about mobile reception because they usually walked alone. We could not measure every concern with equal precision, but their questions helped us decide what deserved a warning. Listening to people with different needs improved the guide far more than simply adding extra photographs. It also reminded us that accessibility is not a fixed property experienced identically by all visitors.\n\nF. The finished guide includes short routes as well as the complete coastal walk. It identifies bus stops, toilets, food outlets and possible places to leave the path. A free digital version allows corrections to appear quickly, while a printed copy remains useful where phone batteries or reception fail. We did not replace the pleasure of exploration with a list of restrictions. Better information made exploration possible for people who might otherwise have stayed away. My most satisfying moment was not seeing my photograph on the cover, but receiving a note from a walker who had planned a comfortable day using details we had almost forgotten to record.",
+        "questions": [
+          {
+            "id": "ielts-gr1-s3-q1",
+            "kind": "choice",
+            "prompt": "What was the volunteers’ main priority?",
+            "answer": [
+              "Reliable practical information."
+            ],
+            "explanation": "A прямо противопоставляет практическую надёжность красивым фотографиям.",
+            "options": [
+              "Professional landscape photography.",
+              "Reliable practical information.",
+              "Advertising new hotels."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q2",
+            "kind": "gap",
+            "prompt": "What location did the narrator measure from a bus stop?",
+            "answer": [
+              "public toilet"
+            ],
+            "explanation": "A: distance from a bus stop to a public toilet.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s3-q3",
+            "kind": "tfng",
+            "prompt": "The group relied mainly on descriptions such as easy.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A–B объясняют необходимость точных сведений вместо расплывчатых оценок.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q4",
+            "kind": "gap",
+            "prompt": "What part of a gate might need to be reached while seated?",
+            "answer": [
+              "latch"
+            ],
+            "explanation": "B: whether its latch could be reached from a seated position.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr1-s3-q5",
+            "kind": "tfng",
+            "prompt": "The route was declared suitable for every visitor.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: volunteers did not label it suitable or unsuitable for everyone.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q6",
+            "kind": "choice",
+            "prompt": "What made the café’s main approach difficult?",
+            "answer": [
+              "A deep gravel area."
+            ],
+            "explanation": "C: путь с тротуара пересекал deep gravel area.",
+            "options": [
+              "A broken front door.",
+              "A deep gravel area.",
+              "A permanent locked gate."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q7",
+            "kind": "gap",
+            "prompt": "Which alternative entrance could customers use by arrangement?",
+            "answer": [
+              "side entrance"
+            ],
+            "explanation": "C: firmer side entrance used for deliveries.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr1-s3-q8",
+            "kind": "tfng",
+            "prompt": "The café permanently closed after the survey.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "Будущее кафе и закрытие не описаны.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q9",
+            "kind": "matching",
+            "prompt": "Which paragraph explains the importance of a second-season visit?",
+            "answer": [
+              "D"
+            ],
+            "explanation": "D: ноябрьская проверка выявила грязь и сезонное закрытие туалета.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q10",
+            "kind": "tfng",
+            "prompt": "The volunteers could guarantee the path’s exact daily condition.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D прямо говорит, что такой гарантии нет.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q11",
+            "kind": "gap",
+            "prompt": "What was missing on a long exposed stretch, according to a reviewer?",
+            "answer": [
+              "shelter from wind"
+            ],
+            "explanation": "E: long stretch with no shelter from wind.",
+            "maxWords": 3
+          },
+          {
+            "id": "ielts-gr1-s3-q12",
+            "kind": "choice",
+            "prompt": "Why did one reader ask about mobile reception?",
+            "answer": [
+              "They usually walked alone."
+            ],
+            "explanation": "E: wanted reception information because they walked alone.",
+            "options": [
+              "They managed the café.",
+              "They usually walked alone.",
+              "They were selling phones."
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q13",
+            "kind": "tfng",
+            "prompt": "Only the complete coastal walk appears in the finished guide.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "F: guide includes short routes as well as complete walk.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr1-s3-q14",
+            "kind": "choice",
+            "prompt": "What gave the narrator the greatest satisfaction?",
+            "answer": [
+              "A walker used the practical details to plan a comfortable day."
+            ],
+            "explanation": "F: письмо пешехода важнее фотографии на обложке.",
+            "options": [
+              "Winning a photography prize.",
+              "A walker used the practical details to plan a comfortable day.",
+              "Removing every warning from the guide."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-gr2",
+    "variant": "general",
+    "skill": "Reading",
+    "title": "General Training Reading · Поездки, волонтёрство и сад",
+    "minutes": 60,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-gr2-s1",
+        "title": "Planning a local visit",
+        "text": "HILL COUNTRY VISITOR INFORMATION\n\nA. Museum shuttle\nA small shuttle bus links the railway station with the hilltop museum from Tuesday to Sunday. It leaves the station at 10:15, 12:15 and 14:15. The final return journey leaves the museum at 17:00. A shuttle ticket includes museum admission but not special workshops. Seats cannot be reserved; boarding is in order of arrival. Folded pushchairs can be carried, but bicycles are not accepted. On Mondays, visitors should use local bus 6 and walk the final kilometre.\n\nB. Lakeside campsite\nThe campsite opens from 1 May to 30 September. Online booking is required for Friday and Saturday nights; at other times, visitors can register at the office on arrival if space remains. Quiet hours are 22:00–07:00. Fires are allowed only in the marked cooking area, and portable barbecues must not be used on the grass. Drinking water is available beside the office. The lake is suitable for swimming only inside the supervised zone when a lifeguard is on duty.\n\nC. Orchard tour\nThe farm offers a ninety-minute guided orchard tour every Thursday at 11:00. Please book by 16:00 on the previous day. Visitors receive a small bag of seasonal fruit at the end. Dogs are not permitted in the orchard, including on a lead; assistance dogs are welcome. Most of the route is on grass, which can be slippery after rain. The tour runs in light rain but may be cancelled in strong winds. In that case, prepaid tickets are refunded.\n\nD. Cycle hire\nCycles can be hired from the old post office, 09:00–18:00 daily. Bring photo identification and a payment card for the security deposit. Helmets and locks are included. Children under sixteen must be accompanied by an adult when collecting a cycle. Hired cycles must stay within the district and cannot be taken on overnight trips. Return the cycle by 17:30 so staff have time to check it before closing.\n\nE. Walking map updates\nOur printed walking map remains useful, but a landslip has closed the lower river path between Mill Bridge and East Gate. Follow the signed diversion through Market Lane. The diversion adds approximately twenty minutes. Repairs are planned, but no reopening date has been confirmed. Check the information board outside the visitor office for the latest changes before beginning a walk.",
+        "questions": [
+          {
+            "id": "ielts-gr2-s1-q1",
+            "kind": "gap",
+            "prompt": "At what time does the final shuttle leave the museum?",
+            "answer": [
+              "17:00"
+            ],
+            "explanation": "A: final return journey leaves museum at 17:00.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s1-q2",
+            "kind": "tfng",
+            "prompt": "The shuttle ticket includes all special workshops.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: includes admission but not special workshops.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q3",
+            "kind": "choice",
+            "prompt": "How are shuttle seats allocated?",
+            "answer": [
+              "In order of arrival."
+            ],
+            "explanation": "A: boarding is in order of arrival.",
+            "options": [
+              "By online reservation only.",
+              "In order of arrival.",
+              "By age, oldest first."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q4",
+            "kind": "tfng",
+            "prompt": "The shuttle operates on Mondays.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: Tuesday to Sunday; Monday requires another bus.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q5",
+            "kind": "gap",
+            "prompt": "Which nights require online campsite booking?",
+            "answer": [
+              "Friday and Saturday"
+            ],
+            "explanation": "B: online booking required for Friday and Saturday nights.",
+            "maxWords": 3
+          },
+          {
+            "id": "ielts-gr2-s1-q6",
+            "kind": "tfng",
+            "prompt": "Portable barbecues may be used anywhere on campsite grass.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: must not be used on grass.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q7",
+            "kind": "matching",
+            "prompt": "Which notice includes a gift at the end of an activity?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "C: a small bag of seasonal fruit.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q8",
+            "kind": "gap",
+            "prompt": "By what time on Wednesday must a Thursday orchard tour be booked?",
+            "answer": [
+              "16:00"
+            ],
+            "explanation": "C: book by 16:00 on previous day.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s1-q9",
+            "kind": "tfng",
+            "prompt": "Assistance dogs are allowed in the orchard.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "C специально допускает assistance dogs.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q10",
+            "kind": "gap",
+            "prompt": "What document is needed to hire a cycle?",
+            "answer": [
+              "photo identification"
+            ],
+            "explanation": "D: bring photo identification.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s1-q11",
+            "kind": "choice",
+            "prompt": "Why must hired cycles be returned by 17:30?",
+            "answer": [
+              "Staff need time to check them before closing."
+            ],
+            "explanation": "D прямо объясняет время возврата.",
+            "options": [
+              "The district closes at that time.",
+              "The locks stop working.",
+              "Staff need time to check them before closing."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s1-q12",
+            "kind": "gap",
+            "prompt": "Which lane does the walking diversion use?",
+            "answer": [
+              "Market Lane"
+            ],
+            "explanation": "E: diversion through Market Lane.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s1-q13",
+            "kind": "tfng",
+            "prompt": "The lower river path will reopen next Friday.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "E: дата открытия не подтверждена; пятница не указана.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-gr2-s2",
+        "title": "A volunteer’s first shift",
+        "text": "GREENBOX FOOD PROJECT — VOLUNTEER HANDBOOK\n\nA. Registering for a shift\nAll volunteers must attend an induction before their first shift. The induction covers hygiene, lifting and the procedure for reporting concerns. Afterwards, use the volunteer portal to choose available shifts. The packing shift begins at 08:00 and the delivery shift at 10:30. Please arrive ten minutes early to sign in. If you cannot attend, cancel in the portal at least twenty-four hours beforehand. For a cancellation on the same day, telephone the shift coordinator as well.\n\nB. Food handling\nWash your hands on arrival and after using a phone, taking a break or handling waste. Disposable gloves do not replace handwashing. Tie back long hair and leave jewellery, except a plain wedding ring, in your locker. Volunteers with sickness or diarrhoea must stay away until forty-eight hours after symptoms have stopped. Tell the coordinator if an item appears damaged or its label is unclear. Do not guess an expiry date or remove an unfamiliar label to make a package look tidier.\n\nC. Packing and lifting\nCheck the packing list before filling each box. Fresh produce goes in the ventilated containers, not in sealed plastic bags. Place heavy tins at the bottom, with fragile items above them. If a box feels too heavy, ask another volunteer for help or use a trolley. The maximum box weight is twelve kilograms, but a lighter load may still be unsuitable for an individual volunteer. Never stand on a chair to reach a high shelf; ask the stockroom supervisor for the approved steps.\n\nD. Deliveries\nDrivers must show a valid licence before being added to the driving rota. A route sheet lists delivery addresses and any access instructions. Keep it out of public view and return it to the coordinator after the shift. If nobody answers at an address, call the coordinator; do not leave food outside unless the route sheet specifically authorizes it. Volunteers must not photograph recipients or share their personal details on social media.\n\nE. Problems and suggestions\nReport accidents and near misses immediately, even if nobody appears injured. The first-aid kit is beside the kitchen entrance. For routine suggestions, use the ideas folder in the staff room or speak at the monthly volunteer meeting. Concerns about another person's conduct should be raised privately with the project manager, rather than discussed in the ideas folder. Volunteers may ask for a different task if they feel unable to carry out an assigned activity safely.",
+        "questions": [
+          {
+            "id": "ielts-gr2-s2-q1",
+            "kind": "gap",
+            "prompt": "What must volunteers attend before a first shift?",
+            "answer": [
+              "induction"
+            ],
+            "explanation": "A: induction is compulsory before first shift.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s2-q2",
+            "kind": "gap",
+            "prompt": "At what time does the delivery shift begin?",
+            "answer": [
+              "10:30"
+            ],
+            "explanation": "A различает packing 08:00 и delivery 10:30.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s2-q3",
+            "kind": "tfng",
+            "prompt": "Cancelling in the portal is sufficient for a same-day absence.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: same-day cancellation also requires telephone call.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q4",
+            "kind": "tfng",
+            "prompt": "Gloves remove the need for handwashing.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "B: gloves do not replace handwashing.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q5",
+            "kind": "gap",
+            "prompt": "How long after symptoms stop must an affected volunteer wait?",
+            "answer": [
+              "forty-eight hours"
+            ],
+            "explanation": "B: forty-eight hours after symptoms have stopped.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s2-q6",
+            "kind": "choice",
+            "prompt": "What should a volunteer do with an unclear label?",
+            "answer": [
+              "Tell the coordinator."
+            ],
+            "explanation": "B: do not guess or remove it; tell coordinator.",
+            "options": [
+              "Invent a likely expiry date.",
+              "Tell the coordinator.",
+              "Remove it immediately."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q7",
+            "kind": "gap",
+            "prompt": "What type of containers should hold fresh produce?",
+            "answer": [
+              "ventilated containers"
+            ],
+            "explanation": "C: fresh produce goes in ventilated containers.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s2-q8",
+            "kind": "tfng",
+            "prompt": "A twelve-kilogram box is guaranteed to be safe for every volunteer.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "C: even lighter loads may be unsuitable for individuals.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q9",
+            "kind": "choice",
+            "prompt": "What should be used to reach a high shelf?",
+            "answer": [
+              "Approved steps from the supervisor."
+            ],
+            "explanation": "C запрещает стул и указывает approved steps.",
+            "options": [
+              "Any nearby chair.",
+              "A stack of boxes.",
+              "Approved steps from the supervisor."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q10",
+            "kind": "gap",
+            "prompt": "What must drivers show before joining the rota?",
+            "answer": [
+              "valid licence"
+            ],
+            "explanation": "D: show valid licence.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s2-q11",
+            "kind": "tfng",
+            "prompt": "Food may always be left outside if a recipient does not answer.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D: only if specifically authorized on route sheet.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q12",
+            "kind": "matching",
+            "prompt": "Which section explains how to report a near miss?",
+            "answer": [
+              "E"
+            ],
+            "explanation": "E: report accidents and near misses immediately.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s2-q13",
+            "kind": "tfng",
+            "prompt": "Volunteers receive a free meal after every shift.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "О питании волонтёров handbook не сообщает.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-gr2-s3",
+        "title": "More than a packet of seeds",
+        "text": "A. The first seed swap I attended took place in a village hall on a wet Sunday afternoon. Tables held envelopes labelled with names such as climbing bean, autumn lettuce and yellow tomato. Some packets were neat and printed; others had been folded from old calendars. What impressed me was not the quantity of seed but the conversations around it. People discussed which plants had survived a dry summer, which tasted best and which had grown too tall for a small garden. The event looked like a simple exchange, yet it carried a great deal of practical local knowledge.\n\nB. Saving seed means allowing a plant to complete its reproductive cycle and keeping the resulting seed for future sowing. That sounds straightforward, but different plants require different methods. Some beans are relatively easy because their flowers often pollinate themselves before opening fully. Other crops can cross-pollinate with related plants nearby, so the next generation may not match the one the gardener intended to preserve. A packet labelled with a familiar variety name can therefore be misleading if its history is uncertain. Experienced savers record not just a name but where and how the seed was produced.\n\nC. Selecting plants also involves choices about what should be maintained. Keeping seed only from the earliest tomato may gradually favour early ripening, but it might overlook flavour or disease resistance. Collecting from a very small number of plants can reduce the range of inherited variation in a population. Gardeners do not need a laboratory to understand the basic lesson: observe several healthy plants and avoid assuming that one attractive specimen represents every desirable feature. Good records make it easier to notice unintended changes over successive seasons. They can also prevent a disappointing result from being blamed on the wrong cause.\n\nD. Storage is another part of the work that visitors rarely see. Seed generally keeps better when it is dry, cool and protected from pests, but requirements and useful storage periods differ between species. A sealed container is not a solution if damp seed is placed inside it. Some local groups test a small sample before distributing old stock. They place seeds under suitable germination conditions, count how many grow and record the date of the test. The result is not a promise that every recipient will achieve the same percentage in a garden. It is a practical indication of whether the packet is still worth sharing.\n\nE. Seed swaps can make gardening more affordable and introduce varieties not sold in nearby shops. They also give beginners a reason to ask questions. However, organizers have responsibilities. Packets should identify the crop, the collection year and any uncertainty about the variety. Imported seed may be subject to plant-health rules, and visibly diseased material should never be passed on simply because it is free. Some groups keep a separate advice table so that questions about growing conditions do not block the exchange queue. Clear information supports generosity; it does not make the event less friendly.\n\nF. I left the hall with three packets and a page of notes. The beans were useful, but the most valuable gift was an invitation to visit a neighbour's garden later in the season. Watching how another person watered, supported and harvested a crop helped me understand details that a label could not explain. Saving seed preserves more than plant material when it creates these relationships. It can connect past experience with new experiments, provided people remain honest about what they know and what they are still learning. A successful seed swap is therefore not a warehouse of guaranteed results. It is a place where useful material and careful observation travel together.",
+        "questions": [
+          {
+            "id": "ielts-gr2-s3-q1",
+            "kind": "choice",
+            "prompt": "What most impressed the narrator at the swap?",
+            "answer": [
+              "The practical conversations around the seed."
+            ],
+            "explanation": "A: impressed not quantity but conversations.",
+            "options": [
+              "The number of professionally printed labels.",
+              "The practical conversations around the seed.",
+              "The size of the village hall."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q2",
+            "kind": "tfng",
+            "prompt": "Every packet at the event was professionally printed.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "A: некоторые сложены из старых календарей.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q3",
+            "kind": "gap",
+            "prompt": "What crop is described as relatively easy for seed saving?",
+            "answer": [
+              "beans"
+            ],
+            "explanation": "B: some beans are relatively easy.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s3-q4",
+            "kind": "tfng",
+            "prompt": "Cross-pollination can cause the next generation to differ from the intended variety.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "B объясняет результат скрещивания с соседними родственными растениями.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q5",
+            "kind": "gap",
+            "prompt": "Besides its name, what should experienced savers record about seed production?",
+            "answer": [
+              "where and how"
+            ],
+            "explanation": "B: where and how the seed was produced.",
+            "maxWords": 3
+          },
+          {
+            "id": "ielts-gr2-s3-q6",
+            "kind": "matching",
+            "prompt": "Which paragraph discusses unintended consequences of selecting one feature?",
+            "answer": [
+              "C"
+            ],
+            "explanation": "C: выбор самых ранних томатов может упустить вкус и устойчивость.",
+            "options": [
+              "A",
+              "B",
+              "C",
+              "D",
+              "E",
+              "F"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q7",
+            "kind": "tfng",
+            "prompt": "Saving from very few plants may reduce inherited variation.",
+            "answer": [
+              "TRUE"
+            ],
+            "explanation": "C: very small number can reduce variation.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q8",
+            "kind": "tfng",
+            "prompt": "All seeds have the same useful storage period.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "D: requirements and storage periods differ between species.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q9",
+            "kind": "gap",
+            "prompt": "What process is used to test whether seeds can grow?",
+            "answer": [
+              "germination"
+            ],
+            "explanation": "D: suitable germination conditions и подсчёт ростков.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-gr2-s3-q10",
+            "kind": "choice",
+            "prompt": "Why is a test percentage not a guarantee for a gardener?",
+            "answer": [
+              "Garden results may differ from the test conditions."
+            ],
+            "explanation": "D подчёркивает, что в саду процент может быть иным.",
+            "options": [
+              "Tests are always deliberately inaccurate.",
+              "Garden results may differ from the test conditions.",
+              "Only imported seeds can germinate."
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q11",
+            "kind": "gap",
+            "prompt": "What year should a packet identify?",
+            "answer": [
+              "collection year"
+            ],
+            "explanation": "E: identify crop, collection year and uncertainty.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-gr2-s3-q12",
+            "kind": "tfng",
+            "prompt": "Free seed may be shared even when it is visibly diseased.",
+            "answer": [
+              "FALSE"
+            ],
+            "explanation": "E: visibly diseased material should never be passed on.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q13",
+            "kind": "tfng",
+            "prompt": "The narrator returned to the event exactly a year later.",
+            "answer": [
+              "NOT GIVEN"
+            ],
+            "explanation": "F сообщает об приглашении в сад, не о повторном посещении мероприятия.",
+            "options": [
+              "TRUE",
+              "FALSE",
+              "NOT GIVEN"
+            ]
+          },
+          {
+            "id": "ielts-gr2-s3-q14",
+            "kind": "choice",
+            "prompt": "What is the main point of the final paragraph?",
+            "answer": [
+              "Seed exchange can share relationships and observation as well as material."
+            ],
+            "explanation": "F говорит о связях, опыте и наблюдении вместе с семенами.",
+            "options": [
+              "Every packet guarantees a successful crop.",
+              "Labels make garden visits unnecessary.",
+              "Seed exchange can share relationships and observation as well as material."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-l1",
+    "variant": "both",
+    "skill": "Listening",
+    "title": "Listening · Курсы, наследие и городская среда",
+    "minutes": 30,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-l1-s1",
+        "title": "Booking a weekend course",
+        "script": "Receptionist: Good morning, Willow Outdoor Centre. How can I help?\nCustomer: Hello. I'd like to book a weekend course for myself. I saw an advert for kayaking, but I think the navigation course would suit me better.\nReceptionist: Certainly. The next navigation weekend is on the eighteenth and nineteenth of May. The kayaking weekend is the week before, so it's easy to mix them up.\nCustomer: The navigation dates are fine. My name is Nina Ellis. That's Ellis, E-L-L-I-S.\nReceptionist: Thank you. Have you done any navigation training before?\nCustomer: Only a short session at school. I can follow a marked path, but I get confused when several tracks meet. I'd like to feel confident using a map rather than depending on my phone.\nReceptionist: Then the beginner group is right for you. We keep it small, with a maximum of eight people. There are two places left at the moment. The intermediate group is larger, but it assumes you can already take a compass bearing.\nCustomer: Beginner sounds good. What time do we start on Saturday?\nReceptionist: We ask everyone to arrive at nine thirty. The teaching begins at ten, but you need time to sign in and check your equipment. Please come to the visitor cabin, not the main office. The office is on the other side of the site and won't be staffed that morning.\nCustomer: Is there parking near the cabin?\nReceptionist: Yes, but it's a small car park. If you come by bus, the number forty-two stops at the village shop. From there, follow the signs along Mill Road. It's about a ten-minute walk. Don't use the old footpath shown on some online maps; a bridge is being repaired.\nCustomer: Thanks. Does the price include accommodation?\nReceptionist: No. The course costs seventy-five pounds for the two days, including maps and the loan of a compass. Accommodation is separate. We can send a list of local places to stay, but you book with them directly.\nCustomer: Seventy-five, fine. Do I need to buy any equipment?\nReceptionist: Please bring waterproof trousers. A waterproof jacket is important too, of course, but people often remember the jacket and forget their legs. Walking boots are recommended. We provide the compass, so don't buy one just for this weekend.\nCustomer: And food? The advert mentioned a café.\nReceptionist: The café will be closed for maintenance that weekend. Bring a packed lunch on both days. We'll provide hot drinks during the classroom sessions, and there is drinking water outside the cabin. You should carry a bottle on the walks.\nCustomer: Do we spend the whole weekend outdoors?\nReceptionist: About half the time. We introduce a skill indoors, practise it on the site, then use it on a longer walk. On Sunday the group plans a route together. We don't turn it into a race; explaining your decisions is more important than finishing first.\nCustomer: That sounds reassuring. How do I pay?\nReceptionist: I'll send a payment link. We need payment within three days to hold the place. You'll also receive a short health form. You don't need to put private medical details in an email; the form explains how to contact the instructor confidentially.\nCustomer: One last question: can I cancel if something changes?\nReceptionist: If you cancel at least seven days before the course, we refund the fee minus a ten-pound administration charge. Later cancellations aren't normally refunded, but you may transfer your place to another suitable beginner if you tell us first.\nCustomer: That's clear. Please book me in.",
+        "questions": [
+          {
+            "id": "ielts-l1-s1-q1",
+            "kind": "gap",
+            "prompt": "Which course does Nina choose?",
+            "answer": [
+              "navigation"
+            ],
+            "explanation": "Она выбирает navigation, а не первоначально замеченный kayaking.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s1-q2",
+            "kind": "gap",
+            "prompt": "What is Nina’s surname?",
+            "answer": [
+              "Ellis"
+            ],
+            "explanation": "Фамилия продиктована E-L-L-I-S.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s1-q3",
+            "kind": "gap",
+            "prompt": "What is the maximum size of the beginner group?",
+            "answer": [
+              "eight",
+              "8"
+            ],
+            "explanation": "Администратор говорит maximum of eight people.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s1-q4",
+            "kind": "gap",
+            "prompt": "At what time should participants arrive on Saturday?",
+            "answer": [
+              "9:30",
+              "09:30",
+              "nine thirty"
+            ],
+            "explanation": "Прибытие 9:30; обучение начинается в 10:00.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s1-q5",
+            "kind": "gap",
+            "prompt": "Which building is the meeting point?",
+            "answer": [
+              "visitor cabin"
+            ],
+            "explanation": "Нужно прийти в visitor cabin, не main office.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s1-q6",
+            "kind": "choice",
+            "prompt": "Why should Nina avoid the old footpath?",
+            "answer": [
+              "A bridge is being repaired."
+            ],
+            "explanation": "Администратор объясняет, что мост ремонтируют.",
+            "options": [
+              "It is reserved for cyclists.",
+              "A bridge is being repaired.",
+              "It leads to a private beach."
+            ]
+          },
+          {
+            "id": "ielts-l1-s1-q7",
+            "kind": "gap",
+            "prompt": "How much does the two-day course cost in pounds?",
+            "answer": [
+              "75",
+              "seventy-five"
+            ],
+            "explanation": "Цена курса £75; accommodation отдельно.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s1-q8",
+            "kind": "gap",
+            "prompt": "What waterproof item do people often forget?",
+            "answer": [
+              "trousers"
+            ],
+            "explanation": "Специально подчёркнуты waterproof trousers.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s1-q9",
+            "kind": "gap",
+            "prompt": "What should Nina bring for lunch?",
+            "answer": [
+              "packed lunch"
+            ],
+            "explanation": "Кафе закрыто; нужен packed lunch на оба дня.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s1-q10",
+            "kind": "gap",
+            "prompt": "How many days before the course must a cancellation be made for a partial refund?",
+            "answer": [
+              "seven",
+              "7"
+            ],
+            "explanation": "Возврат за вычетом £10 при отмене минимум за seven days.",
+            "maxWords": 1
+          }
+        ]
+      },
+      {
+        "id": "ielts-l1-s2",
+        "title": "Visiting a canal heritage centre",
+        "script": "Guide: Welcome to the Canal Heritage Centre. I'm Sam, and before you explore I'd like to explain how the site works. You're standing in the entrance hall of what used to be a warehouse. Boats once unloaded sacks of grain at the doors behind me. Today the building contains our permanent exhibition, a small shop and rooms for school visits. The working boatyard is outside, across the courtyard. It still repairs wooden boats, so please remember that part of the site is a workplace, not just a display.\n\nThe exhibition follows a suggested route, though you can move around at your own pace. Begin with the map room on your left. A large floor map shows how the canal connected the town with farms and factories farther inland. Please walk around the edge rather than across the map. It has been designed for viewing, not for feet. There are raised copies on the tables for anyone who prefers to explore the routes by touch.\n\nAfter the map room, you'll come to a reconstructed boat cabin. Visitors are often surprised by how little space a family had. The narrow bed folds away during the day, and the cooking area served several purposes. You may open the cupboards marked with blue circles. Other cupboards contain wiring for the display and should remain closed. Children can try the dressing-up clothes near the cabin, but please leave the small original objects in their cases.\n\nOur most popular activity is the lock demonstration. The next one begins at eleven forty-five, not eleven thirty as an older leaflet says. We changed the time to avoid a clash with school groups. Meet beside the model lock in the courtyard five minutes beforehand. The demonstration takes about twenty minutes. You'll see why water levels have to be managed carefully when a boat moves between higher and lower sections of canal. A volunteer may ask for help turning the model gates, but nobody will be asked to enter the water.\n\nIf you would like a boat trip, tickets are sold at the shop. They are not included in the entrance fee. The short trip lasts forty minutes and leaves from the west jetty. Follow the yellow signs through the courtyard; the east jetty is used by the repair team. Passengers must remain seated while the boat is moving. There is room for folded pushchairs, but we cannot carry bicycles. In strong wind, the skipper may cancel a trip even if the weather seems pleasant on land.\n\nPhotography is welcome in most areas. In the temporary gallery, however, please do not use flash because some of the paper documents are sensitive to light. The current exhibition is about the people who maintained the canal during winter, when ice could stop traffic for days. It includes letters from workers to their families. We have printed transcripts in large type beside the cases, so you don't need to struggle with the handwriting.\n\nFood and drink are allowed in the picnic garden, which is reached through the door behind the shop. There isn't a café here, but the shop sells bottled drinks. Please take rubbish to the recycling point at the garden exit. Toilets, including an accessible toilet, are beside the entrance hall. If you need assistance, any volunteer wearing a green badge can help. Finally, the centre closes at five, but the last admission to the exhibition is at four. Enjoy your visit, and please ask questions.",
+        "questions": [
+          {
+            "id": "ielts-l1-s2-q1",
+            "kind": "gap",
+            "prompt": "What was the main building originally?",
+            "answer": [
+              "warehouse"
+            ],
+            "explanation": "Вступление: used to be a warehouse.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s2-q2",
+            "kind": "gap",
+            "prompt": "Which room should visitors begin with?",
+            "answer": [
+              "map room"
+            ],
+            "explanation": "Guide: Begin with the map room.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s2-q3",
+            "kind": "choice",
+            "prompt": "What are visitors asked not to walk across?",
+            "answer": [
+              "The floor map."
+            ],
+            "explanation": "Floor map предназначена для просмотра, не для ходьбы.",
+            "options": [
+              "The courtyard.",
+              "The floor map.",
+              "The entrance hall."
+            ]
+          },
+          {
+            "id": "ielts-l1-s2-q4",
+            "kind": "gap",
+            "prompt": "What colour marks cabin cupboards that may be opened?",
+            "answer": [
+              "blue"
+            ],
+            "explanation": "Можно открывать cupboards marked with blue circles.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s2-q5",
+            "kind": "gap",
+            "prompt": "When does the next lock demonstration start?",
+            "answer": [
+              "11:45",
+              "eleven forty-five"
+            ],
+            "explanation": "Исправлено старое время11:30 на11:45.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s2-q6",
+            "kind": "gap",
+            "prompt": "How many minutes does the lock demonstration take?",
+            "answer": [
+              "twenty",
+              "20"
+            ],
+            "explanation": "The demonstration takes about twenty minutes.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s2-q7",
+            "kind": "gap",
+            "prompt": "From which jetty does the visitor boat leave?",
+            "answer": [
+              "west jetty"
+            ],
+            "explanation": "East jetty предназначена repair team.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s2-q8",
+            "kind": "choice",
+            "prompt": "Why may a boat trip be cancelled?",
+            "answer": [
+              "Strong wind."
+            ],
+            "explanation": "Skipper may cancel in strong wind.",
+            "options": [
+              "The shop is busy.",
+              "Strong wind.",
+              "The gallery has an exhibition."
+            ]
+          },
+          {
+            "id": "ielts-l1-s2-q9",
+            "kind": "gap",
+            "prompt": "What must not be used for photography in the temporary gallery?",
+            "answer": [
+              "flash"
+            ],
+            "explanation": "Paper documents sensitive to light; no flash.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s2-q10",
+            "kind": "gap",
+            "prompt": "What colour badges identify volunteers who can help?",
+            "answer": [
+              "green"
+            ],
+            "explanation": "Any volunteer wearing a green badge can help.",
+            "maxWords": 1
+          }
+        ]
+      },
+      {
+        "id": "ielts-l1-s3",
+        "title": "Designing a student travel survey",
+        "script": "Maya: We need to settle our plan for the student travel survey before we meet Dr Reed tomorrow. I read the examples she sent. Most asked students how they travelled to campus, but I think we should investigate why they chose that method.\nLeo: Agreed. Our first idea was to measure the number of cars arriving at the gate. That would give us a count, but it wouldn't explain the decisions behind it. We could focus on first-year students because they may still be forming their routines.\nMaya: That's manageable. We can't claim to represent every student if we only sample first-years, though. We should say that clearly in the report. How many responses do we need?\nLeo: Dr Reed suggested at least eighty. I was hoping for a hundred, but I'd rather have eighty complete questionnaires than a larger pile with half the questions unanswered.\nMaya: Let's aim for eighty completed responses. The questionnaire should be short enough to finish in five minutes. We initially had twenty questions, and even I got bored testing it.\nLeo: I've cut it to twelve. The first questions cover the usual travel method, journey time and whether the person has access to a car. We should avoid asking for a home address. A broad postcode area gives enough information without identifying their house.\nMaya: Good. For reasons, I wrote options like cost, reliability and environmental impact. But we need an other box. Someone might cycle because they enjoy it, not because it's the cheapest or fastest.\nLeo: And should respondents choose only one reason?\nMaya: I don't think so. Ask them to select up to three, then mark the most important. Otherwise we make complicated decisions look simpler than they are.\nLeo: What about how we recruit people? We could leave a link in the cycling club's group chat.\nMaya: That would bias the sample towards cyclists. Let's ask the first-year seminar tutors to share the link in their general classes. We can approach several departments so we don't only hear from people studying our subject.\nLeo: Yes. We should run a pilot before sending it out. My flatmates offered to try it, but they're all second-years. Does that matter?\nMaya: For checking wording, probably not much. We aren't including their answers in the final data. Ask them to tell us where the questions are confusing, not just whether they like it.\nLeo: One question says, 'Don't you think the bus is too expensive?' Dr Reed will hate that.\nMaya: It leads the respondent. Change it to 'How would you rate the cost of the bus?' with a balanced scale. We must include 'I don't use it' too, or people will invent an opinion.\nLeo: When should we collect responses?\nMaya: The week starting the sixth of October. Let's leave the link open for seven days, rather than only two. We should avoid the reading week because travel patterns will be different.\nLeo: For the analysis, I'll make bar charts for the travel methods. Comparing average journey times might be useful, but if there are very long outliers, the median could tell a clearer story.\nMaya: Let's present both, explaining the difference. I'll write the limitations: self-reporting, one year group and the fact that one ordinary week may not capture winter behaviour.\nLeo: Then our recommendation shouldn't be 'build a new car park' before we even see the results.\nMaya: Exactly. We can recommend further investigation where the evidence is weak. A careful conclusion is better than a dramatic one we can't support.",
+        "questions": [
+          {
+            "id": "ielts-l1-s3-q1",
+            "kind": "choice",
+            "prompt": "What do the students now want to investigate?",
+            "answer": [
+              "Reasons for choosing a travel method."
+            ],
+            "explanation": "Они отказались от простого подсчёта машин в пользу причин.",
+            "options": [
+              "Only the total number of parking spaces.",
+              "Reasons for choosing a travel method.",
+              "The history of the campus gate."
+            ]
+          },
+          {
+            "id": "ielts-l1-s3-q2",
+            "kind": "gap",
+            "prompt": "Which year group will the survey focus on?",
+            "answer": [
+              "first-year students"
+            ],
+            "explanation": "Leo предлагает first-year students; Maya согласна.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s3-q3",
+            "kind": "gap",
+            "prompt": "How many complete questionnaires do they aim to collect?",
+            "answer": [
+              "eighty",
+              "80"
+            ],
+            "explanation": "Обсудили100, но выбрали80 complete.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s3-q4",
+            "kind": "gap",
+            "prompt": "How many questions are in the revised questionnaire?",
+            "answer": [
+              "twelve",
+              "12"
+            ],
+            "explanation": "Первоначально20, после сокращения12.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s3-q5",
+            "kind": "choice",
+            "prompt": "Why will they avoid collecting home addresses?",
+            "answer": [
+              "A broad area gives enough information without identifying a house."
+            ],
+            "explanation": "Им достаточно broad postcode area, защищающей приватность.",
+            "options": [
+              "Students do not have addresses.",
+              "A broad area gives enough information without identifying a house.",
+              "All students live in one building."
+            ]
+          },
+          {
+            "id": "ielts-l1-s3-q6",
+            "kind": "gap",
+            "prompt": "What maximum number of reasons can respondents select?",
+            "answer": [
+              "three",
+              "3"
+            ],
+            "explanation": "Select up to three then mark most important.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s3-q7",
+            "kind": "choice",
+            "prompt": "Why is the cycling-club chat rejected as the main recruitment channel?",
+            "answer": [
+              "It would bias the sample towards cyclists."
+            ],
+            "explanation": "Maya прямо указывает bias towards cyclists.",
+            "options": [
+              "The club has no members.",
+              "It would bias the sample towards cyclists.",
+              "Cyclists never answer surveys."
+            ]
+          },
+          {
+            "id": "ielts-l1-s3-q8",
+            "kind": "gap",
+            "prompt": "What type of test will they run before distributing the survey?",
+            "answer": [
+              "pilot"
+            ],
+            "explanation": "Run a pilot to check wording.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s3-q9",
+            "kind": "gap",
+            "prompt": "For how many days will the survey link remain open?",
+            "answer": [
+              "seven",
+              "7"
+            ],
+            "explanation": "Они выбрали seven days вместоtwo.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s3-q10",
+            "kind": "choice",
+            "prompt": "What do they agree about the final recommendation?",
+            "answer": [
+              "It should follow the evidence rather than be chosen in advance."
+            ],
+            "explanation": "Заключение не должно заранее требовать car park.",
+            "options": [
+              "It must demand a new car park.",
+              "It should follow the evidence rather than be chosen in advance.",
+              "It should ignore limitations."
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ielts-l1-s4",
+        "title": "Rain gardens in cities",
+        "script": "Lecturer: Today's lecture concerns rain gardens, which are shallow planted areas designed to receive water running off hard surfaces. The term can be misleading. A rain garden is not a permanent pond, and it should not remain full of water for long periods. Its purpose is to slow runoff, allow some water to soak into the ground and support processes that can improve water quality. In a city, these functions matter because roofs, roads and car parks prevent rainfall from entering soil where it lands.\n\nIn an undeveloped landscape, vegetation intercepts some rain, soil stores some, and water moves along many small pathways. Urban drainage often collects runoff rapidly and sends it through pipes. That approach can protect an individual street while transferring a large pulse of water downstream. Rain gardens belong to a wider group of measures that try to manage water closer to its source. They cannot solve every flood problem, but they can reduce pressure on conventional drainage when designed and maintained appropriately.\n\nSite selection comes before choosing attractive plants. The first question is where the runoff originates and what it may contain. Water from an ordinary roof presents different concerns from runoff from an industrial loading area. Designers must also check underground services and keep an appropriate distance from building foundations. A spot where water already stands for weeks may have very poor drainage; digging a garden there without investigation could create a longer-lasting pool rather than the intended temporary storage.\n\nA simple infiltration test helps estimate how quickly water can enter the ground. A hole is filled with water, and the fall in water level is observed over time. The result is only an estimate because conditions vary, but it provides more useful information than guessing from the surface appearance. Where natural soil drains too slowly, a design may need an underdrain. This is a pipe beneath the planting layer that carries excess water away at a controlled rate. It changes the way the garden functions, so it should be included in the design rather than added as an afterthought.\n\nThe planting layer is usually a specified mixture rather than whatever soil happens to be available. It must allow water movement while supporting roots and biological activity. Plants should tolerate both wet and dry periods, because the garden may receive heavy runoff during a storm and then little water for days. Native species can offer benefits, but simply choosing a plant labelled native does not guarantee that it suits a particular site's light, salt exposure or maintenance conditions. The location still matters.\n\nMaintenance is often underestimated. Inlets can become blocked with leaves or litter, preventing water from entering. Sediment may accumulate where runoff first arrives. Teams should inspect these points after major storms and remove material before it causes failure. Mulch may need replacement, and young plants may need watering while they establish. A design that assumes nobody will ever return after construction is not a realistic design for a public street.\n\nFinally, evaluation must look beyond whether the garden appears green. Researchers may measure the volume of runoff retained, the time taken to drain and changes in selected pollutants. Comparing results requires information about rainfall and the area supplying water to the garden. A small storm and an extreme storm are not equivalent tests. The most useful projects publish both successes and limits, helping other towns understand where the approach is appropriate. Rain gardens are valuable pieces of infrastructure precisely because they combine engineering, ecology and continuing human care.",
+        "questions": [
+          {
+            "id": "ielts-l1-s4-q1",
+            "kind": "choice",
+            "prompt": "What is a rain garden intended to be?",
+            "answer": [
+              "A shallow planted area that temporarily receives runoff."
+            ],
+            "explanation": "Вступление отличает rain garden от постоянного pond.",
+            "options": [
+              "A permanent deep pond.",
+              "A shallow planted area that temporarily receives runoff.",
+              "A roof without drainage."
+            ]
+          },
+          {
+            "id": "ielts-l1-s4-q2",
+            "kind": "gap",
+            "prompt": "What type of urban surfaces prevent rain entering soil directly?",
+            "answer": [
+              "hard surfaces"
+            ],
+            "explanation": "Roofs, roads, car parks — hard surfaces.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s4-q3",
+            "kind": "choice",
+            "prompt": "What problem can rapid pipe drainage create?",
+            "answer": [
+              "A large pulse of water downstream."
+            ],
+            "explanation": "Лектор говорит о transferring large pulse downstream.",
+            "options": [
+              "It always removes every pollutant.",
+              "A large pulse of water downstream.",
+              "It prevents all water movement."
+            ]
+          },
+          {
+            "id": "ielts-l1-s4-q4",
+            "kind": "gap",
+            "prompt": "What building feature should a garden be kept away from?",
+            "answer": [
+              "foundations"
+            ],
+            "explanation": "Designers must keep distance from building foundations.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s4-q5",
+            "kind": "gap",
+            "prompt": "What test estimates how quickly water enters the ground?",
+            "answer": [
+              "infiltration test"
+            ],
+            "explanation": "Simple infiltration test described through filled hole.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s4-q6",
+            "kind": "gap",
+            "prompt": "What pipe may be needed when soil drains too slowly?",
+            "answer": [
+              "underdrain"
+            ],
+            "explanation": "Лектор определяет underdrain.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s4-q7",
+            "kind": "choice",
+            "prompt": "What conditions should suitable plants tolerate?",
+            "answer": [
+              "Both wet and dry periods."
+            ],
+            "explanation": "В тексте heavy runoff чередуется с сухими днями.",
+            "options": [
+              "Continuous deep water only.",
+              "Both wet and dry periods.",
+              "Permanent shade in every location."
+            ]
+          },
+          {
+            "id": "ielts-l1-s4-q8",
+            "kind": "gap",
+            "prompt": "What may block the garden’s inlets?",
+            "answer": [
+              "leaves",
+              "litter"
+            ],
+            "explanation": "Inlets can become blocked with leaves or litter.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l1-s4-q9",
+            "kind": "gap",
+            "prompt": "After what events should maintenance teams inspect key points?",
+            "answer": [
+              "major storms"
+            ],
+            "explanation": "Inspect points after major storms.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l1-s4-q10",
+            "kind": "choice",
+            "prompt": "What should evaluation take into account?",
+            "answer": [
+              "Rainfall and the area supplying runoff."
+            ],
+            "explanation": "Сравнение требует rainfall и catchment area.",
+            "options": [
+              "Only the colour of leaves.",
+              "Only the construction date.",
+              "Rainfall and the area supplying runoff."
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "id": "ielts-l2",
+    "variant": "both",
+    "skill": "Listening",
+    "title": "Listening · Библиотека, волонтёры и исследования",
+    "minutes": 30,
+    "full": true,
+    "sections": [
+      {
+        "id": "ielts-l2-s1",
+        "title": "Joining a local library",
+        "script": "Librarian: Hello. Are you here to collect a reserved book?\nVisitor: Not yet. I've just moved to the area and I'd like to join the library. My name is Omar Bennett.\nLibrarian: Welcome, Omar. That's Bennett with two n's and two t's?\nVisitor: That's right. I used the library in my old town, but I don't think the cards work here.\nLibrarian: They don't, I'm afraid. We run a separate system. To make a full membership card, we need photo identification and something showing your current address. Do you have both today?\nVisitor: I have my passport, but my utility bills haven't arrived. I've only been in the flat for a week. Would a rental agreement be accepted?\nLibrarian: Yes, provided it shows your name and the address. You can bring that later. For today, we can issue a temporary card allowing you to borrow two items. A full card allows twelve. Digital resources are available as soon as the full membership is confirmed.\nVisitor: Two is enough for now. I mainly want language-learning books. Where should I look?\nLibrarian: On the first floor, in the learning zone. The stairs are behind the information desk, and the lift is beside them. The ground-floor language shelf contains travel guides, so don't confuse the two. We also have graded readers arranged by level. You can borrow a reader and its accompanying audio together.\nVisitor: That would be useful. How long can I keep books?\nLibrarian: Normally for three weeks. You can renew them twice unless somebody else has reserved them. The online account shows the due date, and we send a reminder by email. It's still your responsibility to return items on time if the reminder doesn't reach you.\nVisitor: Are there late fees?\nLibrarian: Not for ordinary books at present, but your borrowing may be suspended if items remain overdue. Replacement charges apply if a book is lost. We prefer people to contact us early if there's a problem rather than stop using the library because they're worried.\nVisitor: I also need a quiet place to work some evenings. What time do you close?\nLibrarian: On Monday, Wednesday and Friday we close at six. Tuesday and Thursday are our late evenings, until eight. Saturday is ten to four, and we're closed on Sunday. During examination periods, the upstairs study room can be booked in one-hour blocks.\nVisitor: Is there a charge for that room?\nLibrarian: No, but you must sign in when you arrive. If you are more than fifteen minutes late without contacting us, we release the booking. The small group room is different: local organizations may hire it for meetings, and that does carry a fee.\nVisitor: What about computers? I don't have internet installed at home yet.\nLibrarian: Members can use a computer for an hour each day. You may get longer if nobody is waiting, but it isn't guaranteed. Printing costs ten pence per black-and-white page. Colour printing is thirty pence. Ask staff before printing a long document so we can help check the settings.\nVisitor: Perfect. Does the library run any conversation groups?\nLibrarian: There's an English conversation circle on Thursday at six thirty. It meets in the garden room. You don't need to book, and newcomers are welcome. It isn't a formal class, but a volunteer helps everyone take part.\nVisitor: I'll try that. Let's make the temporary card today, and I'll bring the agreement tomorrow.",
+        "questions": [
+          {
+            "id": "ielts-l2-s1-q1",
+            "kind": "gap",
+            "prompt": "What is Omar’s surname?",
+            "answer": [
+              "Bennett"
+            ],
+            "explanation": "Bennett подтверждено: two n’s and two t’s.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s1-q2",
+            "kind": "gap",
+            "prompt": "What document can prove Omar’s address?",
+            "answer": [
+              "rental agreement"
+            ],
+            "explanation": "Библиотекарь принимает rental agreement с именем и адресом.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s1-q3",
+            "kind": "gap",
+            "prompt": "How many items can a temporary member borrow?",
+            "answer": [
+              "two",
+              "2"
+            ],
+            "explanation": "Temporary card allows two; full card twelve.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s1-q4",
+            "kind": "gap",
+            "prompt": "On which floor is the learning zone?",
+            "answer": [
+              "first floor"
+            ],
+            "explanation": "Language-learning books на first floor.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s1-q5",
+            "kind": "gap",
+            "prompt": "What is the normal book-loan period?",
+            "answer": [
+              "three weeks"
+            ],
+            "explanation": "Normally for three weeks.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s1-q6",
+            "kind": "choice",
+            "prompt": "When can a book not be renewed?",
+            "answer": [
+              "When another reader has reserved it."
+            ],
+            "explanation": "Renew twice unless somebody else reserved it.",
+            "options": [
+              "When it has a blue cover.",
+              "When another reader has reserved it.",
+              "Whenever the library closes early."
+            ]
+          },
+          {
+            "id": "ielts-l2-s1-q7",
+            "kind": "choice",
+            "prompt": "Which two days have late opening until eight?",
+            "answer": [
+              "Tuesday and Thursday."
+            ],
+            "explanation": "Поздние вечера Tuesday/Thursday.",
+            "options": [
+              "Monday and Friday.",
+              "Tuesday and Thursday.",
+              "Wednesday and Saturday."
+            ]
+          },
+          {
+            "id": "ielts-l2-s1-q8",
+            "kind": "gap",
+            "prompt": "After how many minutes of unreported lateness may a study-room booking be released?",
+            "answer": [
+              "fifteen",
+              "15"
+            ],
+            "explanation": "More than fifteen minutes late without contact.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s1-q9",
+            "kind": "gap",
+            "prompt": "How much is one black-and-white printed page, in pence?",
+            "answer": [
+              "ten",
+              "10"
+            ],
+            "explanation": "Black-and-white10p; colour30p.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s1-q10",
+            "kind": "gap",
+            "prompt": "Where does the English conversation circle meet?",
+            "answer": [
+              "garden room"
+            ],
+            "explanation": "Thursday6:30 in the garden room.",
+            "maxWords": 2
+          }
+        ]
+      },
+      {
+        "id": "ielts-l2-s2",
+        "title": "A community garden introduction",
+        "script": "Coordinator: Thank you for coming to the open morning at Brookside Community Garden. I'm Elena, one of the volunteer coordinators. We began with a strip of unused land behind the sports centre. The first volunteers expected to grow only vegetables, but the project has developed into a place for wildlife, outdoor learning and meeting neighbours. We still produce food, though nobody should join expecting a private allotment. The beds are shared, and harvests are distributed among volunteers and a local food project.\n\nLet me explain membership first. There is no annual fee, but members are asked to contribute some time. A regular weekly visit is helpful, yet we understand that shift work and caring responsibilities make that difficult. You can join a Saturday session or agree a particular maintenance task with a coordinator. All new volunteers attend a short induction. It covers safe tool use, water points and what to do if someone is injured. Please do not begin using power equipment simply because you have used something similar at home.\n\nThe main volunteer sessions are Wednesday mornings, from nine to twelve, and Saturday afternoons, from two to five. The gate is unlocked fifteen minutes before each session. Outside those times, access is available only by arrangement. This is partly because the path through the sports centre is not always open. Children are welcome with a responsible adult, but the garden is not a supervised childcare activity. Dogs must remain outside the growing area, although assistance dogs are permitted.\n\nWe'll walk around in a moment. Near the entrance you'll see three noticeboards. The first has today's tasks, the second has safety information and the third advertises workshops. Check the task board before choosing a job. Seedlings can look very similar to weeds, and enthusiastic clearing has caused problems in the past. If you're uncertain, ask. We would much rather explain something twice than replace a bed of young carrots.\n\nThe tool shed stands beside the north fence. Its door opens with a code, which the session leader gives you after induction. Sharp tools must be carried with their points facing down. Return tools clean and dry, and tell the leader about damage instead of putting a broken item back on the shelf. The first-aid box is not in the shed; it is in the small kitchen, where it is easier to reach when the shed is locked.\n\nWater is collected from the roof into storage tanks. We use that water on established plants, but the outdoor tap supplies drinking water and water for washing produce. Do not drink from the tanks. During dry periods, watering priorities are listed on the task board. Newly planted beds come before established shrubs. The aim is to use water carefully, not to water everything for the same number of minutes.\n\nOur next workshop is on Saturday the twenty-second of June. It will cover composting, including how to balance wet green material with dry brown material. We originally planned a session about fruit trees, but the visiting tutor was unavailable. The compost workshop is free for members, and other visitors can attend for a small donation. Book a place because the sheltered teaching area only holds sixteen people.\n\nFinally, you don't need specialist knowledge to be useful here. Recording planting dates, repairing a sign or making tea can be as valuable as digging. If you have an idea, put it in the suggestions notebook in the kitchen. We'll discuss proposals at the monthly meeting before spending project funds. Now, if you follow me towards the entrance beds, I'll show you why labels matter.",
+        "questions": [
+          {
+            "id": "ielts-l2-s2-q1",
+            "kind": "choice",
+            "prompt": "How are the growing beds organized?",
+            "answer": [
+              "They are shared rather than private allotments."
+            ],
+            "explanation": "Coordinator: beds are shared.",
+            "options": [
+              "Each member owns one permanently.",
+              "They are shared rather than private allotments.",
+              "Only staff may harvest from them."
+            ]
+          },
+          {
+            "id": "ielts-l2-s2-q2",
+            "kind": "gap",
+            "prompt": "What must every new volunteer attend?",
+            "answer": [
+              "induction"
+            ],
+            "explanation": "All new volunteers attend short induction.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s2-q3",
+            "kind": "gap",
+            "prompt": "On which weekday is the morning volunteer session?",
+            "answer": [
+              "Wednesday"
+            ],
+            "explanation": "Wednesday9–12; Saturday afternoons.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s2-q4",
+            "kind": "choice",
+            "prompt": "What should volunteers check before selecting a job?",
+            "answer": [
+              "The task board."
+            ],
+            "explanation": "Check task board before choosing job.",
+            "options": [
+              "The weather archive.",
+              "The task board.",
+              "The sports-centre price list."
+            ]
+          },
+          {
+            "id": "ielts-l2-s2-q5",
+            "kind": "gap",
+            "prompt": "Beside which fence is the tool shed?",
+            "answer": [
+              "north fence"
+            ],
+            "explanation": "Tool shed beside north fence.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s2-q6",
+            "kind": "gap",
+            "prompt": "Where is the first-aid box kept?",
+            "answer": [
+              "small kitchen"
+            ],
+            "explanation": "Specifically not shed; small kitchen.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s2-q7",
+            "kind": "choice",
+            "prompt": "Which water is safe to drink?",
+            "answer": [
+              "Water from the outdoor tap."
+            ],
+            "explanation": "Tap supplies drinking water, tanks do not.",
+            "options": [
+              "Water from any storage tank.",
+              "Water from the outdoor tap.",
+              "Water from the ornamental pond."
+            ]
+          },
+          {
+            "id": "ielts-l2-s2-q8",
+            "kind": "gap",
+            "prompt": "What is the next workshop about?",
+            "answer": [
+              "composting"
+            ],
+            "explanation": "Changed from fruit trees to composting.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s2-q9",
+            "kind": "gap",
+            "prompt": "How many people fit in the sheltered teaching area?",
+            "answer": [
+              "sixteen",
+              "16"
+            ],
+            "explanation": "Teaching area only holds sixteen.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s2-q10",
+            "kind": "gap",
+            "prompt": "Where should members write ideas for the project?",
+            "answer": [
+              "suggestions notebook"
+            ],
+            "explanation": "Suggestions notebook in kitchen.",
+            "maxWords": 2
+          }
+        ]
+      },
+      {
+        "id": "ielts-l2-s3",
+        "title": "Planning a reusable-cup project",
+        "script": "Tutor: Come in, both of you. How is your packaging project going?\nAisha: We've done the background reading, but our question was too broad. We started with 'Is reusable packaging better?' and discovered that the answer depends on what better means.\nBen: Cost, waste, energy use and convenience can point in different directions. We can't measure all of them in the time we have.\nTutor: Exactly. Which comparison have you chosen?\nAisha: Reusable cups at the campus café, compared with its current disposable cups. We'll focus on how many times a reusable cup has to be used before its production impact is spread over enough drinks to make a useful difference.\nTutor: Be careful with that wording. You need a defined measure, not useful difference. Are you using greenhouse-gas emissions?\nBen: Yes. We won't claim that the result covers every environmental impact. We found a published estimate for manufacturing each type of cup, but the washing stage is less clear.\nTutor: What information can the café provide?\nAisha: The manager has agreed to tell us the dishwasher model and the average number of full loads per day. We initially thought about timing how long a member of staff washed a cup by hand, but that isn't how the café normally works.\nTutor: Good decision. Use the actual system you're studying. You'll also need to allocate only a share of each wash to cups if plates and cutlery are in the same load.\nBen: That's one limitation. Another is that people may take cups away and not return them. Should we ignore losses because we're studying the technical potential?\nTutor: No. Present a base case and a sensitivity analysis. Show how the result changes if the return rate is lower. A theoretically durable cup doesn't achieve many uses if it disappears after the third drink.\nAisha: We can use the café's trial records. They have figures for four weeks in March. But March had a festival week, so sales weren't typical.\nTutor: Keep that information visible. Don't quietly remove the festival days just because they complicate the analysis. You can report results with and without them, explaining why the two views are useful.\nBen: We also planned to ask twenty customers whether they like the cups. Is that worth including?\nTutor: It could illustrate practical issues, but don't treat twenty people at one café as a representative survey of the whole university. And avoid asking only those who returned a cup successfully.\nAisha: So maybe short interviews about obstacles, rather than percentages suggesting a precise popularity estimate.\nTutor: That would fit your scale. What have you done about the report structure?\nBen: Introduction, method, results, discussion and recommendations. We were going to put the assumptions in an appendix.\nTutor: Detailed calculations can go there, but the main assumptions must be visible in the method section. Otherwise readers can't interpret your graph. Label the units clearly and don't combine emissions with financial costs on one unexplained axis.\nAisha: For the presentation, should we recommend that the café buys the cups?\nTutor: Only if your evidence supports that recommendation. It may support a smaller trial or a better return system instead. A strong project can conclude that more data are needed, provided it identifies exactly which data and why.\nBen: Our draft is due on Friday the eighth, isn't it?\nTutor: The written draft, yes. Your practice presentation is on Monday the eleventh. Send me the slides by Sunday evening so I can check accessibility. Use high contrast and a readable font, especially for the sensitivity graph.\nAisha: Great. We'll revise the question today and request the washing information first.",
+        "questions": [
+          {
+            "id": "ielts-l2-s3-q1",
+            "kind": "choice",
+            "prompt": "Why did the students narrow their original question?",
+            "answer": [
+              "Different definitions of better required different measurements."
+            ],
+            "explanation": "В начале cost/waste/energy/convenience идут в разные стороны.",
+            "options": [
+              "The café had no cups.",
+              "Different definitions of better required different measurements.",
+              "They were forbidden to study packaging."
+            ]
+          },
+          {
+            "id": "ielts-l2-s3-q2",
+            "kind": "gap",
+            "prompt": "Which environmental measure will they use?",
+            "answer": [
+              "greenhouse-gas emissions"
+            ],
+            "explanation": "Tutor уточняет greenhouse-gas emissions; Ben подтверждает.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s3-q3",
+            "kind": "gap",
+            "prompt": "What appliance model will the café manager provide?",
+            "answer": [
+              "dishwasher"
+            ],
+            "explanation": "Actual system uses dishwasher, not handwashing.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s3-q4",
+            "kind": "choice",
+            "prompt": "How should losses of reusable cups be handled?",
+            "answer": [
+              "Through a base case and sensitivity analysis."
+            ],
+            "explanation": "Tutor советует анализ влияния возврата, не игнорирование потерь.",
+            "options": [
+              "They should be ignored entirely.",
+              "Through a base case and sensitivity analysis.",
+              "Every missing cup should count as recycled."
+            ]
+          },
+          {
+            "id": "ielts-l2-s3-q5",
+            "kind": "gap",
+            "prompt": "For which month are trial records available?",
+            "answer": [
+              "March"
+            ],
+            "explanation": "Café has four weeks in March.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s3-q6",
+            "kind": "choice",
+            "prompt": "What should they do with the festival period?",
+            "answer": [
+              "Show its effect transparently, possibly with and without those days."
+            ],
+            "explanation": "Tutor: don’t quietly remove; explain both views.",
+            "options": [
+              "Delete it without explanation.",
+              "Show its effect transparently, possibly with and without those days.",
+              "Use it to represent every week of the year."
+            ]
+          },
+          {
+            "id": "ielts-l2-s3-q7",
+            "kind": "gap",
+            "prompt": "How many customer interviews were initially planned?",
+            "answer": [
+              "twenty",
+              "20"
+            ],
+            "explanation": "Ben proposes twenty customers.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s3-q8",
+            "kind": "gap",
+            "prompt": "Where should the main assumptions appear?",
+            "answer": [
+              "method section"
+            ],
+            "explanation": "Не только appendix; main assumptions in method section.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s3-q9",
+            "kind": "choice",
+            "prompt": "What recommendation might their evidence justify instead of immediate purchase?",
+            "answer": [
+              "A smaller trial or an improved return system."
+            ],
+            "explanation": "Tutor предлагает эти варианты.",
+            "options": [
+              "Closing every campus café.",
+              "A smaller trial or an improved return system.",
+              "Replacing all plates with paper."
+            ]
+          },
+          {
+            "id": "ielts-l2-s3-q10",
+            "kind": "gap",
+            "prompt": "On which day is the practice presentation?",
+            "answer": [
+              "Monday"
+            ],
+            "explanation": "Written draft Friday8; presentation Monday11.",
+            "maxWords": 1
+          }
+        ]
+      },
+      {
+        "id": "ielts-l2-s4",
+        "title": "Traces of food in archaeology",
+        "script": "Lecturer: When archaeologists study food, they are not limited to finding an intact meal. More often, they work with fragments: a charred seed, a piece of animal bone, a stain inside a pot or the microscopic remains of plants. Each kind of evidence has strengths and weaknesses. Combining them can reveal patterns of diet, farming and exchange, but it also creates a risk of telling a more confident story than the evidence allows. Today I want to focus on how researchers move from a small trace to a careful interpretation.\n\nFirst, consider charred seeds. Plant material usually decays, but heating under particular conditions can leave a carbonized structure that survives for a long time. These remains may be recovered by flotation. Soil is mixed with water so that lighter material rises and can be collected, while heavier material is separated below. The technique can recover objects too small to notice during excavation. However, the result depends on sampling. If a team processes soil only from a large fireplace, it learns more about that context than about the whole settlement.\n\nIdentification is another challenge. A seed's shape may change when it is heated, and closely related plants may resemble one another. Specialists compare archaeological specimens with reference collections. They also record uncertainty. Labelling a damaged fragment as a broad plant group may be more responsible than assigning a precise species name that cannot be supported. A database containing many exact names is not necessarily more informative if those names conceal unreliable decisions.\n\nAnimal bones provide a different set of clues. Marks on a bone can suggest butchery, while wear on teeth may help estimate an animal's age. Yet bones do not survive equally well. Soil chemistry, animal size and later disturbance all affect what remains. Counting fragments without considering these processes can distort a picture of past food consumption. One large bone broken into many pieces must not automatically be interpreted as many animals. Analysts use methods designed to reduce that problem and explain their assumptions.\n\nPottery can retain residues from substances once cooked or stored inside it. Chemical analysis may identify classes of fats or other compounds, although contamination must be controlled carefully. A modern handling product can introduce a signal unrelated to the ancient use of the vessel. Laboratories therefore use clean procedures and appropriate comparison samples. Even a reliable residue does not always identify a single recipe. A pot may have been used repeatedly, and the surviving trace may combine several episodes rather than represent one meal.\n\nWritten sources and images can add context where they exist. A household account might list purchases, while a painting may depict a feast. Neither should be treated as a direct photograph of ordinary consumption. Accounts may omit home-grown food, and ceremonial images may emphasize unusual abundance. The absence of a food from one source is not proof that nobody ate it. Researchers ask why the source was created, whose activities it records and which parts of daily life it leaves out.\n\nFinally, food has meanings beyond nutrition. The same ingredient may be everyday food in one setting and a marker of status or identity in another. Evidence of a non-local crop can suggest exchange, but it does not by itself explain who controlled that exchange or how often the crop was eaten. Good interpretation separates observation from inference. It states what was found, how it was identified, which alternative explanations remain and what further evidence could distinguish them. The aim is not to avoid telling stories about the past, but to make those stories answerable to the material that survives.",
+        "questions": [
+          {
+            "id": "ielts-l2-s4-q1",
+            "kind": "choice",
+            "prompt": "What is the lecture’s main focus?",
+            "answer": [
+              "Making careful interpretations from food-related traces."
+            ],
+            "explanation": "Вступление: move from small trace to careful interpretation.",
+            "options": [
+              "Reconstructing one guaranteed ancient recipe.",
+              "Making careful interpretations from food-related traces.",
+              "Replacing excavation with modern cookbooks."
+            ]
+          },
+          {
+            "id": "ielts-l2-s4-q2",
+            "kind": "gap",
+            "prompt": "What process uses water to recover light plant material from soil?",
+            "answer": [
+              "flotation"
+            ],
+            "explanation": "Техника определена как flotation.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s4-q3",
+            "kind": "choice",
+            "prompt": "Why can sampling only a fireplace be limiting?",
+            "answer": [
+              "It may not represent the whole settlement."
+            ],
+            "explanation": "Образцы отражают specific context, не всё поселение.",
+            "options": [
+              "Fireplaces never contain seeds.",
+              "It may not represent the whole settlement.",
+              "Water cannot separate materials."
+            ]
+          },
+          {
+            "id": "ielts-l2-s4-q4",
+            "kind": "gap",
+            "prompt": "What collections help specialists identify seeds?",
+            "answer": [
+              "reference collections"
+            ],
+            "explanation": "Compare specimens with reference collections.",
+            "maxWords": 2
+          },
+          {
+            "id": "ielts-l2-s4-q5",
+            "kind": "choice",
+            "prompt": "What is recommended for a badly damaged plant fragment?",
+            "answer": [
+              "Use a broader identification when precise naming is unsupported."
+            ],
+            "explanation": "Лучше broad plant group чем выдуманный species.",
+            "options": [
+              "Always assign an exact species.",
+              "Discard all records of uncertainty.",
+              "Use a broader identification when precise naming is unsupported."
+            ]
+          },
+          {
+            "id": "ielts-l2-s4-q6",
+            "kind": "gap",
+            "prompt": "What on animal teeth may help estimate age?",
+            "answer": [
+              "wear"
+            ],
+            "explanation": "Wear on teeth helps estimate age.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s4-q7",
+            "kind": "choice",
+            "prompt": "Why can counting bone fragments be misleading?",
+            "answer": [
+              "One bone may break into many pieces."
+            ],
+            "explanation": "Количество фрагментов не равно количеству животных.",
+            "options": [
+              "Bones cannot be preserved.",
+              "One bone may break into many pieces.",
+              "Every fragment identifies a recipe."
+            ]
+          },
+          {
+            "id": "ielts-l2-s4-q8",
+            "kind": "gap",
+            "prompt": "What risk must chemical analysis of pottery residues control?",
+            "answer": [
+              "contamination"
+            ],
+            "explanation": "Modern handling products can contaminate signal.",
+            "maxWords": 1
+          },
+          {
+            "id": "ielts-l2-s4-q9",
+            "kind": "choice",
+            "prompt": "Why might a household account omit some food?",
+            "answer": [
+              "It may not record home-grown produce."
+            ],
+            "explanation": "Accounts may omit home-grown food.",
+            "options": [
+              "All accounts were written after excavation.",
+              "It may not record home-grown produce.",
+              "No household ever grew food."
+            ]
+          },
+          {
+            "id": "ielts-l2-s4-q10",
+            "kind": "choice",
+            "prompt": "What distinction is central to good interpretation?",
+            "answer": [
+              "Observation versus inference."
+            ],
+            "explanation": "Финал прямо требует separate observation from inference.",
+            "options": [
+              "Old recipes versus new recipes only.",
+              "Observation versus inference.",
+              "Large museums versus small museums."
+            ]
+          }
+        ]
+      }
+    ]
+  }
+]

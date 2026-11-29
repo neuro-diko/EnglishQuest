@@ -1,0 +1,12 @@
+export type Skill='Grammar'|'Vocabulary'|'Listening'|'Reading'|'Speaking'|'Writing';
+export type ExerciseType='choice'|'gap'|'order'|'match'|'error'|'translate'|'listening'|'dictation'|'speaking'|'reading'|'writing';
+export interface Exercise {questType?:Quest['type'];id:string;topic:string;type:ExerciseType;prompt:string;answer:string[];options?:string[];audio?:string;text?:string;translation?:string;explanation:string;pairs?:[string,string][];checklist?:string[]}
+export interface Topic {id:string;title:string;level:string;description:string;formula:string;explanation:string;mistakes:string[];examples:{en:string;ru:string}[];exercises:Exercise[]}
+export interface Word {id:string;word:string;ipa:string;translation:string;example:string;theme:string}
+export interface Reading {id:string;title:string;topic:string;text:string;questions:Exercise[]}
+export interface Module {id:string;title:string;level:string;topics:string[];theme:string;reading:string;listening:string[];writing:string}
+export interface CardState {repetitions:number;interval:number;ease:number;due:string;learned:boolean}
+export interface Mistake {id:string;exercise:Exercise;given:string;consecutive:number;count:number}
+export interface Quest {id:string;type:'review'|'new'|'theory'|'practice'|'listening'|'speaking'|'writing'|'mistakes';title:string;target:number;progress:number;xp:number;claimed:boolean;topic:string}
+export interface Day {xp:number;minutes:number;correct:number;total:number}
+export interface Settings {minutes:number;newWords:number;accent:'en-GB'|'en-US';rate:number;dark:boolean;sound:boolean}

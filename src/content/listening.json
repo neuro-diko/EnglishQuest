@@ -1,0 +1,802 @@
+[
+  {
+    "id": "l0-0",
+    "topic": "present",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She works in a bank.",
+    "answer": [
+      "Она работает в банке."
+    ],
+    "options": [
+      "Она работает в банке.",
+      "Они играют в теннис каждое воскресенье.",
+      "Мы живём рядом со станцией."
+    ],
+    "explanation": "She works in a bank. — Она работает в банке."
+  },
+  {
+    "id": "l0-1",
+    "topic": "present",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I am reading a book now.",
+    "answer": [
+      "Я сейчас читаю книгу."
+    ],
+    "options": [
+      "Я сейчас читаю книгу.",
+      "Он сейчас готовит ужин.",
+      "На улице сейчас идёт дождь."
+    ],
+    "explanation": "I am reading a book now. — Я сейчас читаю книгу."
+  },
+  {
+    "id": "l1-0",
+    "topic": "past",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "We visited London last year.",
+    "answer": [
+      "Мы посетили Лондон в прошлом году."
+    ],
+    "options": [
+      "Мы посетили Лондон в прошлом году.",
+      "Я не видел его в понедельник.",
+      "Прошлой ночью он приехал поздно."
+    ],
+    "explanation": "We visited London last year. — Мы посетили Лондон в прошлом году."
+  },
+  {
+    "id": "l1-1",
+    "topic": "past",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She bought a ticket yesterday.",
+    "answer": [
+      "Вчера она купила билет."
+    ],
+    "options": [
+      "Вчера она купила билет.",
+      "В июне они ездили в Испанию.",
+      "Тебе понравилась поездка?"
+    ],
+    "explanation": "She bought a ticket yesterday. — Вчера она купила билет."
+  },
+  {
+    "id": "l2-0",
+    "topic": "past-continuous",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I was sleeping at midnight.",
+    "answer": [
+      "В полночь я спал."
+    ],
+    "options": [
+      "В полночь я спал.",
+      "Она ехала за рулём, когда начался дождь.",
+      "Он читал, пока я готовил."
+    ],
+    "explanation": "I was sleeping at midnight. — В полночь я спал."
+  },
+  {
+    "id": "l2-1",
+    "topic": "past-continuous",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "They were watching TV when I called.",
+    "answer": [
+      "Они смотрели телевизор, когда я позвонил."
+    ],
+    "options": [
+      "Они смотрели телевизор, когда я позвонил.",
+      "В семь мы ужинали.",
+      "Всё утро шёл снег."
+    ],
+    "explanation": "They were watching TV when I called. — Они смотрели телевизор, когда я позвонил."
+  },
+  {
+    "id": "l3-0",
+    "topic": "future",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I will help you with that bag.",
+    "answer": [
+      "Я помогу тебе с этой сумкой."
+    ],
+    "options": [
+      "Я помогу тебе с этой сумкой.",
+      "Завтра в шесть мы встречаемся с Анной.",
+      "Она собирается изучать медицину."
+    ],
+    "explanation": "I will help you with that bag. — Я помогу тебе с этой сумкой."
+  },
+  {
+    "id": "l3-1",
+    "topic": "future",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "Look at those clouds! It is going to rain.",
+    "answer": [
+      "Посмотри на тучи! Сейчас будет дождь."
+    ],
+    "options": [
+      "Посмотри на тучи! Сейчас будет дождь.",
+      "Думаю, тебе понравится этот фильм.",
+      "Обещаю, что позвоню тебе."
+    ],
+    "explanation": "Look at those clouds! It is going to rain. — Посмотри на тучи! Сейчас будет дождь."
+  },
+  {
+    "id": "l4-0",
+    "topic": "comparatives",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "This bag is cheaper than that one.",
+    "answer": [
+      "Эта сумка дешевле той."
+    ],
+    "options": [
+      "Эта сумка дешевле той.",
+      "Эта книга интереснее той.",
+      "Это самый дорогой отель в городе."
+    ],
+    "explanation": "This bag is cheaper than that one. — Эта сумка дешевле той."
+  },
+  {
+    "id": "l4-1",
+    "topic": "comparatives",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She is the tallest person here.",
+    "answer": [
+      "Она здесь самая высокая."
+    ],
+    "options": [
+      "Она здесь самая высокая.",
+      "Сегодня лучше, чем вчера.",
+      "Моя комната меньше твоей."
+    ],
+    "explanation": "She is the tallest person here. — Она здесь самая высокая."
+  },
+  {
+    "id": "l5-0",
+    "topic": "quantity",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "How many apples do we need?",
+    "answer": [
+      "Сколько яблок нам нужно?"
+    ],
+    "options": [
+      "Сколько яблок нам нужно?",
+      "У меня есть немного хлеба.",
+      "Нам нужно много воды."
+    ],
+    "explanation": "How many apples do we need? — Сколько яблок нам нужно?"
+  },
+  {
+    "id": "l5-1",
+    "topic": "quantity",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "There is not much milk left.",
+    "answer": [
+      "Молока осталось немного."
+    ],
+    "options": [
+      "Молока осталось немного.",
+      "В холодильнике есть яйца?",
+      "Хочешь чаю?"
+    ],
+    "explanation": "There is not much milk left. — Молока осталось немного."
+  },
+  {
+    "id": "l6-0",
+    "topic": "articles",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She is a doctor.",
+    "answer": [
+      "Она врач."
+    ],
+    "options": [
+      "Она врач.",
+      "Пожалуйста, закрой дверь.",
+      "Это университет."
+    ],
+    "explanation": "She is a doctor. — Она врач."
+  },
+  {
+    "id": "l6-1",
+    "topic": "articles",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I saw an elephant at the zoo.",
+    "answer": [
+      "Я видел слона в зоопарке."
+    ],
+    "options": [
+      "Я видел слона в зоопарке.",
+      "Он ждал час.",
+      "Солнце светит."
+    ],
+    "explanation": "I saw an elephant at the zoo. — Я видел слона в зоопарке."
+  },
+  {
+    "id": "l7-0",
+    "topic": "modals",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "You should drink more water.",
+    "answer": [
+      "Тебе следует пить больше воды."
+    ],
+    "options": [
+      "Тебе следует пить больше воды.",
+      "Не могли бы вы открыть окно?",
+      "Завтра мне нужно работать."
+    ],
+    "explanation": "You should drink more water. — Тебе следует пить больше воды."
+  },
+  {
+    "id": "l7-1",
+    "topic": "modals",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I can swim very well.",
+    "answer": [
+      "Я умею хорошо плавать."
+    ],
+    "options": [
+      "Я умею хорошо плавать.",
+      "Здесь нельзя курить.",
+      "Она умела читать в четыре года."
+    ],
+    "explanation": "I can swim very well. — Я умею хорошо плавать."
+  },
+  {
+    "id": "l8-0",
+    "topic": "perfect",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I have never been to Canada.",
+    "answer": [
+      "Я никогда не был в Канаде."
+    ],
+    "options": [
+      "Я никогда не был в Канаде.",
+      "Ты когда-нибудь пробовал суши?",
+      "Он ещё не позвонил."
+    ],
+    "explanation": "I have never been to Canada. — Я никогда не был в Канаде."
+  },
+  {
+    "id": "l8-1",
+    "topic": "perfect",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She has just finished her work.",
+    "answer": [
+      "Она только что закончила работу."
+    ],
+    "options": [
+      "Она только что закончила работу.",
+      "Мы уже пообедали.",
+      "Я потерял ключи."
+    ],
+    "explanation": "She has just finished her work. — Она только что закончила работу."
+  },
+  {
+    "id": "l9-0",
+    "topic": "perfect-past",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I saw that film last week.",
+    "answer": [
+      "Я видел этот фильм на прошлой неделе."
+    ],
+    "options": [
+      "Я видел этот фильм на прошлой неделе.",
+      "Она переехала сюда в 2020 году.",
+      "Когда ты начал учить английский?"
+    ],
+    "explanation": "I saw that film last week. — Я видел этот фильм на прошлой неделе."
+  },
+  {
+    "id": "l9-1",
+    "topic": "perfect-past",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "Have you ever met a famous person?",
+    "answer": [
+      "Ты когда-нибудь встречал знаменитость?"
+    ],
+    "options": [
+      "Ты когда-нибудь встречал знаменитость?",
+      "Я потерял телефон и не могу позвонить.",
+      "Мы ещё не закончили проект."
+    ],
+    "explanation": "Have you ever met a famous person? — Ты когда-нибудь встречал знаменитость?"
+  },
+  {
+    "id": "l10-0",
+    "topic": "perfect-continuous",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I have been studying for two hours.",
+    "answer": [
+      "Я занимаюсь уже два часа."
+    ],
+    "options": [
+      "Я занимаюсь уже два часа.",
+      "Мы ждём автобус.",
+      "Ты бегал?"
+    ],
+    "explanation": "I have been studying for two hours. — Я занимаюсь уже два часа."
+  },
+  {
+    "id": "l10-1",
+    "topic": "perfect-continuous",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She has been working here since June.",
+    "answer": [
+      "Она работает здесь с июня."
+    ],
+    "options": [
+      "Она работает здесь с июня.",
+      "Весь день идёт дождь.",
+      "Они живут за границей уже год."
+    ],
+    "explanation": "She has been working here since June. — Она работает здесь с июня."
+  },
+  {
+    "id": "l11-0",
+    "topic": "used-to",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I used to live in a village.",
+    "answer": [
+      "Раньше я жил в деревне."
+    ],
+    "options": [
+      "Раньше я жил в деревне.",
+      "Ты раньше ходил в школу пешком?",
+      "Раньше он был застенчивым."
+    ],
+    "explanation": "I used to live in a village. — Раньше я жил в деревне."
+  },
+  {
+    "id": "l11-1",
+    "topic": "used-to",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She used to play the piano.",
+    "answer": [
+      "Раньше она играла на пианино."
+    ],
+    "options": [
+      "Раньше она играла на пианино.",
+      "Раньше у нас не было машины.",
+      "Раньше они приезжали к нам каждое лето."
+    ],
+    "explanation": "She used to play the piano. — Раньше она играла на пианино."
+  },
+  {
+    "id": "l12-0",
+    "topic": "first-conditional",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "If it rains, we will stay at home.",
+    "answer": [
+      "Если пойдёт дождь, мы останемся дома."
+    ],
+    "options": [
+      "Если пойдёт дождь, мы останемся дома.",
+      "Если будешь заниматься, сдашь тест.",
+      "Если выйдем сейчас, успеем на поезд."
+    ],
+    "explanation": "If it rains, we will stay at home. — Если пойдёт дождь, мы останемся дома."
+  },
+  {
+    "id": "l12-1",
+    "topic": "first-conditional",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I will call you if I arrive early.",
+    "answer": [
+      "Я позвоню, если приеду рано."
+    ],
+    "options": [
+      "Я позвоню, если приеду рано.",
+      "Она будет рада, если ты придёшь.",
+      "Ты опоздаешь, если не поторопишься."
+    ],
+    "explanation": "I will call you if I arrive early. — Я позвоню, если приеду рано."
+  },
+  {
+    "id": "l13-0",
+    "topic": "second-conditional",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "If I had more time, I would travel.",
+    "answer": [
+      "Если бы у меня было больше времени, я бы путешествовал."
+    ],
+    "options": [
+      "Если бы у меня было больше времени, я бы путешествовал.",
+      "Она купила бы дом, если бы выиграла в лотерею.",
+      "Я бы учил французский, если бы было время."
+    ],
+    "explanation": "If I had more time, I would travel. — Если бы у меня было больше времени, я бы путешествовал."
+  },
+  {
+    "id": "l13-1",
+    "topic": "second-conditional",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "If I were you, I would rest.",
+    "answer": [
+      "На твоём месте я бы отдохнул."
+    ],
+    "options": [
+      "На твоём месте я бы отдохнул.",
+      "Если бы он жил рядом, мы встречались бы чаще.",
+      "Если бы у нас был сад, мы выращивали бы овощи."
+    ],
+    "explanation": "If I were you, I would rest. — На твоём месте я бы отдохнул."
+  },
+  {
+    "id": "l14-0",
+    "topic": "passive",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "English is spoken in many countries.",
+    "answer": [
+      "На английском говорят во многих странах."
+    ],
+    "options": [
+      "На английском говорят во многих странах.",
+      "Комнаты убирают каждый день.",
+      "Эти телефоны производят в Китае."
+    ],
+    "explanation": "English is spoken in many countries. — На английском говорят во многих странах."
+  },
+  {
+    "id": "l14-1",
+    "topic": "passive",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "This bridge was built in 1990.",
+    "answer": [
+      "Этот мост построили в 1990 году."
+    ],
+    "options": [
+      "Этот мост построили в 1990 году.",
+      "Вчера мой велосипед украли.",
+      "Письма отправили на прошлой неделе."
+    ],
+    "explanation": "This bridge was built in 1990. — Этот мост построили в 1990 году."
+  },
+  {
+    "id": "l15-0",
+    "topic": "relative",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She is the person who helped me.",
+    "answer": [
+      "Она тот человек, который мне помог."
+    ],
+    "options": [
+      "Она тот человек, который мне помог.",
+      "Это кафе, где мы встретились.",
+      "Телефон, который я купил, сломан."
+    ],
+    "explanation": "She is the person who helped me. — Она тот человек, который мне помог."
+  },
+  {
+    "id": "l15-1",
+    "topic": "relative",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "This is the book which I recommended.",
+    "answer": [
+      "Это книга, которую я рекомендовал."
+    ],
+    "options": [
+      "Это книга, которую я рекомендовал.",
+      "Я знаю человека, который говорит на пяти языках.",
+      "Учитель — тот, кто помогает людям учиться."
+    ],
+    "explanation": "This is the book which I recommended. — Это книга, которую я рекомендовал."
+  },
+  {
+    "id": "l16-0",
+    "topic": "gerund",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I enjoy reading in the evening.",
+    "answer": [
+      "Мне нравится читать вечером."
+    ],
+    "options": [
+      "Мне нравится читать вечером.",
+      "Мы закончили уборку кухни.",
+      "Избегай чрезмерного употребления сахара."
+    ],
+    "explanation": "I enjoy reading in the evening. — Мне нравится читать вечером."
+  },
+  {
+    "id": "l16-1",
+    "topic": "gerund",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She decided to learn Spanish.",
+    "answer": [
+      "Она решила учить испанский."
+    ],
+    "options": [
+      "Она решила учить испанский.",
+      "Он хочет стать врачом.",
+      "Надеюсь скоро увидеть тебя."
+    ],
+    "explanation": "She decided to learn Spanish. — Она решила учить испанский."
+  },
+  {
+    "id": "l17-0",
+    "topic": "reported",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "She said that she was tired.",
+    "answer": [
+      "Она сказала, что устала."
+    ],
+    "options": [
+      "Она сказала, что устала.",
+      "Они сказали, что помогут.",
+      "Он сказал, что закончил работу."
+    ],
+    "explanation": "She said that she was tired. — Она сказала, что устала."
+  },
+  {
+    "id": "l17-1",
+    "topic": "reported",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "He told me that he could swim.",
+    "answer": [
+      "Он сказал мне, что умеет плавать."
+    ],
+    "options": [
+      "Он сказал мне, что умеет плавать.",
+      "Она сказала мне, что живёт в Лондоне.",
+      "Она спросила, где я живу."
+    ],
+    "explanation": "He told me that he could swim. — Он сказал мне, что умеет плавать."
+  },
+  {
+    "id": "l18-0",
+    "topic": "phrasal",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "Please turn off the lights.",
+    "answer": [
+      "Пожалуйста, выключи свет."
+    ],
+    "options": [
+      "Пожалуйста, выключи свет.",
+      "Она заботится о младшем брате.",
+      "Найди слово в словаре."
+    ],
+    "explanation": "Please turn off the lights. — Пожалуйста, выключи свет."
+  },
+  {
+    "id": "l18-1",
+    "topic": "phrasal",
+    "type": "listening",
+    "prompt": "Прослушай фразу. Какой перевод верный?",
+    "audio": "I get up at seven.",
+    "answer": [
+      "Я встаю в семь."
+    ],
+    "options": [
+      "Я встаю в семь.",
+      "Не бросай учить английский.",
+      "Пожалуйста, надень пальто."
+    ],
+    "explanation": "I get up at seven. — Я встаю в семь."
+  },
+  {
+    "id": "dialogue-0",
+    "topic": "present",
+    "type": "listening",
+    "audio": "Anna: Do you usually take the bus? Ben: Yes, but today I am walking because the weather is nice.",
+    "prompt": "How is Ben travelling today?",
+    "answer": [
+      "He is walking."
+    ],
+    "options": [
+      "He is walking.",
+      "He is taking the bus.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Anna: Do you usually take the bus? Ben: Yes, but today I am walking because the weather is nice."
+  },
+  {
+    "id": "dialogue-1",
+    "topic": "past",
+    "type": "listening",
+    "audio": "Clerk: When did you arrive? Guest: We arrived yesterday evening, but our luggage came this morning.",
+    "prompt": "When did the guests arrive?",
+    "answer": [
+      "Yesterday evening."
+    ],
+    "options": [
+      "Yesterday evening.",
+      "This morning.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Clerk: When did you arrive? Guest: We arrived yesterday evening, but our luggage came this morning."
+  },
+  {
+    "id": "dialogue-2",
+    "topic": "past-continuous",
+    "type": "listening",
+    "audio": "Sam: What were you doing when I called? Maya: I was cooking, so I could not answer.",
+    "prompt": "Why did Maya not answer?",
+    "answer": [
+      "She was cooking."
+    ],
+    "options": [
+      "She was cooking.",
+      "She was sleeping.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Sam: What were you doing when I called? Maya: I was cooking, so I could not answer."
+  },
+  {
+    "id": "dialogue-3",
+    "topic": "future",
+    "type": "listening",
+    "audio": "Nina: Are we still meeting tomorrow? Leo: Yes, I have booked a table for six thirty.",
+    "prompt": "What time is the booking?",
+    "answer": [
+      "Six thirty."
+    ],
+    "options": [
+      "Six thirty.",
+      "Six thirteen.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Nina: Are we still meeting tomorrow? Leo: Yes, I have booked a table for six thirty."
+  },
+  {
+    "id": "dialogue-4",
+    "topic": "comparatives",
+    "type": "listening",
+    "audio": "Customer: Is this bag lighter than the blue one? Assistant: Yes, but the blue one is cheaper.",
+    "prompt": "Which bag costs less?",
+    "answer": [
+      "The blue bag."
+    ],
+    "options": [
+      "The blue bag.",
+      "The other bag.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Customer: Is this bag lighter than the blue one? Assistant: Yes, but the blue one is cheaper."
+  },
+  {
+    "id": "dialogue-5",
+    "topic": "quantity",
+    "type": "listening",
+    "audio": "Alex: How much milk do we have? Sara: Only a little. We need to buy some more.",
+    "prompt": "Do they need more milk?",
+    "answer": [
+      "Yes, they do."
+    ],
+    "options": [
+      "Yes, they do.",
+      "No, they have a lot.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Alex: How much milk do we have? Sara: Only a little. We need to buy some more."
+  },
+  {
+    "id": "dialogue-6",
+    "topic": "articles",
+    "type": "listening",
+    "audio": "Tourist: Excuse me, where is the museum? Resident: It is opposite the bank, next to a small cafe.",
+    "prompt": "Where is the museum?",
+    "answer": [
+      "Opposite the bank."
+    ],
+    "options": [
+      "Opposite the bank.",
+      "Inside the bank.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Tourist: Excuse me, where is the museum? Resident: It is opposite the bank, next to a small cafe."
+  },
+  {
+    "id": "dialogue-7",
+    "topic": "modals",
+    "type": "listening",
+    "audio": "Patient: Should I stay in bed all day? Nurse: You should rest, but you can take a short walk if you feel well.",
+    "prompt": "What is the advice?",
+    "answer": [
+      "Rest and walk a little if feeling well."
+    ],
+    "options": [
+      "Rest and walk a little if feeling well.",
+      "Exercise hard all day.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Patient: Should I stay in bed all day? Nurse: You should rest, but you can take a short walk if you feel well."
+  },
+  {
+    "id": "dialogue-8",
+    "topic": "perfect",
+    "type": "listening",
+    "audio": "Emma: Have you finished the report yet? Oliver: Yes, I have just sent it to the manager.",
+    "prompt": "Has Oliver sent the report?",
+    "answer": [
+      "Yes, he has."
+    ],
+    "options": [
+      "Yes, he has.",
+      "No, he has not.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Emma: Have you finished the report yet? Oliver: Yes, I have just sent it to the manager."
+  },
+  {
+    "id": "dialogue-9",
+    "topic": "perfect-past",
+    "type": "listening",
+    "audio": "Anna: Have you ever visited Rome? Ben: Yes, I went there with my sister last summer.",
+    "prompt": "When did Ben visit Rome?",
+    "answer": [
+      "Last summer."
+    ],
+    "options": [
+      "Last summer.",
+      "He has never been.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Anna: Have you ever visited Rome? Ben: Yes, I went there with my sister last summer."
+  },
+  {
+    "id": "dialogue-10",
+    "topic": "first-conditional",
+    "type": "listening",
+    "audio": "Maya: What will we do if it rains? Sam: We will visit the library instead of the park.",
+    "prompt": "Where will they go if it rains?",
+    "answer": [
+      "To the library."
+    ],
+    "options": [
+      "To the library.",
+      "To the park.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Maya: What will we do if it rains? Sam: We will visit the library instead of the park."
+  },
+  {
+    "id": "dialogue-11",
+    "topic": "phrasal",
+    "type": "listening",
+    "audio": "Sara: Can you pick me up at seven? Leo: I finish work at seven. How about half past?",
+    "prompt": "What time does Leo suggest?",
+    "answer": [
+      "Half past seven."
+    ],
+    "options": [
+      "Half past seven.",
+      "Half past six.",
+      "The dialogue does not say."
+    ],
+    "explanation": "Sara: Can you pick me up at seven? Leo: I finish work at seven. How about half past?"
+  }
+]

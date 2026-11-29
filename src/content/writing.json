@@ -1,0 +1,257 @@
+[
+  {
+    "id": "wr1",
+    "topic": "present",
+    "type": "writing",
+    "prompt": "Опиши свой обычный день и то, что делаешь сегодня. Напиши 5–8 предложений.",
+    "answer": [
+      "I usually get up at seven. I have breakfast at home. Then I walk to work. Today I am working from home. I am learning English during my lunch break. In the evening, I usually read a book."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "I usually get up at seven. I have breakfast at home. Then I walk to work. Today I am working from home. I am learning English during my lunch break. In the evening, I usually read a book.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr2",
+    "topic": "past",
+    "type": "writing",
+    "prompt": "Расскажи о поездке: куда, когда, с кем и что произошло. Напиши 5–8 предложений.",
+    "answer": [
+      "Last summer I went to the sea with my sister. We stayed in a small hotel. Every morning we walked on the beach. One day we took a boat trip. The weather was sunny and warm. I enjoyed the local food and want to return."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "Last summer I went to the sea with my sister. We stayed in a small hotel. Every morning we walked on the beach. One day we took a boat trip. The weather was sunny and warm. I enjoyed the local food and want to return.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr3",
+    "topic": "past-continuous",
+    "type": "writing",
+    "prompt": "Напиши о планах и договорённостях на следующий месяц. Напиши 5–8 предложений.",
+    "answer": [
+      "Next month I am going to visit my friend. We are meeting at the station on Friday. I will bring a small gift. We are going to explore the city together. I think the trip will be fun. If it rains, we will visit a museum."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "Next month I am going to visit my friend. We are meeting at the station on Friday. I will bring a small gift. We are going to explore the city together. I think the trip will be fun. If it rains, we will visit a museum.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr4",
+    "topic": "future",
+    "type": "writing",
+    "prompt": "Опиши любимое блюдо, ингредиенты и приготовление. Напиши 5–8 предложений.",
+    "answer": [
+      "My favourite meal is vegetable soup. I use some carrots, an onion and two potatoes. I cut the vegetables into small pieces. Then I boil them in water. I add a little salt and some pepper. I eat it with fresh bread."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "My favourite meal is vegetable soup. I use some carrots, an onion and two potatoes. I cut the vegetables into small pieces. Then I boil them in water. I add a little salt and some pepper. I eat it with fresh bread.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr5",
+    "topic": "comparatives",
+    "type": "writing",
+    "prompt": "Друг устал и плохо спит. Дай советы с should и should not. Напиши 5–8 предложений.",
+    "answer": [
+      "I am sorry you feel tired. You should take regular breaks at work. You should drink more water during the day. You should not drink coffee late at night. Try to go for a short walk after dinner. I hope you feel better soon."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "I am sorry you feel tired. You should take regular breaks at work. You should drink more water during the day. You should not drink coffee late at night. Try to go for a short walk after dinner. I hope you feel better soon.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr6",
+    "topic": "quantity",
+    "type": "writing",
+    "prompt": "Опиши покупку и сравни два товара. Напиши 5–8 предложений.",
+    "answer": [
+      "Yesterday I needed a new bag. I visited two shops in the town centre. The first bag was cheaper, but it was too small. The second bag was more comfortable and had more pockets. I decided to buy it. I am pleased with my choice."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "Yesterday I needed a new bag. I visited two shops in the town centre. The first bag was cheaper, but it was too small. The second bag was more comfortable and had more pockets. I decided to buy it. I am pleased with my choice.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr7",
+    "topic": "articles",
+    "type": "writing",
+    "prompt": "Расскажи о навыке, который освоил, и когда начал. Напиши 5–8 предложений.",
+    "answer": [
+      "I have recently learned to cook pasta. I started last month after watching a short lesson. I have already tried three recipes. The first meal was not very good. Now I can make a simple tomato sauce. I have not cooked for my friends yet."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "I have recently learned to cook pasta. I started last month after watching a short lesson. I have already tried three recipes. The first meal was not very good. Now I can make a simple tomato sauce. I have not cooked for my friends yet.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr8",
+    "topic": "modals",
+    "type": "writing",
+    "prompt": "Сравни прошлые привычки с нынешними с помощью used to. Напиши 5–8 предложений.",
+    "answer": [
+      "I used to live in a small town. I used to walk to school every day. Now I live in a city and take the bus to work. I did not use to enjoy cooking. These days I cook most of my meals. Some things have changed, but I still love reading."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "I used to live in a small town. I used to walk to school every day. Now I live in a city and take the bus to work. I did not use to enjoy cooking. These days I cook most of my meals. Some things have changed, but I still love reading.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr9",
+    "topic": "perfect",
+    "type": "writing",
+    "prompt": "Представь, что у тебя больше свободного времени. Используй Second conditional. Напиши 5–8 предложений.",
+    "answer": [
+      "If I had more free time, I would learn to play the piano. I would also spend more time outside. If the weather were good, I would go hiking. I would visit my family more often. If I could choose any hobby, I would try painting. I think these changes would make me happier."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "If I had more free time, I would learn to play the piano. I would also spend more time outside. If the weather were good, I would go hiking. I would visit my family more often. If I could choose any hobby, I would try painting. I think these changes would make me happier.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr10",
+    "topic": "perfect-past",
+    "type": "writing",
+    "prompt": "Опиши место и используй who, which или where. Напиши 5–8 предложений.",
+    "answer": [
+      "There is a small library near my house. It is a place where I can study quietly. The woman who works there is very helpful. I often borrow books which are written for language learners. There is also a cafe where people meet after reading. I like going there on Saturday mornings."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "There is a small library near my house. It is a place where I can study quietly. The woman who works there is very helpful. I often borrow books which are written for language learners. There is also a cafe where people meet after reading. I like going there on Saturday mornings.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr11",
+    "topic": "perfect-continuous",
+    "type": "writing",
+    "prompt": "Опиши вещь: из чего она сделана и где произведена. Напиши 5–8 предложений.",
+    "answer": [
+      "My favourite cup was made in a small village. It was given to me by my grandmother. It is made of clay and painted blue. I use it for tea every morning. The cup is kept on a shelf in my kitchen. It reminds me of our holidays together."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "My favourite cup was made in a small village. It was given to me by my grandmother. It is made of clay and painted blue. I use it for tea every morning. The cup is kept on a shelf in my kitchen. It reminds me of our holidays together.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr12",
+    "topic": "used-to",
+    "type": "writing",
+    "prompt": "Передай новость друга в косвенной речи. Напиши 5–8 предложений.",
+    "answer": [
+      "My friend called me yesterday. She said that she had found a new job. She told me that the office was near her home. She said she would start the following Monday. I told her that I was happy for her. We decided to celebrate at the weekend."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "My friend called me yesterday. She said that she had found a new job. She told me that the office was near her home. She said she would start the following Monday. I told her that I was happy for her. We decided to celebrate at the weekend.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr13",
+    "topic": "first-conditional",
+    "type": "writing",
+    "prompt": "Напиши вежливое сообщение с просьбой изменить время встречи. Напиши 5–8 предложений.",
+    "answer": [
+      "Hi Alex, I hope you are well. I am sorry, but I cannot meet at three tomorrow. I have a work meeting that finishes at four. Could we meet at five instead? We could go to the cafe near the station. Please let me know if that works for you."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "Hi Alex, I hope you are well. I am sorry, but I cannot meet at three tomorrow. I have a work meeting that finishes at four. Could we meet at five instead? We could go to the cafe near the station. Please let me know if that works for you.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr14",
+    "topic": "second-conditional",
+    "type": "writing",
+    "prompt": "Порекомендуй книгу, опиши сюжет без спойлеров и своё мнение. Напиши 5–8 предложений.",
+    "answer": [
+      "I have just finished an interesting book about a family that moves to a new country. The main character is a girl who loves drawing. At first, she finds it difficult to make friends. Then she joins an art club at school. I liked the story because the characters felt real. I would recommend it to anyone who enjoys stories about change."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "I have just finished an interesting book about a family that moves to a new country. The main character is a girl who loves drawing. At first, she finds it difficult to make friends. Then she joins an art club at school. I liked the story because the characters felt real. I would recommend it to anyone who enjoys stories about change.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  },
+  {
+    "id": "wr15",
+    "topic": "passive",
+    "type": "writing",
+    "prompt": "Опиши цель, нынешний режим и план на следующие три месяца. Напиши 5–8 предложений.",
+    "answer": [
+      "My goal is to reach B1 in English. At the moment, I study for twenty minutes every day. I review vocabulary and practise grammar. Over the next three months, I am going to read one short text each week. I will also practise speaking aloud. If I keep this routine, I think I will become more confident."
+    ],
+    "explanation": "Сравни структуру своего текста с образцом. Разные ответы допустимы; это самопроверка.",
+    "text": "My goal is to reach B1 in English. At the moment, I study for twenty minutes every day. I review vocabulary and practise grammar. Over the next three months, I am going to read one short text each week. I will also practise speaking aloud. If I keep this routine, I think I will become more confident.",
+    "checklist": [
+      "Я написал(а) 5–8 полных предложений.",
+      "Я выполнил(а) все пункты задания.",
+      "Я проверил(а) времена, артикли и порядок слов.",
+      "Я проверил(а) заглавные буквы и знаки препинания."
+    ]
+  }
+]

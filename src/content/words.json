@@ -1,0 +1,3266 @@
+[
+  {
+    "id": "w1",
+    "word": "wake up",
+    "ipa": "/weɪk ʌp/",
+    "translation": "просыпаться",
+    "example": "I wake up at seven.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w2",
+    "word": "get dressed",
+    "ipa": "/ɡet drest/",
+    "translation": "одеваться",
+    "example": "I get dressed before breakfast.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w3",
+    "word": "breakfast",
+    "ipa": "/ˈbrekfəst/",
+    "translation": "завтрак",
+    "example": "Breakfast is ready.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w4",
+    "word": "shower",
+    "ipa": "/ˈʃaʊə/",
+    "translation": "душ",
+    "example": "I take a shower every morning.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w5",
+    "word": "toothbrush",
+    "ipa": "/ˈtuːθbrʌʃ/",
+    "translation": "зубная щётка",
+    "example": "I need a new toothbrush.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w6",
+    "word": "towel",
+    "ipa": "/ˈtaʊəl/",
+    "translation": "полотенце",
+    "example": "Your towel is on the shelf.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w7",
+    "word": "mirror",
+    "ipa": "/ˈmɪrə/",
+    "translation": "зеркало",
+    "example": "Look in the mirror.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w8",
+    "word": "kitchen",
+    "ipa": "/ˈkɪtʃɪn/",
+    "translation": "кухня",
+    "example": "We eat in the kitchen.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w9",
+    "word": "bedroom",
+    "ipa": "/ˈbedruːm/",
+    "translation": "спальня",
+    "example": "My bedroom is upstairs.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w10",
+    "word": "balcony",
+    "ipa": "/ˈbælkəni/",
+    "translation": "балкон",
+    "example": "We grow flowers on the balcony.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w11",
+    "word": "furniture",
+    "ipa": "/ˈfɜːnɪtʃə/",
+    "translation": "мебель",
+    "example": "The furniture is comfortable.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w12",
+    "word": "shelf",
+    "ipa": "/ʃelf/",
+    "translation": "полка",
+    "example": "Put the book on the shelf.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w13",
+    "word": "blanket",
+    "ipa": "/ˈblæŋkɪt/",
+    "translation": "одеяло",
+    "example": "This blanket is warm.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w14",
+    "word": "pillow",
+    "ipa": "/ˈpɪləʊ/",
+    "translation": "подушка",
+    "example": "I sleep on a soft pillow.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w15",
+    "word": "curtain",
+    "ipa": "/ˈkɜːtn/",
+    "translation": "штора",
+    "example": "Close the curtains, please.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w16",
+    "word": "carpet",
+    "ipa": "/ˈkɑːpɪt/",
+    "translation": "ковёр",
+    "example": "There is a carpet in the room.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w17",
+    "word": "ceiling",
+    "ipa": "/ˈsiːlɪŋ/",
+    "translation": "потолок",
+    "example": "The ceiling is white.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w18",
+    "word": "floor",
+    "ipa": "/flɔː/",
+    "translation": "пол",
+    "example": "Please clean the floor.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w19",
+    "word": "rent",
+    "ipa": "/rent/",
+    "translation": "арендовать",
+    "example": "We rent a small flat.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w20",
+    "word": "neighbour",
+    "ipa": "/ˈneɪbə/",
+    "translation": "сосед",
+    "example": "Our neighbour has a dog.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w21",
+    "word": "chores",
+    "ipa": "/tʃɔːz/",
+    "translation": "домашние дела",
+    "example": "We share the chores.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w22",
+    "word": "laundry",
+    "ipa": "/ˈlɔːndri/",
+    "translation": "стирка",
+    "example": "I do the laundry on Sundays.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w23",
+    "word": "tidy",
+    "ipa": "/ˈtaɪdi/",
+    "translation": "опрятный",
+    "example": "Keep your room tidy.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w24",
+    "word": "routine",
+    "ipa": "/ruːˈtiːn/",
+    "translation": "распорядок",
+    "example": "Exercise is part of my routine.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w25",
+    "word": "usually",
+    "ipa": "/ˈjuːʒuəli/",
+    "translation": "обычно",
+    "example": "I usually walk to work.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w26",
+    "word": "sometimes",
+    "ipa": "/ˈsʌmtaɪmz/",
+    "translation": "иногда",
+    "example": "We sometimes order pizza.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w27",
+    "word": "rarely",
+    "ipa": "/ˈreəli/",
+    "translation": "редко",
+    "example": "I rarely watch television.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w28",
+    "word": "always",
+    "ipa": "/ˈɔːlweɪz/",
+    "translation": "всегда",
+    "example": "She always arrives early.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w29",
+    "word": "never",
+    "ipa": "/ˈnevə/",
+    "translation": "никогда",
+    "example": "I never skip breakfast.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w30",
+    "word": "relax",
+    "ipa": "/rɪˈlæks/",
+    "translation": "отдыхать",
+    "example": "I relax with a book.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w31",
+    "word": "habit",
+    "ipa": "/ˈhæbɪt/",
+    "translation": "привычка",
+    "example": "Reading is a good habit.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w32",
+    "word": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "translation": "запись на приём",
+    "example": "I have an appointment at ten.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w33",
+    "word": "repair",
+    "ipa": "/rɪˈpeə/",
+    "translation": "чинить",
+    "example": "Can you repair this chair?",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w34",
+    "word": "comfortable",
+    "ipa": "/ˈkʌmftəbl/",
+    "translation": "удобный",
+    "example": "This sofa is comfortable.",
+    "theme": "Повседневная жизнь"
+  },
+  {
+    "id": "w35",
+    "word": "job",
+    "ipa": "/dʒɒb/",
+    "translation": "работа",
+    "example": "I enjoy my job.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w36",
+    "word": "career",
+    "ipa": "/kəˈrɪə/",
+    "translation": "карьера",
+    "example": "She wants a career in medicine.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w37",
+    "word": "colleague",
+    "ipa": "/ˈkɒliːɡ/",
+    "translation": "коллега",
+    "example": "My colleague is helpful.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w38",
+    "word": "manager",
+    "ipa": "/ˈmænɪdʒə/",
+    "translation": "руководитель",
+    "example": "Ask the manager for help.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w39",
+    "word": "meeting",
+    "ipa": "/ˈmiːtɪŋ/",
+    "translation": "встреча",
+    "example": "The meeting starts at nine.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w40",
+    "word": "deadline",
+    "ipa": "/ˈdedlaɪn/",
+    "translation": "срок сдачи",
+    "example": "The deadline is Friday.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w41",
+    "word": "salary",
+    "ipa": "/ˈsæləri/",
+    "translation": "зарплата",
+    "example": "The salary is paid monthly.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w42",
+    "word": "interview",
+    "ipa": "/ˈɪntəvjuː/",
+    "translation": "собеседование",
+    "example": "My interview went well.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w43",
+    "word": "experience",
+    "ipa": "/ɪkˈspɪəriəns/",
+    "translation": "опыт",
+    "example": "She has five years of experience.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w44",
+    "word": "skill",
+    "ipa": "/skɪl/",
+    "translation": "навык",
+    "example": "Writing is an important skill.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w45",
+    "word": "apply",
+    "ipa": "/əˈplaɪ/",
+    "translation": "подавать заявку",
+    "example": "I will apply for this job.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w46",
+    "word": "application",
+    "ipa": "/ˌæplɪˈkeɪʃn/",
+    "translation": "заявка",
+    "example": "Send your application today.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w47",
+    "word": "company",
+    "ipa": "/ˈkʌmpəni/",
+    "translation": "компания",
+    "example": "Our company makes furniture.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w48",
+    "word": "office",
+    "ipa": "/ˈɒfɪs/",
+    "translation": "офис",
+    "example": "The office is near the station.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w49",
+    "word": "project",
+    "ipa": "/ˈprɒdʒekt/",
+    "translation": "проект",
+    "example": "We finished the project.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w50",
+    "word": "task",
+    "ipa": "/tɑːsk/",
+    "translation": "задача",
+    "example": "This task takes an hour.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w51",
+    "word": "report",
+    "ipa": "/rɪˈpɔːt/",
+    "translation": "отчёт",
+    "example": "Please read my report.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w52",
+    "word": "customer",
+    "ipa": "/ˈkʌstəmə/",
+    "translation": "клиент",
+    "example": "The customer needs advice.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w53",
+    "word": "service",
+    "ipa": "/ˈsɜːvɪs/",
+    "translation": "обслуживание",
+    "example": "The service was excellent.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w54",
+    "word": "team",
+    "ipa": "/tiːm/",
+    "translation": "команда",
+    "example": "We work as a team.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w55",
+    "word": "training",
+    "ipa": "/ˈtreɪnɪŋ/",
+    "translation": "обучение",
+    "example": "Training starts next week.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w56",
+    "word": "promotion",
+    "ipa": "/prəˈməʊʃn/",
+    "translation": "повышение",
+    "example": "She received a promotion.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w57",
+    "word": "responsibility",
+    "ipa": "/rɪˌspɒnsəˈbɪləti/",
+    "translation": "ответственность",
+    "example": "Safety is our responsibility.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w58",
+    "word": "schedule",
+    "ipa": "/ˈʃedjuːl/",
+    "translation": "расписание",
+    "example": "Check the schedule first.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w59",
+    "word": "shift",
+    "ipa": "/ʃɪft/",
+    "translation": "смена",
+    "example": "My shift ends at six.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w60",
+    "word": "break",
+    "ipa": "/breɪk/",
+    "translation": "перерыв",
+    "example": "Let's take a short break.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w61",
+    "word": "earn",
+    "ipa": "/ɜːn/",
+    "translation": "зарабатывать",
+    "example": "He earns enough to travel.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w62",
+    "word": "busy",
+    "ipa": "/ˈbɪzi/",
+    "translation": "занятой",
+    "example": "Monday is a busy day.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w63",
+    "word": "full-time",
+    "ipa": "/ˌfʊl ˈtaɪm/",
+    "translation": "полный рабочий день",
+    "example": "I have a full-time job.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w64",
+    "word": "part-time",
+    "ipa": "/ˌpɑːt ˈtaɪm/",
+    "translation": "неполный рабочий день",
+    "example": "She works part-time.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w65",
+    "word": "retire",
+    "ipa": "/rɪˈtaɪə/",
+    "translation": "выходить на пенсию",
+    "example": "He plans to retire next year.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w66",
+    "word": "successful",
+    "ipa": "/səkˈsesfl/",
+    "translation": "успешный",
+    "example": "The project was successful.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w67",
+    "word": "solve",
+    "ipa": "/sɒlv/",
+    "translation": "решать",
+    "example": "We need to solve this problem.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w68",
+    "word": "improve",
+    "ipa": "/ɪmˈpruːv/",
+    "translation": "улучшать",
+    "example": "I want to improve my skills.",
+    "theme": "Работа"
+  },
+  {
+    "id": "w69",
+    "word": "journey",
+    "ipa": "/ˈdʒɜːni/",
+    "translation": "поездка",
+    "example": "The journey took three hours.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w70",
+    "word": "trip",
+    "ipa": "/trɪp/",
+    "translation": "путешествие",
+    "example": "We planned a weekend trip.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w71",
+    "word": "flight",
+    "ipa": "/flaɪt/",
+    "translation": "авиарейс",
+    "example": "Our flight leaves at noon.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w72",
+    "word": "airport",
+    "ipa": "/ˈeəpɔːt/",
+    "translation": "аэропорт",
+    "example": "We arrived at the airport early.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w73",
+    "word": "passport",
+    "ipa": "/ˈpɑːspɔːt/",
+    "translation": "паспорт",
+    "example": "Do not forget your passport.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w74",
+    "word": "luggage",
+    "ipa": "/ˈlʌɡɪdʒ/",
+    "translation": "багаж",
+    "example": "My luggage is heavy.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w75",
+    "word": "suitcase",
+    "ipa": "/ˈsuːtkeɪs/",
+    "translation": "чемодан",
+    "example": "I packed my suitcase.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w76",
+    "word": "ticket",
+    "ipa": "/ˈtɪkɪt/",
+    "translation": "билет",
+    "example": "I bought a return ticket.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w77",
+    "word": "boarding pass",
+    "ipa": "/ˈbɔːdɪŋ pɑːs/",
+    "translation": "посадочный талон",
+    "example": "Show your boarding pass.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w78",
+    "word": "gate",
+    "ipa": "/ɡeɪt/",
+    "translation": "выход на посадку",
+    "example": "Go to gate twelve.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w79",
+    "word": "delay",
+    "ipa": "/dɪˈleɪ/",
+    "translation": "задержка",
+    "example": "There was a short delay.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w80",
+    "word": "arrive",
+    "ipa": "/əˈraɪv/",
+    "translation": "прибывать",
+    "example": "We arrive at eight.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w81",
+    "word": "departure",
+    "ipa": "/dɪˈpɑːtʃə/",
+    "translation": "отправление",
+    "example": "Departure is in ten minutes.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w82",
+    "word": "book",
+    "ipa": "/bʊk/",
+    "translation": "бронировать",
+    "example": "Let's book a room.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w83",
+    "word": "reservation",
+    "ipa": "/ˌrezəˈveɪʃn/",
+    "translation": "бронь",
+    "example": "I have a reservation.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w84",
+    "word": "accommodation",
+    "ipa": "/əˌkɒməˈdeɪʃn/",
+    "translation": "жильё",
+    "example": "We found cheap accommodation.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w85",
+    "word": "hostel",
+    "ipa": "/ˈhɒstl/",
+    "translation": "хостел",
+    "example": "The hostel has a shared kitchen.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w86",
+    "word": "reception",
+    "ipa": "/rɪˈsepʃn/",
+    "translation": "стойка регистрации",
+    "example": "Ask at reception.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w87",
+    "word": "check in",
+    "ipa": "/tʃek ɪn/",
+    "translation": "регистрироваться при заселении",
+    "example": "We can check in at three.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w88",
+    "word": "check out",
+    "ipa": "/tʃek aʊt/",
+    "translation": "выезжать из отеля",
+    "example": "We must check out by eleven.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w89",
+    "word": "guide",
+    "ipa": "/ɡaɪd/",
+    "translation": "гид",
+    "example": "Our guide knows the city well.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w90",
+    "word": "sightseeing",
+    "ipa": "/ˈsaɪtsiːɪŋ/",
+    "translation": "осмотр достопримечательностей",
+    "example": "We went sightseeing yesterday.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w91",
+    "word": "map",
+    "ipa": "/mæp/",
+    "translation": "карта",
+    "example": "This map shows the old town.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w92",
+    "word": "abroad",
+    "ipa": "/əˈbrɔːd/",
+    "translation": "за границей",
+    "example": "She studies abroad.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w93",
+    "word": "foreign",
+    "ipa": "/ˈfɒrən/",
+    "translation": "иностранный",
+    "example": "I enjoy learning foreign languages.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w94",
+    "word": "local",
+    "ipa": "/ˈləʊkl/",
+    "translation": "местный",
+    "example": "Try the local food.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w95",
+    "word": "currency",
+    "ipa": "/ˈkʌrənsi/",
+    "translation": "валюта",
+    "example": "What currency do they use?",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w96",
+    "word": "exchange",
+    "ipa": "/ɪksˈtʃeɪndʒ/",
+    "translation": "обменивать",
+    "example": "Where can I exchange money?",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w97",
+    "word": "beach",
+    "ipa": "/biːtʃ/",
+    "translation": "пляж",
+    "example": "We walked along the beach.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w98",
+    "word": "island",
+    "ipa": "/ˈaɪlənd/",
+    "translation": "остров",
+    "example": "They live on a small island.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w99",
+    "word": "explore",
+    "ipa": "/ɪkˈsplɔː/",
+    "translation": "исследовать",
+    "example": "Let's explore the old town.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w100",
+    "word": "destination",
+    "ipa": "/ˌdestɪˈneɪʃn/",
+    "translation": "место назначения",
+    "example": "Paris is our final destination.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w101",
+    "word": "return",
+    "ipa": "/rɪˈtɜːn/",
+    "translation": "возвращаться",
+    "example": "We return home on Monday.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w102",
+    "word": "adventure",
+    "ipa": "/ədˈventʃə/",
+    "translation": "приключение",
+    "example": "The trip was a real adventure.",
+    "theme": "Путешествия"
+  },
+  {
+    "id": "w103",
+    "word": "meal",
+    "ipa": "/miːl/",
+    "translation": "приём пищи",
+    "example": "We cooked a delicious meal.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w104",
+    "word": "lunch",
+    "ipa": "/lʌntʃ/",
+    "translation": "обед",
+    "example": "Lunch is at one.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w105",
+    "word": "dinner",
+    "ipa": "/ˈdɪnə/",
+    "translation": "ужин",
+    "example": "Would you like to join us for dinner?",
+    "theme": "Еда"
+  },
+  {
+    "id": "w106",
+    "word": "snack",
+    "ipa": "/snæk/",
+    "translation": "перекус",
+    "example": "I had an apple as a snack.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w107",
+    "word": "ingredient",
+    "ipa": "/ɪnˈɡriːdiənt/",
+    "translation": "ингредиент",
+    "example": "We have all the ingredients.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w108",
+    "word": "recipe",
+    "ipa": "/ˈresəpi/",
+    "translation": "рецепт",
+    "example": "This recipe is easy to follow.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w109",
+    "word": "vegetable",
+    "ipa": "/ˈvedʒtəbl/",
+    "translation": "овощ",
+    "example": "Carrots are my favourite vegetable.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w110",
+    "word": "fruit",
+    "ipa": "/fruːt/",
+    "translation": "фрукты",
+    "example": "Eat fresh fruit every day.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w111",
+    "word": "carrot",
+    "ipa": "/ˈkærət/",
+    "translation": "морковь",
+    "example": "Cut the carrot into small pieces.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w112",
+    "word": "onion",
+    "ipa": "/ˈʌnjən/",
+    "translation": "лук",
+    "example": "Fry the onion gently.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w113",
+    "word": "potato",
+    "ipa": "/pəˈteɪtəʊ/",
+    "translation": "картофель",
+    "example": "I would like a baked potato.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w114",
+    "word": "cucumber",
+    "ipa": "/ˈkjuːkʌmbə/",
+    "translation": "огурец",
+    "example": "Add cucumber to the salad.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w115",
+    "word": "pepper",
+    "ipa": "/ˈpepə/",
+    "translation": "перец",
+    "example": "This soup needs pepper.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w116",
+    "word": "chicken",
+    "ipa": "/ˈtʃɪkɪn/",
+    "translation": "курица",
+    "example": "We had chicken for dinner.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w117",
+    "word": "beef",
+    "ipa": "/biːf/",
+    "translation": "говядина",
+    "example": "He does not eat beef.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w118",
+    "word": "fish",
+    "ipa": "/fɪʃ/",
+    "translation": "рыба",
+    "example": "This fish tastes fresh.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w119",
+    "word": "rice",
+    "ipa": "/raɪs/",
+    "translation": "рис",
+    "example": "Serve the curry with rice.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w120",
+    "word": "pasta",
+    "ipa": "/ˈpæstə/",
+    "translation": "макароны",
+    "example": "The pasta is almost ready.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w121",
+    "word": "bread",
+    "ipa": "/bred/",
+    "translation": "хлеб",
+    "example": "Could you pass the bread?",
+    "theme": "Еда"
+  },
+  {
+    "id": "w122",
+    "word": "cheese",
+    "ipa": "/tʃiːz/",
+    "translation": "сыр",
+    "example": "I like cheese sandwiches.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w123",
+    "word": "yoghurt",
+    "ipa": "/ˈjɒɡət/",
+    "translation": "йогурт",
+    "example": "I eat yoghurt with fruit.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w124",
+    "word": "flour",
+    "ipa": "/ˈflaʊə/",
+    "translation": "мука",
+    "example": "We need flour to make bread.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w125",
+    "word": "sugar",
+    "ipa": "/ˈʃʊɡə/",
+    "translation": "сахар",
+    "example": "I take tea without sugar.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w126",
+    "word": "salt",
+    "ipa": "/sɔːlt/",
+    "translation": "соль",
+    "example": "Add a little salt.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w127",
+    "word": "boil",
+    "ipa": "/bɔɪl/",
+    "translation": "варить",
+    "example": "Boil the potatoes for twenty minutes.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w128",
+    "word": "fry",
+    "ipa": "/fraɪ/",
+    "translation": "жарить",
+    "example": "Fry the eggs in a little oil.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w129",
+    "word": "bake",
+    "ipa": "/beɪk/",
+    "translation": "печь",
+    "example": "I bake bread on Sundays.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w130",
+    "word": "taste",
+    "ipa": "/teɪst/",
+    "translation": "вкус",
+    "example": "This sauce has a strong taste.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w131",
+    "word": "sweet",
+    "ipa": "/swiːt/",
+    "translation": "сладкий",
+    "example": "The cake is very sweet.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w132",
+    "word": "sour",
+    "ipa": "/ˈsaʊə/",
+    "translation": "кислый",
+    "example": "This lemon is sour.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w133",
+    "word": "spicy",
+    "ipa": "/ˈspaɪsi/",
+    "translation": "острый",
+    "example": "I love spicy food.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w134",
+    "word": "fresh",
+    "ipa": "/freʃ/",
+    "translation": "свежий",
+    "example": "The bread is fresh.",
+    "theme": "Еда"
+  },
+  {
+    "id": "w135",
+    "word": "order",
+    "ipa": "/ˈɔːdə/",
+    "translation": "заказывать",
+    "example": "Are you ready to order?",
+    "theme": "Еда"
+  },
+  {
+    "id": "w136",
+    "word": "bill",
+    "ipa": "/bɪl/",
+    "translation": "счёт",
+    "example": "Could we have the bill?",
+    "theme": "Еда"
+  },
+  {
+    "id": "w137",
+    "word": "healthy",
+    "ipa": "/ˈhelθi/",
+    "translation": "здоровый",
+    "example": "Walking keeps you healthy.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w138",
+    "word": "ill",
+    "ipa": "/ɪl/",
+    "translation": "больной",
+    "example": "I felt ill yesterday.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w139",
+    "word": "pain",
+    "ipa": "/peɪn/",
+    "translation": "боль",
+    "example": "I have a pain in my back.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w140",
+    "word": "headache",
+    "ipa": "/ˈhedeɪk/",
+    "translation": "головная боль",
+    "example": "I have a headache.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w141",
+    "word": "stomach",
+    "ipa": "/ˈstʌmək/",
+    "translation": "живот",
+    "example": "My stomach hurts.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w142",
+    "word": "throat",
+    "ipa": "/θrəʊt/",
+    "translation": "горло",
+    "example": "I have a sore throat.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w143",
+    "word": "cough",
+    "ipa": "/kɒf/",
+    "translation": "кашель",
+    "example": "This cough keeps me awake.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w144",
+    "word": "fever",
+    "ipa": "/ˈfiːvə/",
+    "translation": "жар",
+    "example": "He has a high fever.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w145",
+    "word": "cold",
+    "ipa": "/kəʊld/",
+    "translation": "простуда",
+    "example": "I caught a cold.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w146",
+    "word": "medicine",
+    "ipa": "/ˈmedsn/",
+    "translation": "лекарство",
+    "example": "Take this medicine with food.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w147",
+    "word": "pharmacy",
+    "ipa": "/ˈfɑːməsi/",
+    "translation": "аптека",
+    "example": "The pharmacy is open late.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w148",
+    "word": "doctor",
+    "ipa": "/ˈdɒktə/",
+    "translation": "врач",
+    "example": "You should see a doctor.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w149",
+    "word": "nurse",
+    "ipa": "/nɜːs/",
+    "translation": "медсестра",
+    "example": "The nurse was kind.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w150",
+    "word": "hospital",
+    "ipa": "/ˈhɒspɪtl/",
+    "translation": "больница",
+    "example": "She works in a hospital.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w151",
+    "word": "patient",
+    "ipa": "/ˈpeɪʃnt/",
+    "translation": "пациент",
+    "example": "The patient needs rest.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w152",
+    "word": "treatment",
+    "ipa": "/ˈtriːtmənt/",
+    "translation": "лечение",
+    "example": "The treatment helped him.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w153",
+    "word": "recover",
+    "ipa": "/rɪˈkʌvə/",
+    "translation": "выздоравливать",
+    "example": "I hope you recover soon.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w154",
+    "word": "rest",
+    "ipa": "/rest/",
+    "translation": "отдых",
+    "example": "You need some rest.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w155",
+    "word": "exercise",
+    "ipa": "/ˈeksəsaɪz/",
+    "translation": "физическая нагрузка",
+    "example": "Regular exercise is important.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w156",
+    "word": "diet",
+    "ipa": "/ˈdaɪət/",
+    "translation": "рацион",
+    "example": "A balanced diet includes vegetables.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w157",
+    "word": "sleep",
+    "ipa": "/sliːp/",
+    "translation": "сон",
+    "example": "I need eight hours of sleep.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w158",
+    "word": "stress",
+    "ipa": "/stres/",
+    "translation": "стресс",
+    "example": "Too much stress affects sleep.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w159",
+    "word": "breathe",
+    "ipa": "/briːð/",
+    "translation": "дышать",
+    "example": "Try to breathe slowly.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w160",
+    "word": "heart",
+    "ipa": "/hɑːt/",
+    "translation": "сердце",
+    "example": "Exercise is good for your heart.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w161",
+    "word": "shoulder",
+    "ipa": "/ˈʃəʊldə/",
+    "translation": "плечо",
+    "example": "My shoulder hurts.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w162",
+    "word": "knee",
+    "ipa": "/niː/",
+    "translation": "колено",
+    "example": "I hurt my knee playing football.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w163",
+    "word": "ankle",
+    "ipa": "/ˈæŋkl/",
+    "translation": "лодыжка",
+    "example": "She twisted her ankle.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w164",
+    "word": "injury",
+    "ipa": "/ˈɪndʒəri/",
+    "translation": "травма",
+    "example": "His injury is not serious.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w165",
+    "word": "allergy",
+    "ipa": "/ˈælədʒi/",
+    "translation": "аллергия",
+    "example": "I have an allergy to nuts.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w166",
+    "word": "appointment",
+    "ipa": "/əˈpɔɪntmənt/",
+    "translation": "приём у врача",
+    "example": "Book an appointment for Monday.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w167",
+    "word": "temperature",
+    "ipa": "/ˈtemprətʃə/",
+    "translation": "температура",
+    "example": "The nurse checked my temperature.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w168",
+    "word": "weight",
+    "ipa": "/weɪt/",
+    "translation": "вес",
+    "example": "He wants to lose weight.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w169",
+    "word": "fit",
+    "ipa": "/fɪt/",
+    "translation": "в хорошей форме",
+    "example": "Cycling helps me stay fit.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w170",
+    "word": "emergency",
+    "ipa": "/ɪˈmɜːdʒənsi/",
+    "translation": "экстренная ситуация",
+    "example": "Call for help in an emergency.",
+    "theme": "Здоровье"
+  },
+  {
+    "id": "w171",
+    "word": "shop",
+    "ipa": "/ʃɒp/",
+    "translation": "магазин",
+    "example": "The shop closes at six.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w172",
+    "word": "supermarket",
+    "ipa": "/ˈsuːpəmɑːkɪt/",
+    "translation": "супермаркет",
+    "example": "I buy food at the supermarket.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w173",
+    "word": "market",
+    "ipa": "/ˈmɑːkɪt/",
+    "translation": "рынок",
+    "example": "The market sells fresh vegetables.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w174",
+    "word": "price",
+    "ipa": "/praɪs/",
+    "translation": "цена",
+    "example": "What is the price of this bag?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w175",
+    "word": "cost",
+    "ipa": "/kɒst/",
+    "translation": "стоить",
+    "example": "How much does it cost?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w176",
+    "word": "cheap",
+    "ipa": "/tʃiːp/",
+    "translation": "дешёвый",
+    "example": "This jacket was cheap.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w177",
+    "word": "expensive",
+    "ipa": "/ɪkˈspensɪv/",
+    "translation": "дорогой",
+    "example": "That watch is too expensive.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w178",
+    "word": "discount",
+    "ipa": "/ˈdɪskaʊnt/",
+    "translation": "скидка",
+    "example": "Students get a discount.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w179",
+    "word": "sale",
+    "ipa": "/seɪl/",
+    "translation": "распродажа",
+    "example": "These shoes are in the sale.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w180",
+    "word": "receipt",
+    "ipa": "/rɪˈsiːt/",
+    "translation": "чек",
+    "example": "Keep the receipt.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w181",
+    "word": "refund",
+    "ipa": "/ˈriːfʌnd/",
+    "translation": "возврат денег",
+    "example": "I asked for a refund.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w182",
+    "word": "change",
+    "ipa": "/tʃeɪndʒ/",
+    "translation": "сдача",
+    "example": "Here is your change.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w183",
+    "word": "cash",
+    "ipa": "/kæʃ/",
+    "translation": "наличные",
+    "example": "Can I pay in cash?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w184",
+    "word": "card",
+    "ipa": "/kɑːd/",
+    "translation": "карта",
+    "example": "I paid by card.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w185",
+    "word": "wallet",
+    "ipa": "/ˈwɒlɪt/",
+    "translation": "кошелёк",
+    "example": "My wallet is in my bag.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w186",
+    "word": "size",
+    "ipa": "/saɪz/",
+    "translation": "размер",
+    "example": "Do you have a larger size?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w187",
+    "word": "fit",
+    "ipa": "/fɪt/",
+    "translation": "подходить по размеру",
+    "example": "These jeans fit perfectly.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w188",
+    "word": "try on",
+    "ipa": "/traɪ ɒn/",
+    "translation": "примерять",
+    "example": "Can I try on this coat?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w189",
+    "word": "changing room",
+    "ipa": "/ˈtʃeɪndʒɪŋ ruːm/",
+    "translation": "примерочная",
+    "example": "The changing room is over there.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w190",
+    "word": "queue",
+    "ipa": "/kjuː/",
+    "translation": "очередь",
+    "example": "We waited in a long queue.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w191",
+    "word": "basket",
+    "ipa": "/ˈbɑːskɪt/",
+    "translation": "корзина",
+    "example": "Put the apples in the basket.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w192",
+    "word": "trolley",
+    "ipa": "/ˈtrɒli/",
+    "translation": "тележка",
+    "example": "The trolley is full.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w193",
+    "word": "delivery",
+    "ipa": "/dɪˈlɪvəri/",
+    "translation": "доставка",
+    "example": "Delivery takes two days.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w194",
+    "word": "brand",
+    "ipa": "/brænd/",
+    "translation": "бренд",
+    "example": "This brand makes good shoes.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w195",
+    "word": "quality",
+    "ipa": "/ˈkwɒləti/",
+    "translation": "качество",
+    "example": "The quality is excellent.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w196",
+    "word": "choice",
+    "ipa": "/tʃɔɪs/",
+    "translation": "выбор",
+    "example": "There is a wide choice of colours.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w197",
+    "word": "afford",
+    "ipa": "/əˈfɔːd/",
+    "translation": "позволить себе",
+    "example": "I cannot afford a new laptop.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w198",
+    "word": "spend",
+    "ipa": "/spend/",
+    "translation": "тратить",
+    "example": "I spend too much on coffee.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w199",
+    "word": "save",
+    "ipa": "/seɪv/",
+    "translation": "копить",
+    "example": "I save money every month.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w200",
+    "word": "borrow",
+    "ipa": "/ˈbɒrəʊ/",
+    "translation": "брать взаймы",
+    "example": "Can I borrow your umbrella?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w201",
+    "word": "lend",
+    "ipa": "/lend/",
+    "translation": "давать взаймы",
+    "example": "Could you lend me ten pounds?",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w202",
+    "word": "compare",
+    "ipa": "/kəmˈpeə/",
+    "translation": "сравнивать",
+    "example": "Compare the prices first.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w203",
+    "word": "customer service",
+    "ipa": "/ˈkʌstəmə ˈsɜːvɪs/",
+    "translation": "служба поддержки",
+    "example": "Contact customer service for a refund.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w204",
+    "word": "second-hand",
+    "ipa": "/ˌsekənd ˈhænd/",
+    "translation": "подержанный",
+    "example": "I bought a second-hand bike.",
+    "theme": "Покупки"
+  },
+  {
+    "id": "w205",
+    "word": "happy",
+    "ipa": "/ˈhæpi/",
+    "translation": "счастливый",
+    "example": "I am happy to see you.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w206",
+    "word": "sad",
+    "ipa": "/sæd/",
+    "translation": "грустный",
+    "example": "She felt sad after the film.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w207",
+    "word": "excited",
+    "ipa": "/ɪkˈsaɪtɪd/",
+    "translation": "взволнованный от радости",
+    "example": "We are excited about the trip.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w208",
+    "word": "worried",
+    "ipa": "/ˈwʌrid/",
+    "translation": "обеспокоенный",
+    "example": "I am worried about the exam.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w209",
+    "word": "nervous",
+    "ipa": "/ˈnɜːvəs/",
+    "translation": "нервничающий",
+    "example": "He was nervous before the interview.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w210",
+    "word": "calm",
+    "ipa": "/kɑːm/",
+    "translation": "спокойный",
+    "example": "Try to stay calm.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w211",
+    "word": "angry",
+    "ipa": "/ˈæŋɡri/",
+    "translation": "сердитый",
+    "example": "She was angry about the delay.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w212",
+    "word": "surprised",
+    "ipa": "/səˈpraɪzd/",
+    "translation": "удивлённый",
+    "example": "I was surprised by the news.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w213",
+    "word": "bored",
+    "ipa": "/bɔːd/",
+    "translation": "скучающий",
+    "example": "The children were bored.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w214",
+    "word": "boring",
+    "ipa": "/ˈbɔːrɪŋ/",
+    "translation": "скучный",
+    "example": "The meeting was boring.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w215",
+    "word": "tired",
+    "ipa": "/ˈtaɪəd/",
+    "translation": "уставший",
+    "example": "I feel tired today.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w216",
+    "word": "proud",
+    "ipa": "/praʊd/",
+    "translation": "гордый",
+    "example": "I am proud of your progress.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w217",
+    "word": "lonely",
+    "ipa": "/ˈləʊnli/",
+    "translation": "одинокий",
+    "example": "He feels lonely in the new city.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w218",
+    "word": "confident",
+    "ipa": "/ˈkɒnfɪdənt/",
+    "translation": "уверенный",
+    "example": "Practice makes me more confident.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w219",
+    "word": "shy",
+    "ipa": "/ʃaɪ/",
+    "translation": "застенчивый",
+    "example": "I was shy as a child.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w220",
+    "word": "embarrassed",
+    "ipa": "/ɪmˈbærəst/",
+    "translation": "смущённый",
+    "example": "I felt embarrassed by my mistake.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w221",
+    "word": "disappointed",
+    "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+    "translation": "разочарованный",
+    "example": "They were disappointed with the result.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w222",
+    "word": "relieved",
+    "ipa": "/rɪˈliːvd/",
+    "translation": "испытывающий облегчение",
+    "example": "I was relieved to hear the news.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w223",
+    "word": "curious",
+    "ipa": "/ˈkjʊəriəs/",
+    "translation": "любопытный",
+    "example": "She is curious about other cultures.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w224",
+    "word": "hope",
+    "ipa": "/həʊp/",
+    "translation": "надеяться",
+    "example": "I hope you feel better soon.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w225",
+    "word": "fear",
+    "ipa": "/fɪə/",
+    "translation": "страх",
+    "example": "He has a fear of heights.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w226",
+    "word": "trust",
+    "ipa": "/trʌst/",
+    "translation": "доверять",
+    "example": "You can trust your friends.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w227",
+    "word": "wish",
+    "ipa": "/wɪʃ/",
+    "translation": "желать",
+    "example": "I wish you a happy birthday.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w228",
+    "word": "miss",
+    "ipa": "/mɪs/",
+    "translation": "скучать по",
+    "example": "I miss my family.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w229",
+    "word": "enjoy",
+    "ipa": "/ɪnˈdʒɔɪ/",
+    "translation": "наслаждаться",
+    "example": "I enjoy learning languages.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w230",
+    "word": "hate",
+    "ipa": "/heɪt/",
+    "translation": "ненавидеть",
+    "example": "I hate waiting in queues.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w231",
+    "word": "prefer",
+    "ipa": "/prɪˈfɜː/",
+    "translation": "предпочитать",
+    "example": "I prefer tea to coffee.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w232",
+    "word": "pleased",
+    "ipa": "/pliːzd/",
+    "translation": "довольный",
+    "example": "I am pleased with my results.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w233",
+    "word": "upset",
+    "ipa": "/ʌpˈset/",
+    "translation": "расстроенный",
+    "example": "She was upset about the argument.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w234",
+    "word": "patient",
+    "ipa": "/ˈpeɪʃnt/",
+    "translation": "терпеливый",
+    "example": "Be patient with yourself.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w235",
+    "word": "positive",
+    "ipa": "/ˈpɒzətɪv/",
+    "translation": "позитивный",
+    "example": "Try to stay positive.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w236",
+    "word": "negative",
+    "ipa": "/ˈneɡətɪv/",
+    "translation": "негативный",
+    "example": "Avoid negative thoughts.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w237",
+    "word": "feeling",
+    "ipa": "/ˈfiːlɪŋ/",
+    "translation": "чувство",
+    "example": "It is a wonderful feeling.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w238",
+    "word": "mood",
+    "ipa": "/muːd/",
+    "translation": "настроение",
+    "example": "Music improves my mood.",
+    "theme": "Чувства"
+  },
+  {
+    "id": "w239",
+    "word": "device",
+    "ipa": "/dɪˈvaɪs/",
+    "translation": "устройство",
+    "example": "This device is easy to use.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w240",
+    "word": "screen",
+    "ipa": "/skriːn/",
+    "translation": "экран",
+    "example": "The screen is too bright.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w241",
+    "word": "keyboard",
+    "ipa": "/ˈkiːbɔːd/",
+    "translation": "клавиатура",
+    "example": "I need a new keyboard.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w242",
+    "word": "mouse",
+    "ipa": "/maʊs/",
+    "translation": "компьютерная мышь",
+    "example": "The mouse is wireless.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w243",
+    "word": "charger",
+    "ipa": "/ˈtʃɑːdʒə/",
+    "translation": "зарядное устройство",
+    "example": "Have you seen my charger?",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w244",
+    "word": "battery",
+    "ipa": "/ˈbætəri/",
+    "translation": "батарея",
+    "example": "The battery is low.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w245",
+    "word": "password",
+    "ipa": "/ˈpɑːswɜːd/",
+    "translation": "пароль",
+    "example": "Choose a strong password.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w246",
+    "word": "account",
+    "ipa": "/əˈkaʊnt/",
+    "translation": "учётная запись",
+    "example": "I created a new account.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w247",
+    "word": "website",
+    "ipa": "/ˈwebsaɪt/",
+    "translation": "веб-сайт",
+    "example": "This website helps me study.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w248",
+    "word": "browser",
+    "ipa": "/ˈbraʊzə/",
+    "translation": "браузер",
+    "example": "Open the link in your browser.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w249",
+    "word": "search",
+    "ipa": "/sɜːtʃ/",
+    "translation": "искать",
+    "example": "Search for the word online.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w250",
+    "word": "download",
+    "ipa": "/ˌdaʊnˈləʊd/",
+    "translation": "скачивать",
+    "example": "Download the file here.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w251",
+    "word": "upload",
+    "ipa": "/ˌʌpˈləʊd/",
+    "translation": "загружать",
+    "example": "Upload your photo.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w252",
+    "word": "file",
+    "ipa": "/faɪl/",
+    "translation": "файл",
+    "example": "Save the file on your computer.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w253",
+    "word": "folder",
+    "ipa": "/ˈfəʊldə/",
+    "translation": "папка",
+    "example": "Put the documents in this folder.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w254",
+    "word": "software",
+    "ipa": "/ˈsɒftweə/",
+    "translation": "программное обеспечение",
+    "example": "Update your software regularly.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w255",
+    "word": "hardware",
+    "ipa": "/ˈhɑːdweə/",
+    "translation": "оборудование",
+    "example": "We need new hardware.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w256",
+    "word": "update",
+    "ipa": "/ˈʌpdeɪt/",
+    "translation": "обновление",
+    "example": "The update fixed the problem.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w257",
+    "word": "install",
+    "ipa": "/ɪnˈstɔːl/",
+    "translation": "устанавливать",
+    "example": "Install the app on your phone.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w258",
+    "word": "connect",
+    "ipa": "/kəˈnekt/",
+    "translation": "подключать",
+    "example": "Connect your headphones.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w259",
+    "word": "connection",
+    "ipa": "/kəˈnekʃn/",
+    "translation": "соединение",
+    "example": "The connection is slow.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w260",
+    "word": "wireless",
+    "ipa": "/ˈwaɪələs/",
+    "translation": "беспроводной",
+    "example": "I use a wireless keyboard.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w261",
+    "word": "network",
+    "ipa": "/ˈnetwɜːk/",
+    "translation": "сеть",
+    "example": "The network is working again.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w262",
+    "word": "message",
+    "ipa": "/ˈmesɪdʒ/",
+    "translation": "сообщение",
+    "example": "Send me a message later.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w263",
+    "word": "attachment",
+    "ipa": "/əˈtætʃmənt/",
+    "translation": "вложение",
+    "example": "The email has an attachment.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w264",
+    "word": "link",
+    "ipa": "/lɪŋk/",
+    "translation": "ссылка",
+    "example": "Click the link to open the page.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w265",
+    "word": "click",
+    "ipa": "/klɪk/",
+    "translation": "нажимать",
+    "example": "Click the blue button.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w266",
+    "word": "share",
+    "ipa": "/ʃeə/",
+    "translation": "делиться",
+    "example": "You can share the file with me.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w267",
+    "word": "privacy",
+    "ipa": "/ˈprɪvəsi/",
+    "translation": "конфиденциальность",
+    "example": "Check your privacy settings.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w268",
+    "word": "settings",
+    "ipa": "/ˈsetɪŋz/",
+    "translation": "настройки",
+    "example": "Open the settings menu.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w269",
+    "word": "backup",
+    "ipa": "/ˈbækʌp/",
+    "translation": "резервная копия",
+    "example": "Make a backup of your work.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w270",
+    "word": "error",
+    "ipa": "/ˈerə/",
+    "translation": "ошибка",
+    "example": "The screen shows an error.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w271",
+    "word": "restart",
+    "ipa": "/ˌriːˈstɑːt/",
+    "translation": "перезапускать",
+    "example": "Restart your computer.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w272",
+    "word": "useful",
+    "ipa": "/ˈjuːsfl/",
+    "translation": "полезный",
+    "example": "This app is useful for travel.",
+    "theme": "Технологии"
+  },
+  {
+    "id": "w273",
+    "word": "learn",
+    "ipa": "/lɜːn/",
+    "translation": "учить",
+    "example": "I learn ten words every day.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w274",
+    "word": "study",
+    "ipa": "/ˈstʌdi/",
+    "translation": "заниматься",
+    "example": "I study after dinner.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w275",
+    "word": "lesson",
+    "ipa": "/ˈlesn/",
+    "translation": "урок",
+    "example": "The lesson starts at ten.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w276",
+    "word": "course",
+    "ipa": "/kɔːs/",
+    "translation": "курс",
+    "example": "I joined an English course.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w277",
+    "word": "subject",
+    "ipa": "/ˈsʌbdʒɪkt/",
+    "translation": "предмет",
+    "example": "History is my favourite subject.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w278",
+    "word": "exam",
+    "ipa": "/ɪɡˈzæm/",
+    "translation": "экзамен",
+    "example": "The exam is next month.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w279",
+    "word": "test",
+    "ipa": "/test/",
+    "translation": "тест",
+    "example": "I passed the test.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w280",
+    "word": "mark",
+    "ipa": "/mɑːk/",
+    "translation": "оценка",
+    "example": "She got a good mark.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w281",
+    "word": "homework",
+    "ipa": "/ˈhəʊmwɜːk/",
+    "translation": "домашняя работа",
+    "example": "I finished my homework.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w282",
+    "word": "assignment",
+    "ipa": "/əˈsaɪnmənt/",
+    "translation": "задание",
+    "example": "The assignment is due tomorrow.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w283",
+    "word": "notebook",
+    "ipa": "/ˈnəʊtbʊk/",
+    "translation": "тетрадь",
+    "example": "Write it in your notebook.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w284",
+    "word": "dictionary",
+    "ipa": "/ˈdɪkʃənəri/",
+    "translation": "словарь",
+    "example": "Look it up in a dictionary.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w285",
+    "word": "meaning",
+    "ipa": "/ˈmiːnɪŋ/",
+    "translation": "значение",
+    "example": "What is the meaning of this word?",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w286",
+    "word": "pronunciation",
+    "ipa": "/prəˌnʌnsiˈeɪʃn/",
+    "translation": "произношение",
+    "example": "Listen to the pronunciation.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w287",
+    "word": "grammar",
+    "ipa": "/ˈɡræmə/",
+    "translation": "грамматика",
+    "example": "Grammar helps us build sentences.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w288",
+    "word": "vocabulary",
+    "ipa": "/vəˈkæbjələri/",
+    "translation": "словарный запас",
+    "example": "Reading improves vocabulary.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w289",
+    "word": "sentence",
+    "ipa": "/ˈsentəns/",
+    "translation": "предложение",
+    "example": "Write a sentence about your day.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w290",
+    "word": "paragraph",
+    "ipa": "/ˈpærəɡrɑːf/",
+    "translation": "абзац",
+    "example": "Read the first paragraph.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w291",
+    "word": "question",
+    "ipa": "/ˈkwestʃən/",
+    "translation": "вопрос",
+    "example": "May I ask a question?",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w292",
+    "word": "answer",
+    "ipa": "/ˈɑːnsə/",
+    "translation": "ответ",
+    "example": "Check your answer carefully.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w293",
+    "word": "mistake",
+    "ipa": "/mɪˈsteɪk/",
+    "translation": "ошибка",
+    "example": "Everyone makes mistakes.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w294",
+    "word": "practise",
+    "ipa": "/ˈpræktɪs/",
+    "translation": "практиковаться",
+    "example": "Practise speaking every day.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w295",
+    "word": "revise",
+    "ipa": "/rɪˈvaɪz/",
+    "translation": "повторять материал",
+    "example": "I need to revise for the exam.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w296",
+    "word": "remember",
+    "ipa": "/rɪˈmembə/",
+    "translation": "помнить",
+    "example": "I remember this word.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w297",
+    "word": "forget",
+    "ipa": "/fəˈɡet/",
+    "translation": "забывать",
+    "example": "Do not forget your notebook.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w298",
+    "word": "understand",
+    "ipa": "/ˌʌndəˈstænd/",
+    "translation": "понимать",
+    "example": "I understand the explanation.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w299",
+    "word": "explain",
+    "ipa": "/ɪkˈspleɪn/",
+    "translation": "объяснять",
+    "example": "Could you explain this rule?",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w300",
+    "word": "progress",
+    "ipa": "/ˈprəʊɡres/",
+    "translation": "прогресс",
+    "example": "You are making progress.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w301",
+    "word": "goal",
+    "ipa": "/ɡəʊl/",
+    "translation": "цель",
+    "example": "My goal is to reach B1.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w302",
+    "word": "effort",
+    "ipa": "/ˈefət/",
+    "translation": "усилие",
+    "example": "Learning takes time and effort.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w303",
+    "word": "knowledge",
+    "ipa": "/ˈnɒlɪdʒ/",
+    "translation": "знания",
+    "example": "Travel increases your knowledge.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w304",
+    "word": "research",
+    "ipa": "/rɪˈsɜːtʃ/",
+    "translation": "исследование",
+    "example": "We did research for the project.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w305",
+    "word": "focus",
+    "ipa": "/ˈfəʊkəs/",
+    "translation": "сосредоточиваться",
+    "example": "Try to focus on one task.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w306",
+    "word": "achieve",
+    "ipa": "/əˈtʃiːv/",
+    "translation": "достигать",
+    "example": "You can achieve your goal.",
+    "theme": "Учёба"
+  },
+  {
+    "id": "w307",
+    "word": "street",
+    "ipa": "/striːt/",
+    "translation": "улица",
+    "example": "Our street is quiet.",
+    "theme": "Город"
+  },
+  {
+    "id": "w308",
+    "word": "road",
+    "ipa": "/rəʊd/",
+    "translation": "дорога",
+    "example": "The road is closed today.",
+    "theme": "Город"
+  },
+  {
+    "id": "w309",
+    "word": "corner",
+    "ipa": "/ˈkɔːnə/",
+    "translation": "угол",
+    "example": "Turn left at the corner.",
+    "theme": "Город"
+  },
+  {
+    "id": "w310",
+    "word": "crossing",
+    "ipa": "/ˈkrɒsɪŋ/",
+    "translation": "переход",
+    "example": "Use the pedestrian crossing.",
+    "theme": "Город"
+  },
+  {
+    "id": "w311",
+    "word": "traffic",
+    "ipa": "/ˈtræfɪk/",
+    "translation": "движение транспорта",
+    "example": "There is heavy traffic today.",
+    "theme": "Город"
+  },
+  {
+    "id": "w312",
+    "word": "pavement",
+    "ipa": "/ˈpeɪvmənt/",
+    "translation": "тротуар",
+    "example": "Walk on the pavement.",
+    "theme": "Город"
+  },
+  {
+    "id": "w313",
+    "word": "bridge",
+    "ipa": "/brɪdʒ/",
+    "translation": "мост",
+    "example": "We crossed the bridge.",
+    "theme": "Город"
+  },
+  {
+    "id": "w314",
+    "word": "square",
+    "ipa": "/skweə/",
+    "translation": "площадь",
+    "example": "The market is in the square.",
+    "theme": "Город"
+  },
+  {
+    "id": "w315",
+    "word": "station",
+    "ipa": "/ˈsteɪʃn/",
+    "translation": "станция",
+    "example": "The station is ten minutes away.",
+    "theme": "Город"
+  },
+  {
+    "id": "w316",
+    "word": "bus stop",
+    "ipa": "/ˈbʌs stɒp/",
+    "translation": "автобусная остановка",
+    "example": "Wait at the bus stop.",
+    "theme": "Город"
+  },
+  {
+    "id": "w317",
+    "word": "underground",
+    "ipa": "/ˈʌndəɡraʊnd/",
+    "translation": "метро",
+    "example": "We took the underground.",
+    "theme": "Город"
+  },
+  {
+    "id": "w318",
+    "word": "library",
+    "ipa": "/ˈlaɪbrəri/",
+    "translation": "библиотека",
+    "example": "I borrow books from the library.",
+    "theme": "Город"
+  },
+  {
+    "id": "w319",
+    "word": "museum",
+    "ipa": "/mjuˈziːəm/",
+    "translation": "музей",
+    "example": "The museum is free on Sundays.",
+    "theme": "Город"
+  },
+  {
+    "id": "w320",
+    "word": "theatre",
+    "ipa": "/ˈθɪətə/",
+    "translation": "театр",
+    "example": "We went to the theatre.",
+    "theme": "Город"
+  },
+  {
+    "id": "w321",
+    "word": "cinema",
+    "ipa": "/ˈsɪnəmə/",
+    "translation": "кинотеатр",
+    "example": "There is a cinema near my house.",
+    "theme": "Город"
+  },
+  {
+    "id": "w322",
+    "word": "park",
+    "ipa": "/pɑːk/",
+    "translation": "парк",
+    "example": "Let's meet in the park.",
+    "theme": "Город"
+  },
+  {
+    "id": "w323",
+    "word": "post office",
+    "ipa": "/ˈpəʊst ɒfɪs/",
+    "translation": "почта",
+    "example": "The post office closes at five.",
+    "theme": "Город"
+  },
+  {
+    "id": "w324",
+    "word": "bank",
+    "ipa": "/bæŋk/",
+    "translation": "банк",
+    "example": "The bank is opposite the hotel.",
+    "theme": "Город"
+  },
+  {
+    "id": "w325",
+    "word": "town hall",
+    "ipa": "/ˌtaʊn ˈhɔːl/",
+    "translation": "ратуша",
+    "example": "The town hall is very old.",
+    "theme": "Город"
+  },
+  {
+    "id": "w326",
+    "word": "police station",
+    "ipa": "/pəˈliːs steɪʃn/",
+    "translation": "полицейский участок",
+    "example": "Report it at the police station.",
+    "theme": "Город"
+  },
+  {
+    "id": "w327",
+    "word": "centre",
+    "ipa": "/ˈsentə/",
+    "translation": "центр",
+    "example": "The city centre is busy.",
+    "theme": "Город"
+  },
+  {
+    "id": "w328",
+    "word": "suburb",
+    "ipa": "/ˈsʌbɜːb/",
+    "translation": "пригород",
+    "example": "They live in a quiet suburb.",
+    "theme": "Город"
+  },
+  {
+    "id": "w329",
+    "word": "area",
+    "ipa": "/ˈeəriə/",
+    "translation": "район",
+    "example": "This area has good schools.",
+    "theme": "Город"
+  },
+  {
+    "id": "w330",
+    "word": "address",
+    "ipa": "/əˈdres/",
+    "translation": "адрес",
+    "example": "What is your address?",
+    "theme": "Город"
+  },
+  {
+    "id": "w331",
+    "word": "direction",
+    "ipa": "/dəˈrekʃn/",
+    "translation": "направление",
+    "example": "We walked in the wrong direction.",
+    "theme": "Город"
+  },
+  {
+    "id": "w332",
+    "word": "entrance",
+    "ipa": "/ˈentrəns/",
+    "translation": "вход",
+    "example": "The entrance is on your right.",
+    "theme": "Город"
+  },
+  {
+    "id": "w333",
+    "word": "exit",
+    "ipa": "/ˈeksɪt/",
+    "translation": "выход",
+    "example": "Please use the nearest exit.",
+    "theme": "Город"
+  },
+  {
+    "id": "w334",
+    "word": "opposite",
+    "ipa": "/ˈɒpəzɪt/",
+    "translation": "напротив",
+    "example": "The cafe is opposite the bank.",
+    "theme": "Город"
+  },
+  {
+    "id": "w335",
+    "word": "between",
+    "ipa": "/bɪˈtwiːn/",
+    "translation": "между",
+    "example": "The shop is between two cafes.",
+    "theme": "Город"
+  },
+  {
+    "id": "w336",
+    "word": "behind",
+    "ipa": "/bɪˈhaɪnd/",
+    "translation": "позади",
+    "example": "The garden is behind the house.",
+    "theme": "Город"
+  },
+  {
+    "id": "w337",
+    "word": "nearby",
+    "ipa": "/ˌnɪəˈbaɪ/",
+    "translation": "поблизости",
+    "example": "Is there a pharmacy nearby?",
+    "theme": "Город"
+  },
+  {
+    "id": "w338",
+    "word": "crowded",
+    "ipa": "/ˈkraʊdɪd/",
+    "translation": "многолюдный",
+    "example": "The bus was crowded.",
+    "theme": "Город"
+  },
+  {
+    "id": "w339",
+    "word": "quiet",
+    "ipa": "/ˈkwaɪət/",
+    "translation": "тихий",
+    "example": "I prefer a quiet neighbourhood.",
+    "theme": "Город"
+  },
+  {
+    "id": "w340",
+    "word": "public",
+    "ipa": "/ˈpʌblɪk/",
+    "translation": "общественный",
+    "example": "Public transport is convenient.",
+    "theme": "Город"
+  },
+  {
+    "id": "w341",
+    "word": "environment",
+    "ipa": "/ɪnˈvaɪrənmənt/",
+    "translation": "окружающая среда",
+    "example": "We should protect the environment.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w342",
+    "word": "weather",
+    "ipa": "/ˈweðə/",
+    "translation": "погода",
+    "example": "The weather is lovely today.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w343",
+    "word": "climate",
+    "ipa": "/ˈklaɪmət/",
+    "translation": "климат",
+    "example": "The climate is changing.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w344",
+    "word": "season",
+    "ipa": "/ˈsiːzn/",
+    "translation": "время года",
+    "example": "Spring is my favourite season.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w345",
+    "word": "spring",
+    "ipa": "/sprɪŋ/",
+    "translation": "весна",
+    "example": "Flowers grow in spring.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w346",
+    "word": "summer",
+    "ipa": "/ˈsʌmə/",
+    "translation": "лето",
+    "example": "We swim in summer.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w347",
+    "word": "autumn",
+    "ipa": "/ˈɔːtəm/",
+    "translation": "осень",
+    "example": "The leaves turn yellow in autumn.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w348",
+    "word": "winter",
+    "ipa": "/ˈwɪntə/",
+    "translation": "зима",
+    "example": "It snows here in winter.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w349",
+    "word": "sunshine",
+    "ipa": "/ˈsʌnʃaɪn/",
+    "translation": "солнечный свет",
+    "example": "We enjoyed the sunshine.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w350",
+    "word": "cloud",
+    "ipa": "/klaʊd/",
+    "translation": "облако",
+    "example": "There is a dark cloud above us.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w351",
+    "word": "rain",
+    "ipa": "/reɪn/",
+    "translation": "дождь",
+    "example": "The rain stopped at noon.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w352",
+    "word": "snow",
+    "ipa": "/snəʊ/",
+    "translation": "снег",
+    "example": "The mountains are covered in snow.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w353",
+    "word": "wind",
+    "ipa": "/wɪnd/",
+    "translation": "ветер",
+    "example": "The wind is strong today.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w354",
+    "word": "storm",
+    "ipa": "/stɔːm/",
+    "translation": "буря",
+    "example": "A storm is coming.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w355",
+    "word": "fog",
+    "ipa": "/fɒɡ/",
+    "translation": "туман",
+    "example": "We could not see through the fog.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w356",
+    "word": "forest",
+    "ipa": "/ˈfɒrɪst/",
+    "translation": "лес",
+    "example": "We walked through the forest.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w357",
+    "word": "mountain",
+    "ipa": "/ˈmaʊntən/",
+    "translation": "гора",
+    "example": "They climbed the mountain.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w358",
+    "word": "hill",
+    "ipa": "/hɪl/",
+    "translation": "холм",
+    "example": "Our house is on a hill.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w359",
+    "word": "river",
+    "ipa": "/ˈrɪvə/",
+    "translation": "река",
+    "example": "The river flows through the town.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w360",
+    "word": "lake",
+    "ipa": "/leɪk/",
+    "translation": "озеро",
+    "example": "We swam in the lake.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w361",
+    "word": "sea",
+    "ipa": "/siː/",
+    "translation": "море",
+    "example": "I love living near the sea.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w362",
+    "word": "ocean",
+    "ipa": "/ˈəʊʃn/",
+    "translation": "океан",
+    "example": "The ocean is very deep.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w363",
+    "word": "field",
+    "ipa": "/fiːld/",
+    "translation": "поле",
+    "example": "There are sheep in the field.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w364",
+    "word": "flower",
+    "ipa": "/ˈflaʊə/",
+    "translation": "цветок",
+    "example": "This flower smells lovely.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w365",
+    "word": "leaf",
+    "ipa": "/liːf/",
+    "translation": "лист",
+    "example": "A leaf fell from the tree.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w366",
+    "word": "plant",
+    "ipa": "/plɑːnt/",
+    "translation": "растение",
+    "example": "Water the plant regularly.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w367",
+    "word": "animal",
+    "ipa": "/ˈænɪml/",
+    "translation": "животное",
+    "example": "A fox is a wild animal.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w368",
+    "word": "bird",
+    "ipa": "/bɜːd/",
+    "translation": "птица",
+    "example": "A bird is singing outside.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w369",
+    "word": "insect",
+    "ipa": "/ˈɪnsekt/",
+    "translation": "насекомое",
+    "example": "A bee is an insect.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w370",
+    "word": "pollution",
+    "ipa": "/pəˈluːʃn/",
+    "translation": "загрязнение",
+    "example": "Air pollution affects health.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w371",
+    "word": "recycle",
+    "ipa": "/ˌriːˈsaɪkl/",
+    "translation": "перерабатывать",
+    "example": "We recycle paper and glass.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w372",
+    "word": "waste",
+    "ipa": "/weɪst/",
+    "translation": "отходы",
+    "example": "Try to produce less waste.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w373",
+    "word": "protect",
+    "ipa": "/prəˈtekt/",
+    "translation": "защищать",
+    "example": "We must protect wild animals.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w374",
+    "word": "energy",
+    "ipa": "/ˈenədʒi/",
+    "translation": "энергия",
+    "example": "Turn off lights to save energy.",
+    "theme": "Природа"
+  },
+  {
+    "id": "w375",
+    "word": "friend",
+    "ipa": "/frend/",
+    "translation": "друг",
+    "example": "My friend lives nearby.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w376",
+    "word": "friendship",
+    "ipa": "/ˈfrendʃɪp/",
+    "translation": "дружба",
+    "example": "Our friendship began at school.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w377",
+    "word": "family",
+    "ipa": "/ˈfæməli/",
+    "translation": "семья",
+    "example": "My family has five members.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w378",
+    "word": "relative",
+    "ipa": "/ˈrelətɪv/",
+    "translation": "родственник",
+    "example": "We visited our relatives.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w379",
+    "word": "partner",
+    "ipa": "/ˈpɑːtnə/",
+    "translation": "партнёр",
+    "example": "My partner enjoys cooking.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w380",
+    "word": "couple",
+    "ipa": "/ˈkʌpl/",
+    "translation": "пара",
+    "example": "They are a happy couple.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w381",
+    "word": "married",
+    "ipa": "/ˈmærid/",
+    "translation": "женатый, замужняя",
+    "example": "They have been married for ten years.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w382",
+    "word": "single",
+    "ipa": "/ˈsɪŋɡl/",
+    "translation": "не состоящий в браке",
+    "example": "He is single.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w383",
+    "word": "wedding",
+    "ipa": "/ˈwedɪŋ/",
+    "translation": "свадьба",
+    "example": "The wedding is in June.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w384",
+    "word": "invite",
+    "ipa": "/ɪnˈvaɪt/",
+    "translation": "приглашать",
+    "example": "We will invite our neighbours.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w385",
+    "word": "invitation",
+    "ipa": "/ˌɪnvɪˈteɪʃn/",
+    "translation": "приглашение",
+    "example": "Thank you for the invitation.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w386",
+    "word": "guest",
+    "ipa": "/ɡest/",
+    "translation": "гость",
+    "example": "Our guests arrive at seven.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w387",
+    "word": "host",
+    "ipa": "/həʊst/",
+    "translation": "хозяин мероприятия",
+    "example": "The host welcomed everyone.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w388",
+    "word": "celebrate",
+    "ipa": "/ˈselɪbreɪt/",
+    "translation": "праздновать",
+    "example": "Let's celebrate your birthday.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w389",
+    "word": "gift",
+    "ipa": "/ɡɪft/",
+    "translation": "подарок",
+    "example": "This gift is for you.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w390",
+    "word": "support",
+    "ipa": "/səˈpɔːt/",
+    "translation": "поддерживать",
+    "example": "My friends support me.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w391",
+    "word": "helpful",
+    "ipa": "/ˈhelpfl/",
+    "translation": "отзывчивый",
+    "example": "Our neighbours are helpful.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w392",
+    "word": "kind",
+    "ipa": "/kaɪnd/",
+    "translation": "добрый",
+    "example": "She is always kind to others.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w393",
+    "word": "honest",
+    "ipa": "/ˈɒnɪst/",
+    "translation": "честный",
+    "example": "Please be honest with me.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w394",
+    "word": "polite",
+    "ipa": "/pəˈlaɪt/",
+    "translation": "вежливый",
+    "example": "It is polite to say thank you.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w395",
+    "word": "rude",
+    "ipa": "/ruːd/",
+    "translation": "грубый",
+    "example": "Interrupting people is rude.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w396",
+    "word": "friendly",
+    "ipa": "/ˈfrendli/",
+    "translation": "дружелюбный",
+    "example": "The staff are friendly.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w397",
+    "word": "argue",
+    "ipa": "/ˈɑːɡjuː/",
+    "translation": "спорить",
+    "example": "We sometimes argue about money.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w398",
+    "word": "agree",
+    "ipa": "/əˈɡriː/",
+    "translation": "соглашаться",
+    "example": "I agree with your idea.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w399",
+    "word": "disagree",
+    "ipa": "/ˌdɪsəˈɡriː/",
+    "translation": "не соглашаться",
+    "example": "It is fine to disagree politely.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w400",
+    "word": "apologise",
+    "ipa": "/əˈpɒlədʒaɪz/",
+    "translation": "извиняться",
+    "example": "I want to apologise for being late.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w401",
+    "word": "forgive",
+    "ipa": "/fəˈɡɪv/",
+    "translation": "прощать",
+    "example": "Please forgive my mistake.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w402",
+    "word": "promise",
+    "ipa": "/ˈprɒmɪs/",
+    "translation": "обещание",
+    "example": "I always keep my promises.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w403",
+    "word": "respect",
+    "ipa": "/rɪˈspekt/",
+    "translation": "уважать",
+    "example": "We should respect each other.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w404",
+    "word": "introduce",
+    "ipa": "/ˌɪntrəˈdjuːs/",
+    "translation": "представлять",
+    "example": "Let me introduce my sister.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w405",
+    "word": "conversation",
+    "ipa": "/ˌkɒnvəˈseɪʃn/",
+    "translation": "разговор",
+    "example": "We had a long conversation.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w406",
+    "word": "keep in touch",
+    "ipa": "/kiːp ɪn tʌtʃ/",
+    "translation": "поддерживать связь",
+    "example": "Let's keep in touch after the course.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w407",
+    "word": "get along",
+    "ipa": "/ɡet əˈlɒŋ/",
+    "translation": "ладить",
+    "example": "I get along with my colleagues.",
+    "theme": "Отношения"
+  },
+  {
+    "id": "w408",
+    "word": "relationship",
+    "ipa": "/rɪˈleɪʃnʃɪp/",
+    "translation": "отношения",
+    "example": "A good relationship needs trust.",
+    "theme": "Отношения"
+  }
+]

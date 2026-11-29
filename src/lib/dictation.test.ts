@@ -1,0 +1,4 @@
+import {it,expect} from 'vitest';import {compareDictation,grammarHints,dictationExplanation} from './dictation';
+it('aligns omissions and substitutions',()=>{const diff=compareDictation('She work in office','She works in an office.');expect(diff.filter(d=>d.kind!=='same')).toEqual([{kind:'replace',expected:'works',given:'work'},{kind:'missing',expected:'an',given:''}]);expect(dictationExplanation(diff[1])).toContain('-s')});
+it('handles empty and contracted answers',()=>{expect(compareDictation('','I am ready').every(d=>d.kind==='missing')).toBe(true);expect(compareDictation("I'm ready",'I am ready.').every(d=>d.kind==='same')).toBe(true)});
+it('suggests grammar without consulting a hidden answer',()=>{expect(grammarHints('She work at home')).toHaveLength(1);expect(grammarHints('I did went home')[0]).toContain('начальная');expect(grammarHints('She works at home')).toEqual([])});

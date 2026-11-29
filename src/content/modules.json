@@ -1,0 +1,251 @@
+[
+  {
+    "id": "m1",
+    "title": "Хорошее начало",
+    "level": "A2",
+    "topics": [
+      "present",
+      "past"
+    ],
+    "theme": "Повседневная жизнь",
+    "reading": "r1",
+    "listening": [
+      "l0-0",
+      "l0-1",
+      "l1-0",
+      "l1-1",
+      "dialogue-0",
+      "dialogue-1"
+    ],
+    "writing": "wr1"
+  },
+  {
+    "id": "m2",
+    "title": "Истории из прошлого",
+    "level": "A2",
+    "topics": [
+      "past-continuous"
+    ],
+    "theme": "Путешествия",
+    "reading": "r2",
+    "listening": [
+      "l2-0",
+      "l2-1",
+      "dialogue-2"
+    ],
+    "writing": "wr2"
+  },
+  {
+    "id": "m3",
+    "title": "Планы и мечты",
+    "level": "A2",
+    "topics": [
+      "future"
+    ],
+    "theme": "Путешествия",
+    "reading": "r3",
+    "listening": [
+      "l3-0",
+      "l3-1",
+      "dialogue-3"
+    ],
+    "writing": "wr3"
+  },
+  {
+    "id": "m4",
+    "title": "Вкус к жизни",
+    "level": "A2",
+    "topics": [
+      "comparatives",
+      "quantity"
+    ],
+    "theme": "Еда",
+    "reading": "r4",
+    "listening": [
+      "l4-0",
+      "l4-1",
+      "l5-0",
+      "l5-1",
+      "dialogue-4",
+      "dialogue-5"
+    ],
+    "writing": "wr4"
+  },
+  {
+    "id": "m5",
+    "title": "Вокруг тебя",
+    "level": "A2+",
+    "topics": [
+      "articles"
+    ],
+    "theme": "Город",
+    "reading": "r5",
+    "listening": [
+      "l6-0",
+      "l6-1",
+      "dialogue-6"
+    ],
+    "writing": "wr5"
+  },
+  {
+    "id": "m6",
+    "title": "Забота о себе",
+    "level": "A2+",
+    "topics": [
+      "modals"
+    ],
+    "theme": "Здоровье",
+    "reading": "r6",
+    "listening": [
+      "l7-0",
+      "l7-1",
+      "dialogue-7"
+    ],
+    "writing": "wr6"
+  },
+  {
+    "id": "m7",
+    "title": "Опыт и открытия",
+    "level": "A2+",
+    "topics": [
+      "perfect",
+      "perfect-past"
+    ],
+    "theme": "Чувства",
+    "reading": "r7",
+    "listening": [
+      "l8-0",
+      "l8-1",
+      "l9-0",
+      "l9-1",
+      "dialogue-8",
+      "dialogue-9"
+    ],
+    "writing": "wr7"
+  },
+  {
+    "id": "m8",
+    "title": "Рабочий ритм",
+    "level": "B1",
+    "topics": [
+      "perfect-continuous"
+    ],
+    "theme": "Работа",
+    "reading": "r8",
+    "listening": [
+      "l10-0",
+      "l10-1"
+    ],
+    "writing": "wr8"
+  },
+  {
+    "id": "m9",
+    "title": "Раньше и сейчас",
+    "level": "B1",
+    "topics": [
+      "used-to"
+    ],
+    "theme": "Повседневная жизнь",
+    "reading": "r9",
+    "listening": [
+      "l11-0",
+      "l11-1"
+    ],
+    "writing": "wr9"
+  },
+  {
+    "id": "m10",
+    "title": "Всё возможно",
+    "level": "B1",
+    "topics": [
+      "first-conditional"
+    ],
+    "theme": "Природа",
+    "reading": "r10",
+    "listening": [
+      "l12-0",
+      "l12-1",
+      "dialogue-10"
+    ],
+    "writing": "wr10"
+  },
+  {
+    "id": "m11",
+    "title": "А что, если…",
+    "level": "B1",
+    "topics": [
+      "second-conditional"
+    ],
+    "theme": "Чувства",
+    "reading": "r11",
+    "listening": [
+      "l13-0",
+      "l13-1"
+    ],
+    "writing": "wr11"
+  },
+  {
+    "id": "m12",
+    "title": "Как устроен мир",
+    "level": "B1+",
+    "topics": [
+      "passive"
+    ],
+    "theme": "Технологии",
+    "reading": "r12",
+    "listening": [
+      "l14-0",
+      "l14-1"
+    ],
+    "writing": "wr12"
+  },
+  {
+    "id": "m13",
+    "title": "Люди и места",
+    "level": "B1+",
+    "topics": [
+      "relative"
+    ],
+    "theme": "Отношения",
+    "reading": "r1",
+    "listening": [
+      "l15-0",
+      "l15-1"
+    ],
+    "writing": "wr13"
+  },
+  {
+    "id": "m14",
+    "title": "Учиться с интересом",
+    "level": "B1+",
+    "topics": [
+      "gerund"
+    ],
+    "theme": "Учёба",
+    "reading": "r2",
+    "listening": [
+      "l16-0",
+      "l16-1"
+    ],
+    "writing": "wr14"
+  },
+  {
+    "id": "m15",
+    "title": "Свободнее в английском",
+    "level": "B2",
+    "topics": [
+      "reported",
+      "phrasal"
+    ],
+    "theme": "Работа",
+    "reading": "r3",
+    "listening": [
+      "l17-0",
+      "l17-1",
+      "l18-0",
+      "l18-1",
+      "dialogue-11"
+    ],
+    "writing": "wr15"
+  }
+]

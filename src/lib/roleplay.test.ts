@@ -1,0 +1,5 @@
+import {it,expect} from 'vitest';import {parseRoleplayReply} from './roleplay';import {scenarios} from '../content/scenarios';
+it('читает разбор и не принимает строку true за верный ответ',()=>{expect(parseRoleplayReply('{"reply":"Hello","accepted":true,"done":false}').accepted).toBe(true);expect(parseRoleplayReply('{"reply":"Hello","accepted":"true"}').accepted).toBe(false)});
+it('показывает обычную реплику без выдуманного разбора',()=>{const r=parseRoleplayReply('Hello!');expect(r.reply).toBe('Hello!');expect(r.accepted).toBe(false);expect(r.feedback).toContain('не получен')});
+it('поддерживает JSON с ограждением markdown',()=>expect(parseRoleplayReply('```json\n{"reply":"Hi"}\n```').reply).toBe('Hi'));
+it('сценки имеют уникальные ID, задачи и опоры',()=>{expect(new Set(scenarios.map(s=>s.id)).size).toBe(scenarios.length);expect(scenarios.length).toBeGreaterThanOrEqual(10);for(const s of scenarios){expect(s.tasks).toHaveLength(3);expect(s.phrases.length).toBeGreaterThanOrEqual(3);expect(s.opening).toBeTruthy()}});

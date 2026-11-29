@@ -1,0 +1,4938 @@
+[
+  {
+    "id": "reading-emma",
+    "word": "emma",
+    "ipa": "",
+    "translation": "Эмма",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-used",
+    "word": "used",
+    "ipa": "",
+    "translation": "использовал",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-to",
+    "word": "to",
+    "ipa": "",
+    "translation": "к, в; частица инфинитива",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-start",
+    "word": "start",
+    "ipa": "",
+    "translation": "начинать",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-every",
+    "word": "every",
+    "ipa": "",
+    "translation": "каждый",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-morning",
+    "word": "morning",
+    "ipa": "",
+    "translation": "утро",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-by",
+    "word": "by",
+    "ipa": "",
+    "translation": "около; кем-то",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-checking",
+    "word": "checking",
+    "ipa": "",
+    "translation": "проверяя",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-messages",
+    "word": "messages",
+    "ipa": "",
+    "translation": "сообщение",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-on",
+    "word": "on",
+    "ipa": "",
+    "translation": "на",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-her",
+    "word": "her",
+    "ipa": "",
+    "translation": "её",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-phone",
+    "word": "phone",
+    "ipa": "",
+    "translation": "телефон",
+    "example": "Emma used to start every morning by checking messages on her phone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-she",
+    "word": "she",
+    "ipa": "",
+    "translation": "она",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-often",
+    "word": "often",
+    "ipa": "",
+    "translation": "часто",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stayed",
+    "word": "stayed",
+    "ipa": "",
+    "translation": "остался",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-in",
+    "word": "in",
+    "ipa": "",
+    "translation": "в",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bed",
+    "word": "bed",
+    "ipa": "",
+    "translation": "кровать",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-for",
+    "word": "for",
+    "ipa": "",
+    "translation": "для, в течение",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-twenty",
+    "word": "twenty",
+    "ipa": "",
+    "translation": "двадцать",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-minutes",
+    "word": "minutes",
+    "ipa": "",
+    "translation": "минута",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-and",
+    "word": "and",
+    "ipa": "",
+    "translation": "и",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-then",
+    "word": "then",
+    "ipa": "",
+    "translation": "затем",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-rushed",
+    "word": "rushed",
+    "ipa": "",
+    "translation": "поспешила",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-work",
+    "word": "work",
+    "ipa": "",
+    "translation": "работать, работа",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-without",
+    "word": "without",
+    "ipa": "",
+    "translation": "без",
+    "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-last",
+    "word": "last",
+    "ipa": "",
+    "translation": "последний, прошлый",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-month",
+    "word": "month",
+    "ipa": "",
+    "translation": "месяц",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-decided",
+    "word": "decided",
+    "ipa": "",
+    "translation": "решил",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-try",
+    "word": "try",
+    "ipa": "",
+    "translation": "пробовать",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-a",
+    "word": "a",
+    "ipa": "",
+    "translation": "неопределённый артикль",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-different",
+    "word": "different",
+    "ipa": "",
+    "translation": "разный",
+    "example": "Last month, she decided to try a different routine.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-now",
+    "word": "now",
+    "ipa": "",
+    "translation": "сейчас",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-leaves",
+    "word": "leaves",
+    "ipa": "",
+    "translation": "уходить, оставлять",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-the",
+    "word": "the",
+    "ipa": "",
+    "translation": "определённый артикль",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-at",
+    "word": "at",
+    "ipa": "",
+    "translation": "у, в",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-night",
+    "word": "night",
+    "ipa": "",
+    "translation": "ночь",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-puts",
+    "word": "puts",
+    "ipa": "",
+    "translation": "класть",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-beside",
+    "word": "beside",
+    "ipa": "",
+    "translation": "рядом с",
+    "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-when",
+    "word": "when",
+    "ipa": "",
+    "translation": "когда",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-alarm",
+    "word": "alarm",
+    "ipa": "",
+    "translation": "будильник",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-rings",
+    "word": "rings",
+    "ipa": "",
+    "translation": "звонит",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-gets",
+    "word": "gets",
+    "ipa": "",
+    "translation": "получать, становиться",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-up",
+    "word": "up",
+    "ipa": "",
+    "translation": "вверх",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-opens",
+    "word": "opens",
+    "ipa": "",
+    "translation": "открывать",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-curtains",
+    "word": "curtains",
+    "ipa": "",
+    "translation": "штора",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-drinks",
+    "word": "drinks",
+    "ipa": "",
+    "translation": "пить",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-glass",
+    "word": "glass",
+    "ipa": "",
+    "translation": "стекло, стакан",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-of",
+    "word": "of",
+    "ipa": "",
+    "translation": "из; принадлежность",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-water",
+    "word": "water",
+    "ipa": "",
+    "translation": "вода",
+    "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-makes",
+    "word": "makes",
+    "ipa": "",
+    "translation": "делать, создавать",
+    "example": "Then she makes breakfast and sits near the window.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sits",
+    "word": "sits",
+    "ipa": "",
+    "translation": "сидеть",
+    "example": "Then she makes breakfast and sits near the window.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-near",
+    "word": "near",
+    "ipa": "",
+    "translation": "рядом",
+    "example": "Then she makes breakfast and sits near the window.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-window",
+    "word": "window",
+    "ipa": "",
+    "translation": "окно",
+    "example": "Then she makes breakfast and sits near the window.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-is",
+    "word": "is",
+    "ipa": "",
+    "translation": "есть (он/она/оно)",
+    "example": "Her breakfast is simple: yoghurt, fruit and a piece of toast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-simple",
+    "word": "simple",
+    "ipa": "",
+    "translation": "простой",
+    "example": "Her breakfast is simple: yoghurt, fruit and a piece of toast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-piece",
+    "word": "piece",
+    "ipa": "",
+    "translation": "кусок",
+    "example": "Her breakfast is simple: yoghurt, fruit and a piece of toast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-toast",
+    "word": "toast",
+    "ipa": "",
+    "translation": "тост",
+    "example": "Her breakfast is simple: yoghurt, fruit and a piece of toast.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-does",
+    "word": "does",
+    "ipa": "",
+    "translation": "делает",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-not",
+    "word": "not",
+    "ipa": "",
+    "translation": "не",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-check",
+    "word": "check",
+    "ipa": "",
+    "translation": "проверять",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-until",
+    "word": "until",
+    "ipa": "",
+    "translation": "до тех пор пока",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-has",
+    "word": "has",
+    "ipa": "",
+    "translation": "имеет",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-finished",
+    "word": "finished",
+    "ipa": "",
+    "translation": "заканчивать",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-eating",
+    "word": "eating",
+    "ipa": "",
+    "translation": "есть",
+    "example": "She does not check her messages until she has finished eating.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-first",
+    "word": "first",
+    "ipa": "",
+    "translation": "первый",
+    "example": "At first, the change felt strange.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-felt",
+    "word": "felt",
+    "ipa": "",
+    "translation": "чувствовал",
+    "example": "At first, the change felt strange.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-strange",
+    "word": "strange",
+    "ipa": "",
+    "translation": "странный",
+    "example": "At first, the change felt strange.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-that",
+    "word": "that",
+    "ipa": "",
+    "translation": "тот, что",
+    "example": "Emma worried that she might miss something important.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-might",
+    "word": "might",
+    "ipa": "",
+    "translation": "возможно; мог бы",
+    "example": "Emma worried that she might miss something important.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-something",
+    "word": "something",
+    "ipa": "",
+    "translation": "что-то",
+    "example": "Emma worried that she might miss something important.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-important",
+    "word": "important",
+    "ipa": "",
+    "translation": "важный",
+    "example": "Emma worried that she might miss something important.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-after",
+    "word": "after",
+    "ipa": "",
+    "translation": "после",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-week",
+    "word": "week",
+    "ipa": "",
+    "translation": "неделя",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-however",
+    "word": "however",
+    "ipa": "",
+    "translation": "однако",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-noticed",
+    "word": "noticed",
+    "ipa": "",
+    "translation": "заметил",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-calmer",
+    "word": "calmer",
+    "ipa": "",
+    "translation": "спокойнее",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-way",
+    "word": "way",
+    "ipa": "",
+    "translation": "путь, способ",
+    "example": "After a week, however, she noticed that she felt calmer on the way to work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-still",
+    "word": "still",
+    "ipa": "",
+    "translation": "всё ещё",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-days",
+    "word": "days",
+    "ipa": "",
+    "translation": "день",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-but",
+    "word": "but",
+    "ipa": "",
+    "translation": "но",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-mornings",
+    "word": "mornings",
+    "ipa": "",
+    "translation": "утро",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-are",
+    "word": "are",
+    "ipa": "",
+    "translation": "есть (вы/мы/они)",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-no",
+    "word": "no",
+    "ipa": "",
+    "translation": "нет, никакой",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-longer",
+    "word": "longer",
+    "ipa": "",
+    "translation": "дольше",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-race",
+    "word": "race",
+    "ipa": "",
+    "translation": "гонка",
+    "example": "She still has busy days, but her mornings are no longer a race.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-this",
+    "word": "this",
+    "ipa": "",
+    "translation": "этот",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-also",
+    "word": "also",
+    "ipa": "",
+    "translation": "также",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-trying",
+    "word": "trying",
+    "ipa": "",
+    "translation": "пробовать",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-walk",
+    "word": "walk",
+    "ipa": "",
+    "translation": "гулять, идти пешком",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-twice",
+    "word": "twice",
+    "ipa": "",
+    "translation": "дважды",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-instead",
+    "word": "instead",
+    "ipa": "",
+    "translation": "вместо этого",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-taking",
+    "word": "taking",
+    "ipa": "",
+    "translation": "беря, делая",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bus",
+    "word": "bus",
+    "ipa": "",
+    "translation": "автобус",
+    "example": "This week, she is also trying to walk to the office twice instead of taking the bus.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-knows",
+    "word": "knows",
+    "ipa": "",
+    "translation": "знать",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-small",
+    "word": "small",
+    "ipa": "",
+    "translation": "маленький",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-changes",
+    "word": "changes",
+    "ipa": "",
+    "translation": "сдача",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-easier",
+    "word": "easier",
+    "ipa": "",
+    "translation": "легче",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-keep",
+    "word": "keep",
+    "ipa": "",
+    "translation": "хранить",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-than",
+    "word": "than",
+    "ipa": "",
+    "translation": "чем",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-completely",
+    "word": "completely",
+    "ipa": "",
+    "translation": "полностью",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-new",
+    "word": "new",
+    "ipa": "",
+    "translation": "новый",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lifestyle",
+    "word": "lifestyle",
+    "ipa": "",
+    "translation": "образ жизни",
+    "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-saturday",
+    "word": "saturday",
+    "ipa": "",
+    "translation": "суббота",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-leo",
+    "word": "leo",
+    "ipa": "",
+    "translation": "Лео",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-travelled",
+    "word": "travelled",
+    "ipa": "",
+    "translation": "путешествовал",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-seaside",
+    "word": "seaside",
+    "ipa": "",
+    "translation": "морской берег",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-town",
+    "word": "town",
+    "ipa": "",
+    "translation": "городок",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-visit",
+    "word": "visit",
+    "ipa": "",
+    "translation": "посещать",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-his",
+    "word": "his",
+    "ipa": "",
+    "translation": "его",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cousin",
+    "word": "cousin",
+    "ipa": "",
+    "translation": "двоюродный брат или сестра",
+    "example": "Last Saturday, Leo travelled to a small seaside town to visit his cousin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-he",
+    "word": "he",
+    "ipa": "",
+    "translation": "он",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bought",
+    "word": "bought",
+    "ipa": "",
+    "translation": "купил",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-online",
+    "word": "online",
+    "ipa": "",
+    "translation": "в интернете",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-before",
+    "word": "before",
+    "ipa": "",
+    "translation": "до, перед",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-arrived",
+    "word": "arrived",
+    "ipa": "",
+    "translation": "приехал",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-early",
+    "word": "early",
+    "ipa": "",
+    "translation": "рано",
+    "example": "He bought his ticket online the night before and arrived at the station early.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-information",
+    "word": "information",
+    "ipa": "",
+    "translation": "информация",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-board",
+    "word": "board",
+    "ipa": "",
+    "translation": "табло, доска",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-showed",
+    "word": "showed",
+    "ipa": "",
+    "translation": "показал",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-platform",
+    "word": "platform",
+    "ipa": "",
+    "translation": "платформа",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-four",
+    "word": "four",
+    "ipa": "",
+    "translation": "четыре",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-so",
+    "word": "so",
+    "ipa": "",
+    "translation": "так, поэтому",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-went",
+    "word": "went",
+    "ipa": "",
+    "translation": "пошёл",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-there",
+    "word": "there",
+    "ipa": "",
+    "translation": "там",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-coffee",
+    "word": "coffee",
+    "ipa": "",
+    "translation": "кофе",
+    "example": "The information board showed platform four, so he went there and bought a coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-while",
+    "word": "while",
+    "ipa": "",
+    "translation": "пока",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-was",
+    "word": "was",
+    "ipa": "",
+    "translation": "был, была",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-waiting",
+    "word": "waiting",
+    "ipa": "",
+    "translation": "ждать",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-listened",
+    "word": "listened",
+    "ipa": "",
+    "translation": "слушать",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-podcast",
+    "word": "podcast",
+    "ipa": "",
+    "translation": "подкаст",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-through",
+    "word": "through",
+    "ipa": "",
+    "translation": "через",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-headphones",
+    "word": "headphones",
+    "ipa": "",
+    "translation": "наушники",
+    "example": "While he was waiting, he listened to a podcast through his headphones.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-did",
+    "word": "did",
+    "ipa": "",
+    "translation": "делал",
+    "example": "He did not hear an announcement about a platform change.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hear",
+    "word": "hear",
+    "ipa": "",
+    "translation": "слышать",
+    "example": "He did not hear an announcement about a platform change.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-an",
+    "word": "an",
+    "ipa": "",
+    "translation": "неопределённый артикль",
+    "example": "He did not hear an announcement about a platform change.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-announcement",
+    "word": "announcement",
+    "ipa": "",
+    "translation": "объявление",
+    "example": "He did not hear an announcement about a platform change.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-about",
+    "word": "about",
+    "ipa": "",
+    "translation": "о, примерно",
+    "example": "He did not hear an announcement about a platform change.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-train",
+    "word": "train",
+    "ipa": "",
+    "translation": "поезд",
+    "example": "When a train arrived, he noticed that its destination was different from the name on his ticket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-its",
+    "word": "its",
+    "ipa": "",
+    "translation": "это, оно",
+    "example": "When a train arrived, he noticed that its destination was different from the name on his ticket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-from",
+    "word": "from",
+    "ipa": "",
+    "translation": "из, от",
+    "example": "When a train arrived, he noticed that its destination was different from the name on his ticket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-name",
+    "word": "name",
+    "ipa": "",
+    "translation": "имя, название",
+    "example": "When a train arrived, he noticed that its destination was different from the name on his ticket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-worker",
+    "word": "worker",
+    "ipa": "",
+    "translation": "работник",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-explained",
+    "word": "explained",
+    "ipa": "",
+    "translation": "объяснять",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-had",
+    "word": "had",
+    "ipa": "",
+    "translation": "имел",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-left",
+    "word": "left",
+    "ipa": "",
+    "translation": "ушёл; левый",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-two",
+    "word": "two",
+    "ipa": "",
+    "translation": "два",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-five",
+    "word": "five",
+    "ipa": "",
+    "translation": "пять",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-earlier",
+    "word": "earlier",
+    "ipa": "",
+    "translation": "раньше",
+    "example": "A station worker explained that his train had left from platform two five minutes earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-annoyed",
+    "word": "annoyed",
+    "ipa": "",
+    "translation": "раздражённый",
+    "example": "Leo felt annoyed with himself, but the worker was kind.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-with",
+    "word": "with",
+    "ipa": "",
+    "translation": "с",
+    "example": "Leo felt annoyed with himself, but the worker was kind.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-himself",
+    "word": "himself",
+    "ipa": "",
+    "translation": "сам, себя",
+    "example": "Leo felt annoyed with himself, but the worker was kind.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-checked",
+    "word": "checked",
+    "ipa": "",
+    "translation": "проверил",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-said",
+    "word": "said",
+    "ipa": "",
+    "translation": "сказал",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-could",
+    "word": "could",
+    "ipa": "",
+    "translation": "мог бы",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-take",
+    "word": "take",
+    "ipa": "",
+    "translation": "брать",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-next",
+    "word": "next",
+    "ipa": "",
+    "translation": "следующий",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-paying",
+    "word": "paying",
+    "ipa": "",
+    "translation": "оплачивая",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-again",
+    "word": "again",
+    "ipa": "",
+    "translation": "снова",
+    "example": "She checked his ticket and said he could take the next train without paying again.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-called",
+    "word": "called",
+    "ipa": "",
+    "translation": "позвонил, назвал",
+    "example": "Leo called his cousin and explained the delay.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-spent",
+    "word": "spent",
+    "ipa": "",
+    "translation": "провёл, потратил",
+    "example": "He spent the next forty minutes reading a book near the information board.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-forty",
+    "word": "forty",
+    "ipa": "",
+    "translation": "сорок",
+    "example": "He spent the next forty minutes reading a book near the information board.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-reading",
+    "word": "reading",
+    "ipa": "",
+    "translation": "читать",
+    "example": "He spent the next forty minutes reading a book near the information board.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-time",
+    "word": "time",
+    "ipa": "",
+    "translation": "время",
+    "example": "This time, he kept his headphones in his bag.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-kept",
+    "word": "kept",
+    "ipa": "",
+    "translation": "хранил",
+    "example": "This time, he kept his headphones in his bag.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bag",
+    "word": "bag",
+    "ipa": "",
+    "translation": "сумка",
+    "example": "This time, he kept his headphones in his bag.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-met",
+    "word": "met",
+    "ipa": "",
+    "translation": "встретил",
+    "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-him",
+    "word": "him",
+    "ipa": "",
+    "translation": "его, ему",
+    "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-they",
+    "word": "they",
+    "ipa": "",
+    "translation": "они",
+    "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-laughed",
+    "word": "laughed",
+    "ipa": "",
+    "translation": "смеялись",
+    "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-over",
+    "word": "over",
+    "ipa": "",
+    "translation": "над; более",
+    "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-checks",
+    "word": "checks",
+    "ipa": "",
+    "translation": "проверяет",
+    "example": "Leo now checks the board twice before every journey.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-empty",
+    "word": "empty",
+    "ipa": "",
+    "translation": "пустой",
+    "example": "There is an empty piece of land behind Nina's building.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-land",
+    "word": "land",
+    "ipa": "",
+    "translation": "земля",
+    "example": "There is an empty piece of land behind Nina's building.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-nina's",
+    "word": "nina's",
+    "ipa": "",
+    "translation": "принадлежащий Нина",
+    "example": "There is an empty piece of land behind Nina's building.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-building",
+    "word": "building",
+    "ipa": "",
+    "translation": "здание",
+    "example": "There is an empty piece of land behind Nina's building.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-years",
+    "word": "years",
+    "ipa": "",
+    "translation": "год",
+    "example": "For years, people left old furniture and rubbish there.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-people",
+    "word": "people",
+    "ipa": "",
+    "translation": "люди",
+    "example": "For years, people left old furniture and rubbish there.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-old",
+    "word": "old",
+    "ipa": "",
+    "translation": "старый",
+    "example": "For years, people left old furniture and rubbish there.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-rubbish",
+    "word": "rubbish",
+    "ipa": "",
+    "translation": "мусор",
+    "example": "For years, people left old furniture and rubbish there.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-one",
+    "word": "one",
+    "ipa": "",
+    "translation": "один",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-evening",
+    "word": "evening",
+    "ipa": "",
+    "translation": "вечер",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-nina",
+    "word": "nina",
+    "ipa": "",
+    "translation": "Нина",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-suggested",
+    "word": "suggested",
+    "ipa": "",
+    "translation": "предложил",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-turning",
+    "word": "turning",
+    "ipa": "",
+    "translation": "превращая",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-it",
+    "word": "it",
+    "ipa": "",
+    "translation": "это, оно",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-into",
+    "word": "into",
+    "ipa": "",
+    "translation": "внутрь",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-shared",
+    "word": "shared",
+    "ipa": "",
+    "translation": "общий",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-garden",
+    "word": "garden",
+    "ipa": "",
+    "translation": "сад",
+    "example": "One evening, Nina suggested turning it into a shared garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-several",
+    "word": "several",
+    "ipa": "",
+    "translation": "несколько",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-neighbours",
+    "word": "neighbours",
+    "ipa": "",
+    "translation": "сосед",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-liked",
+    "word": "liked",
+    "ipa": "",
+    "translation": "понравилось",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-idea",
+    "word": "idea",
+    "ipa": "",
+    "translation": "идея",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-nobody",
+    "word": "nobody",
+    "ipa": "",
+    "translation": "никто",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-knew",
+    "word": "knew",
+    "ipa": "",
+    "translation": "знал",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-where",
+    "word": "where",
+    "ipa": "",
+    "translation": "где",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-begin",
+    "word": "begin",
+    "ipa": "",
+    "translation": "начинать",
+    "example": "Several neighbours liked the idea, but nobody knew where to begin.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-building's",
+    "word": "building's",
+    "ipa": "",
+    "translation": "принадлежащий здание",
+    "example": "They met in the building's entrance hall and made a simple plan.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hall",
+    "word": "hall",
+    "ipa": "",
+    "translation": "холл",
+    "example": "They met in the building's entrance hall and made a simple plan.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-made",
+    "word": "made",
+    "ipa": "",
+    "translation": "сделал",
+    "example": "They met in the building's entrance hall and made a simple plan.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-plan",
+    "word": "plan",
+    "ipa": "",
+    "translation": "план",
+    "example": "They met in the building's entrance hall and made a simple plan.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-nine",
+    "word": "nine",
+    "ipa": "",
+    "translation": "девять",
+    "example": "Next Saturday, they are meeting at nine to clean the space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-clean",
+    "word": "clean",
+    "ipa": "",
+    "translation": "чистить, чистый",
+    "example": "Next Saturday, they are meeting at nine to clean the space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-space",
+    "word": "space",
+    "ipa": "",
+    "translation": "пространство",
+    "example": "Next Saturday, they are meeting at nine to clean the space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-agreed",
+    "word": "agreed",
+    "ipa": "",
+    "translation": "согласились",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-give",
+    "word": "give",
+    "ipa": "",
+    "translation": "давать",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-them",
+    "word": "them",
+    "ipa": "",
+    "translation": "их, им",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-some",
+    "word": "some",
+    "ipa": "",
+    "translation": "некоторое количество",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wooden",
+    "word": "wooden",
+    "ipa": "",
+    "translation": "деревянный",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-boxes",
+    "word": "boxes",
+    "ipa": "",
+    "translation": "коробки",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-brother",
+    "word": "brother",
+    "ipa": "",
+    "translation": "брат",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-will",
+    "word": "will",
+    "ipa": "",
+    "translation": "будет; показатель будущего",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bring",
+    "word": "bring",
+    "ipa": "",
+    "translation": "приносить",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-tools",
+    "word": "tools",
+    "ipa": "",
+    "translation": "инструменты",
+    "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-going",
+    "word": "going",
+    "ipa": "",
+    "translation": "идти",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-herbs",
+    "word": "herbs",
+    "ipa": "",
+    "translation": "травы, зелень",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-tomatoes",
+    "word": "tomatoes",
+    "ipa": "",
+    "translation": "помидоры",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-because",
+    "word": "because",
+    "ipa": "",
+    "translation": "потому что",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-these",
+    "word": "these",
+    "ipa": "",
+    "translation": "эти",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-plants",
+    "word": "plants",
+    "ipa": "",
+    "translation": "растение",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-do",
+    "word": "do",
+    "ipa": "",
+    "translation": "делать",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-need",
+    "word": "need",
+    "ipa": "",
+    "translation": "нуждаться",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-much",
+    "word": "much",
+    "ipa": "",
+    "translation": "много",
+    "example": "They are going to start with herbs and tomatoes because these plants do not need much space.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-each",
+    "word": "each",
+    "ipa": "",
+    "translation": "каждый",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-look",
+    "word": "look",
+    "ipa": "",
+    "translation": "смотреть",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-box",
+    "word": "box",
+    "ipa": "",
+    "translation": "коробка",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-everyone",
+    "word": "everyone",
+    "ipa": "",
+    "translation": "все",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-can",
+    "word": "can",
+    "ipa": "",
+    "translation": "мочь, уметь",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-vegetables",
+    "word": "vegetables",
+    "ipa": "",
+    "translation": "овощ",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ready",
+    "word": "ready",
+    "ipa": "",
+    "translation": "готовый",
+    "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-older",
+    "word": "older",
+    "ipa": "",
+    "translation": "старше",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cannot",
+    "word": "cannot",
+    "ipa": "",
+    "translation": "не может",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-heavy",
+    "word": "heavy",
+    "ipa": "",
+    "translation": "тяжёлый",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-organise",
+    "word": "organise",
+    "ipa": "",
+    "translation": "организовать",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-tea",
+    "word": "tea",
+    "ipa": "",
+    "translation": "чай",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sandwiches",
+    "word": "sandwiches",
+    "ipa": "",
+    "translation": "бутерброды",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-volunteers",
+    "word": "volunteers",
+    "ipa": "",
+    "translation": "волонтёры",
+    "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hopes",
+    "word": "hopes",
+    "ipa": "",
+    "translation": "надеяться",
+    "example": "Nina hopes the garden will help people get to know each other.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-help",
+    "word": "help",
+    "ipa": "",
+    "translation": "помощь, помогать",
+    "example": "Nina hopes the garden will help people get to know each other.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-get",
+    "word": "get",
+    "ipa": "",
+    "translation": "получать, становиться",
+    "example": "Nina hopes the garden will help people get to know each other.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-know",
+    "word": "know",
+    "ipa": "",
+    "translation": "знать",
+    "example": "Nina hopes the garden will help people get to know each other.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-other",
+    "word": "other",
+    "ipa": "",
+    "translation": "другой",
+    "example": "Nina hopes the garden will help people get to know each other.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-says",
+    "word": "says",
+    "ipa": "",
+    "translation": "сказать",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-most",
+    "word": "most",
+    "ipa": "",
+    "translation": "больше всего",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-thing",
+    "word": "thing",
+    "ipa": "",
+    "translation": "вещь",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-how",
+    "word": "how",
+    "ipa": "",
+    "translation": "как",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-many",
+    "word": "many",
+    "ipa": "",
+    "translation": "много",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-grow",
+    "word": "grow",
+    "ipa": "",
+    "translation": "расти",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stop",
+    "word": "stop",
+    "ipa": "",
+    "translation": "останавливаться",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-talk",
+    "word": "talk",
+    "ipa": "",
+    "translation": "говорить",
+    "example": "She says the most important thing is not how many tomatoes they grow, but how often people stop to talk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-if",
+    "word": "if",
+    "ipa": "",
+    "translation": "если",
+    "example": "If the project works, they will add flowers next spring.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-works",
+    "word": "works",
+    "ipa": "",
+    "translation": "работать, работа",
+    "example": "If the project works, they will add flowers next spring.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-add",
+    "word": "add",
+    "ipa": "",
+    "translation": "добавлять",
+    "example": "If the project works, they will add flowers next spring.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-flowers",
+    "word": "flowers",
+    "ipa": "",
+    "translation": "цветок",
+    "example": "If the project works, they will add flowers next spring.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sam",
+    "word": "sam",
+    "ipa": "",
+    "translation": "Сэм",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-enjoys",
+    "word": "enjoys",
+    "ipa": "",
+    "translation": "наслаждаться",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cooking",
+    "word": "cooking",
+    "ipa": "",
+    "translation": "приготовление пищи",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-throw",
+    "word": "throw",
+    "ipa": "",
+    "translation": "выбрасывать",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-away",
+    "word": "away",
+    "ipa": "",
+    "translation": "прочь",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lot",
+    "word": "lot",
+    "ipa": "",
+    "translation": "много",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-food",
+    "word": "food",
+    "ipa": "",
+    "translation": "еда",
+    "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ingredients",
+    "word": "ingredients",
+    "ipa": "",
+    "translation": "ингредиент",
+    "example": "He often bought ingredients for new recipes and forgot about the vegetables already in his fridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-recipes",
+    "word": "recipes",
+    "ipa": "",
+    "translation": "рецепт",
+    "example": "He often bought ingredients for new recipes and forgot about the vegetables already in his fridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-forgot",
+    "word": "forgot",
+    "ipa": "",
+    "translation": "забыл",
+    "example": "He often bought ingredients for new recipes and forgot about the vegetables already in his fridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-already",
+    "word": "already",
+    "ipa": "",
+    "translation": "уже",
+    "example": "He often bought ingredients for new recipes and forgot about the vegetables already in his fridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fridge",
+    "word": "fridge",
+    "ipa": "",
+    "translation": "холодильник",
+    "example": "He often bought ingredients for new recipes and forgot about the vegetables already in his fridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sunday",
+    "word": "sunday",
+    "ipa": "",
+    "translation": "воскресенье",
+    "example": "One Sunday, he decided to change this habit.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wrote",
+    "word": "wrote",
+    "ipa": "",
+    "translation": "написал",
+    "example": "Before going to the supermarket, he checked every shelf and wrote down what he had.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-down",
+    "word": "down",
+    "ipa": "",
+    "translation": "вниз",
+    "example": "Before going to the supermarket, he checked every shelf and wrote down what he had.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-what",
+    "word": "what",
+    "ipa": "",
+    "translation": "что",
+    "example": "Before going to the supermarket, he checked every shelf and wrote down what he had.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-were",
+    "word": "were",
+    "ipa": "",
+    "translation": "были",
+    "example": "There were three carrots, half an onion, some rice and a little cheese.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-three",
+    "word": "three",
+    "ipa": "",
+    "translation": "три",
+    "example": "There were three carrots, half an onion, some rice and a little cheese.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-carrots",
+    "word": "carrots",
+    "ipa": "",
+    "translation": "морковь",
+    "example": "There were three carrots, half an onion, some rice and a little cheese.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-half",
+    "word": "half",
+    "ipa": "",
+    "translation": "половина",
+    "example": "There were three carrots, half an onion, some rice and a little cheese.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-little",
+    "word": "little",
+    "ipa": "",
+    "translation": "маленький, немного",
+    "example": "There were three carrots, half an onion, some rice and a little cheese.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-buying",
+    "word": "buying",
+    "ipa": "",
+    "translation": "покупать",
+    "example": "Instead of buying everything on a recipe list, he searched for a meal that used those ingredients.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-everything",
+    "word": "everything",
+    "ipa": "",
+    "translation": "всё",
+    "example": "Instead of buying everything on a recipe list, he searched for a meal that used those ingredients.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-list",
+    "word": "list",
+    "ipa": "",
+    "translation": "список",
+    "example": "Instead of buying everything on a recipe list, he searched for a meal that used those ingredients.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-searched",
+    "word": "searched",
+    "ipa": "",
+    "translation": "искать",
+    "example": "Instead of buying everything on a recipe list, he searched for a meal that used those ingredients.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-those",
+    "word": "those",
+    "ipa": "",
+    "translation": "те",
+    "example": "Instead of buying everything on a recipe list, he searched for a meal that used those ingredients.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-saved",
+    "word": "saved",
+    "ipa": "",
+    "translation": "сохранил",
+    "example": "He made vegetable rice and saved the rest for lunch the next day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-day",
+    "word": "day",
+    "ipa": "",
+    "translation": "день",
+    "example": "He made vegetable rice and saved the rest for lunch the next day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-plans",
+    "word": "plans",
+    "ipa": "",
+    "translation": "планы",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-meals",
+    "word": "meals",
+    "ipa": "",
+    "translation": "приём пищи",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-evenings",
+    "word": "evenings",
+    "ipa": "",
+    "translation": "вечер",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-free",
+    "word": "free",
+    "ipa": "",
+    "translation": "свободный, бесплатный",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-leftovers",
+    "word": "leftovers",
+    "ipa": "",
+    "translation": "остатки еды",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-or",
+    "word": "or",
+    "ipa": "",
+    "translation": "или",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-friends",
+    "word": "friends",
+    "ipa": "",
+    "translation": "друг",
+    "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-keeps",
+    "word": "keeps",
+    "ipa": "",
+    "translation": "хранить",
+    "example": "He also keeps a small box in the fridge for food that needs to be eaten soon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-needs",
+    "word": "needs",
+    "ipa": "",
+    "translation": "нуждаться",
+    "example": "He also keeps a small box in the fridge for food that needs to be eaten soon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-be",
+    "word": "be",
+    "ipa": "",
+    "translation": "быть",
+    "example": "He also keeps a small box in the fridge for food that needs to be eaten soon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-eaten",
+    "word": "eaten",
+    "ipa": "",
+    "translation": "съеденный",
+    "example": "He also keeps a small box in the fridge for food that needs to be eaten soon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-soon",
+    "word": "soon",
+    "ipa": "",
+    "translation": "скоро",
+    "example": "He also keeps a small box in the fridge for food that needs to be eaten soon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-mean",
+    "word": "mean",
+    "ipa": "",
+    "translation": "значить",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wastes",
+    "word": "wastes",
+    "ipa": "",
+    "translation": "отходы",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-anything",
+    "word": "anything",
+    "ipa": "",
+    "translation": "что-либо",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-shopping",
+    "word": "shopping",
+    "ipa": "",
+    "translation": "покупки",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bills",
+    "word": "bills",
+    "ipa": "",
+    "translation": "счёт",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lower",
+    "word": "lower",
+    "ipa": "",
+    "translation": "ниже",
+    "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-discovered",
+    "word": "discovered",
+    "ipa": "",
+    "translation": "обнаружил",
+    "example": "He has discovered that planning makes cooking easier rather than less interesting.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-planning",
+    "word": "planning",
+    "ipa": "",
+    "translation": "планирование",
+    "example": "He has discovered that planning makes cooking easier rather than less interesting.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-rather",
+    "word": "rather",
+    "ipa": "",
+    "translation": "скорее",
+    "example": "He has discovered that planning makes cooking easier rather than less interesting.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-less",
+    "word": "less",
+    "ipa": "",
+    "translation": "меньше",
+    "example": "He has discovered that planning makes cooking easier rather than less interesting.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-interesting",
+    "word": "interesting",
+    "ipa": "",
+    "translation": "интересный",
+    "example": "He has discovered that planning makes cooking easier rather than less interesting.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-favourite",
+    "word": "favourite",
+    "ipa": "",
+    "translation": "любимый",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-challenge",
+    "word": "challenge",
+    "ipa": "",
+    "translation": "вызов, задача",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-making",
+    "word": "making",
+    "ipa": "",
+    "translation": "создание",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-delicious",
+    "word": "delicious",
+    "ipa": "",
+    "translation": "вкусный",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-whatever",
+    "word": "whatever",
+    "ipa": "",
+    "translation": "что бы ни",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-home",
+    "word": "home",
+    "ipa": "",
+    "translation": "домой, дома",
+    "example": "His favourite challenge is making something delicious from whatever is already at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-maya",
+    "word": "maya",
+    "ipa": "",
+    "translation": "Майя",
+    "example": "Maya works from home as a designer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-as",
+    "word": "as",
+    "ipa": "",
+    "translation": "как",
+    "example": "Maya works from home as a designer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-designer",
+    "word": "designer",
+    "ipa": "",
+    "translation": "дизайнер",
+    "example": "Maya works from home as a designer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-likes",
+    "word": "likes",
+    "ipa": "",
+    "translation": "нравиться; как",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-recently",
+    "word": "recently",
+    "ipa": "",
+    "translation": "недавно",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-been",
+    "word": "been",
+    "ipa": "",
+    "translation": "бывший (третья форма be)",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-getting",
+    "word": "getting",
+    "ipa": "",
+    "translation": "получая",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-headaches",
+    "word": "headaches",
+    "ipa": "",
+    "translation": "головная боль",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-afternoon",
+    "word": "afternoon",
+    "ipa": "",
+    "translation": "вторая половина дня",
+    "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-thought",
+    "word": "thought",
+    "ipa": "",
+    "translation": "думал; мысль",
+    "example": "At first, she thought she needed stronger coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-needed",
+    "word": "needed",
+    "ipa": "",
+    "translation": "нуждаться",
+    "example": "At first, she thought she needed stronger coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stronger",
+    "word": "stronger",
+    "ipa": "",
+    "translation": "сильнее",
+    "example": "At first, she thought she needed stronger coffee.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-started",
+    "word": "started",
+    "ipa": "",
+    "translation": "начинать",
+    "example": "She started drinking three or four cups a day and worked through lunch to finish earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-drinking",
+    "word": "drinking",
+    "ipa": "",
+    "translation": "пить",
+    "example": "She started drinking three or four cups a day and worked through lunch to finish earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cups",
+    "word": "cups",
+    "ipa": "",
+    "translation": "чашки",
+    "example": "She started drinking three or four cups a day and worked through lunch to finish earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-worked",
+    "word": "worked",
+    "ipa": "",
+    "translation": "работать, работа",
+    "example": "She started drinking three or four cups a day and worked through lunch to finish earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-finish",
+    "word": "finish",
+    "ipa": "",
+    "translation": "заканчивать",
+    "example": "She started drinking three or four cups a day and worked through lunch to finish earlier.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-even",
+    "word": "even",
+    "ipa": "",
+    "translation": "даже",
+    "example": "However, she felt even more tired by the evening.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-more",
+    "word": "more",
+    "ipa": "",
+    "translation": "больше",
+    "example": "However, she felt even more tired by the evening.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-asked",
+    "word": "asked",
+    "ipa": "",
+    "translation": "спросил",
+    "example": "At a routine appointment, a nurse asked about her working day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-working",
+    "word": "working",
+    "ipa": "",
+    "translation": "работать, работа",
+    "example": "At a routine appointment, a nurse asked about her working day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sat",
+    "word": "sat",
+    "ipa": "",
+    "translation": "сидел",
+    "example": "Maya explained that she usually sat at her desk for several hours without moving.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-desk",
+    "word": "desk",
+    "ipa": "",
+    "translation": "рабочий стол",
+    "example": "Maya explained that she usually sat at her desk for several hours without moving.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hours",
+    "word": "hours",
+    "ipa": "",
+    "translation": "час",
+    "example": "Maya explained that she usually sat at her desk for several hours without moving.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-moving",
+    "word": "moving",
+    "ipa": "",
+    "translation": "двигаясь",
+    "example": "Maya explained that she usually sat at her desk for several hours without moving.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-regular",
+    "word": "regular",
+    "ipa": "",
+    "translation": "регулярный",
+    "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-short",
+    "word": "short",
+    "ipa": "",
+    "translation": "короткий",
+    "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-breaks",
+    "word": "breaks",
+    "ipa": "",
+    "translation": "перерыв",
+    "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-looking",
+    "word": "looking",
+    "ipa": "",
+    "translation": "смотреть",
+    "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-set",
+    "word": "set",
+    "ipa": "",
+    "translation": "устанавливать",
+    "example": "Maya decided to set a quiet reminder every hour.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-reminder",
+    "word": "reminder",
+    "ipa": "",
+    "translation": "напоминание",
+    "example": "Maya decided to set a quiet reminder every hour.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hour",
+    "word": "hour",
+    "ipa": "",
+    "translation": "час",
+    "example": "Maya decided to set a quiet reminder every hour.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stands",
+    "word": "stands",
+    "ipa": "",
+    "translation": "стоять",
+    "example": "When it rings, she stands up, stretches and walks around her flat.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stretches",
+    "word": "stretches",
+    "ipa": "",
+    "translation": "потягивается",
+    "example": "When it rings, she stands up, stretches and walks around her flat.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-walks",
+    "word": "walks",
+    "ipa": "",
+    "translation": "гулять, идти пешком",
+    "example": "When it rings, she stands up, stretches and walks around her flat.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-around",
+    "word": "around",
+    "ipa": "",
+    "translation": "вокруг",
+    "example": "When it rings, she stands up, stretches and walks around her flat.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-flat",
+    "word": "flat",
+    "ipa": "",
+    "translation": "квартира",
+    "example": "When it rings, she stands up, stretches and walks around her flat.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-eats",
+    "word": "eats",
+    "ipa": "",
+    "translation": "есть",
+    "example": "She also eats lunch in the kitchen instead of at her desk.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-weeks",
+    "word": "weeks",
+    "ipa": "",
+    "translation": "неделя",
+    "example": "After two weeks, she has fewer headaches and feels more focused.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fewer",
+    "word": "fewer",
+    "ipa": "",
+    "translation": "меньше (исчисляемое)",
+    "example": "After two weeks, she has fewer headaches and feels more focused.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-feels",
+    "word": "feels",
+    "ipa": "",
+    "translation": "чувствовать",
+    "example": "After two weeks, she has fewer headaches and feels more focused.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-focused",
+    "word": "focused",
+    "ipa": "",
+    "translation": "сосредоточиваться",
+    "example": "After two weeks, she has fewer headaches and feels more focused.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-deadlines",
+    "word": "deadlines",
+    "ipa": "",
+    "translation": "срок сдачи",
+    "example": "She still has deadlines, but she understands that resting is part of working well.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-understands",
+    "word": "understands",
+    "ipa": "",
+    "translation": "понимать",
+    "example": "She still has deadlines, but she understands that resting is part of working well.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-resting",
+    "word": "resting",
+    "ipa": "",
+    "translation": "отдых",
+    "example": "She still has deadlines, but she understands that resting is part of working well.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-part",
+    "word": "part",
+    "ipa": "",
+    "translation": "часть",
+    "example": "She still has deadlines, but she understands that resting is part of working well.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-well",
+    "word": "well",
+    "ipa": "",
+    "translation": "хорошо",
+    "example": "She still has deadlines, but she understands that resting is part of working well.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-reminds",
+    "word": "reminds",
+    "ipa": "",
+    "translation": "напоминает",
+    "example": "On busy days, she reminds herself that a five-minute break will not ruin a project.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-herself",
+    "word": "herself",
+    "ipa": "",
+    "translation": "сама, себя",
+    "example": "On busy days, she reminds herself that a five-minute break will not ruin a project.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-minute",
+    "word": "minute",
+    "ipa": "",
+    "translation": "минута",
+    "example": "On busy days, she reminds herself that a five-minute break will not ruin a project.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ruin",
+    "word": "ruin",
+    "ipa": "",
+    "translation": "испортить",
+    "example": "On busy days, she reminds herself that a five-minute break will not ruin a project.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-oliver",
+    "word": "oliver",
+    "ipa": "",
+    "translation": "Оливер",
+    "example": "Oliver needed a warm jacket for a winter trip.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-warm",
+    "word": "warm",
+    "ipa": "",
+    "translation": "тёплый",
+    "example": "Oliver needed a warm jacket for a winter trip.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-jacket",
+    "word": "jacket",
+    "ipa": "",
+    "translation": "куртка",
+    "example": "Oliver needed a warm jacket for a winter trip.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-visited",
+    "word": "visited",
+    "ipa": "",
+    "translation": "посетил",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-large",
+    "word": "large",
+    "ipa": "",
+    "translation": "большой",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-department",
+    "word": "department",
+    "ipa": "",
+    "translation": "отдел",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-store",
+    "word": "store",
+    "ipa": "",
+    "translation": "магазин",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cheapest",
+    "word": "cheapest",
+    "ipa": "",
+    "translation": "самый дешёвый",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wanted",
+    "word": "wanted",
+    "ipa": "",
+    "translation": "хотеть",
+    "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-assistant",
+    "word": "assistant",
+    "ipa": "",
+    "translation": "помощник, продавец",
+    "example": "The assistant showed him several other options, but they were either too short or too heavy.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-options",
+    "word": "options",
+    "ipa": "",
+    "translation": "варианты",
+    "example": "The assistant showed him several other options, but they were either too short or too heavy.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-either",
+    "word": "either",
+    "ipa": "",
+    "translation": "либо",
+    "example": "The assistant showed him several other options, but they were either too short or too heavy.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-too",
+    "word": "too",
+    "ipa": "",
+    "translation": "тоже, слишком",
+    "example": "The assistant showed him several other options, but they were either too short or too heavy.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-second",
+    "word": "second",
+    "ipa": "",
+    "translation": "второй",
+    "example": "On his way home, he noticed a small second-hand shop.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-hand",
+    "word": "hand",
+    "ipa": "",
+    "translation": "рука",
+    "example": "On his way home, he noticed a small second-hand shop.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-walked",
+    "word": "walked",
+    "ipa": "",
+    "translation": "гулять, идти пешком",
+    "example": "He had walked past it many times without going inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-past",
+    "word": "past",
+    "ipa": "",
+    "translation": "мимо, прошлое",
+    "example": "He had walked past it many times without going inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-times",
+    "word": "times",
+    "ipa": "",
+    "translation": "время",
+    "example": "He had walked past it many times without going inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-inside",
+    "word": "inside",
+    "ipa": "",
+    "translation": "внутри",
+    "example": "He had walked past it many times without going inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-quieter",
+    "word": "quieter",
+    "ipa": "",
+    "translation": "тише",
+    "example": "The shop was quieter than the department store, and the owner helped him find three jackets in his size.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-owner",
+    "word": "owner",
+    "ipa": "",
+    "translation": "владелец",
+    "example": "The shop was quieter than the department store, and the owner helped him find three jackets in his size.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-helped",
+    "word": "helped",
+    "ipa": "",
+    "translation": "помощь, помогать",
+    "example": "The shop was quieter than the department store, and the owner helped him find three jackets in his size.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-find",
+    "word": "find",
+    "ipa": "",
+    "translation": "находить",
+    "example": "The shop was quieter than the department store, and the owner helped him find three jackets in his size.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-jackets",
+    "word": "jackets",
+    "ipa": "",
+    "translation": "куртки",
+    "example": "The shop was quieter than the department store, and the owner helped him find three jackets in his size.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-dark",
+    "word": "dark",
+    "ipa": "",
+    "translation": "тёмный",
+    "example": "One dark green jacket fitted perfectly.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-green",
+    "word": "green",
+    "ipa": "",
+    "translation": "зелёный",
+    "example": "One dark green jacket fitted perfectly.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fitted",
+    "word": "fitted",
+    "ipa": "",
+    "translation": "подошёл по размеру",
+    "example": "One dark green jacket fitted perfectly.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-perfectly",
+    "word": "perfectly",
+    "ipa": "",
+    "translation": "идеально",
+    "example": "One dark green jacket fitted perfectly.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lighter",
+    "word": "lighter",
+    "ipa": "",
+    "translation": "легче по весу",
+    "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-coat",
+    "word": "coat",
+    "ipa": "",
+    "translation": "пальто",
+    "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-just",
+    "word": "just",
+    "ipa": "",
+    "translation": "только что, просто",
+    "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sleeve",
+    "word": "sleeve",
+    "ipa": "",
+    "translation": "рукав",
+    "example": "There was a small mark on one sleeve, which did not bother him.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-which",
+    "word": "which",
+    "ipa": "",
+    "translation": "который",
+    "example": "There was a small mark on one sleeve, which did not bother him.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bother",
+    "word": "bother",
+    "ipa": "",
+    "translation": "беспокоить",
+    "example": "There was a small mark on one sleeve, which did not bother him.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wore",
+    "word": "wore",
+    "ipa": "",
+    "translation": "носил",
+    "example": "Oliver bought it and wore it throughout the trip.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-throughout",
+    "word": "throughout",
+    "ipa": "",
+    "translation": "на протяжении",
+    "example": "Oliver bought it and wore it throughout the trip.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-later",
+    "word": "later",
+    "ipa": "",
+    "translation": "позже",
+    "example": "Later, he returned to the shop with some clothes he no longer used.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-returned",
+    "word": "returned",
+    "ipa": "",
+    "translation": "возвращаться",
+    "example": "Later, he returned to the shop with some clothes he no longer used.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-clothes",
+    "word": "clothes",
+    "ipa": "",
+    "translation": "одежда",
+    "example": "Later, he returned to the shop with some clothes he no longer used.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-money",
+    "word": "money",
+    "ipa": "",
+    "translation": "деньги",
+    "example": "He discovered that buying second-hand could save money and give useful things a longer life.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-things",
+    "word": "things",
+    "ipa": "",
+    "translation": "вещи",
+    "example": "He discovered that buying second-hand could save money and give useful things a longer life.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-life",
+    "word": "life",
+    "ipa": "",
+    "translation": "жизнь",
+    "example": "He discovered that buying second-hand could save money and give useful things a longer life.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-anna",
+    "word": "anna",
+    "ipa": "",
+    "translation": "Анна",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-studied",
+    "word": "studied",
+    "ipa": "",
+    "translation": "изучал",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-english",
+    "word": "english",
+    "ipa": "",
+    "translation": "английский",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-spoken",
+    "word": "spoken",
+    "ipa": "",
+    "translation": "сказанный",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-visitor",
+    "word": "visitor",
+    "ipa": "",
+    "translation": "посетитель",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-city",
+    "word": "city",
+    "ipa": "",
+    "translation": "город",
+    "example": "Anna has studied English for several years, but until recently she had never spoken to a visitor in her city.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-complete",
+    "word": "complete",
+    "ipa": "",
+    "translation": "выполнять, полный",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-exercises",
+    "word": "exercises",
+    "ipa": "",
+    "translation": "физическая нагрузка",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-easily",
+    "word": "easily",
+    "ipa": "",
+    "translation": "легко",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-yet",
+    "word": "yet",
+    "ipa": "",
+    "translation": "ещё, уже",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-real",
+    "word": "real",
+    "ipa": "",
+    "translation": "настоящий",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-conversations",
+    "word": "conversations",
+    "ipa": "",
+    "translation": "разговор",
+    "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-tourist",
+    "word": "tourist",
+    "ipa": "",
+    "translation": "турист",
+    "example": "One afternoon, a tourist stopped her near the museum and asked for directions.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stopped",
+    "word": "stopped",
+    "ipa": "",
+    "translation": "остановился",
+    "example": "One afternoon, a tourist stopped her near the museum and asked for directions.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-directions",
+    "word": "directions",
+    "ipa": "",
+    "translation": "направление",
+    "example": "One afternoon, a tourist stopped her near the museum and asked for directions.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-almost",
+    "word": "almost",
+    "ipa": "",
+    "translation": "почти",
+    "example": "Anna almost pointed at her phone, but then she decided to try speaking.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-pointed",
+    "word": "pointed",
+    "ipa": "",
+    "translation": "указала",
+    "example": "Anna almost pointed at her phone, but then she decided to try speaking.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-speaking",
+    "word": "speaking",
+    "ipa": "",
+    "translation": "говорить",
+    "example": "Anna almost pointed at her phone, but then she decided to try speaking.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-tickets",
+    "word": "tickets",
+    "ipa": "",
+    "translation": "билет",
+    "example": "She explained that the museum entrance was around the corner and that tickets were sold inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sold",
+    "word": "sold",
+    "ipa": "",
+    "translation": "проданный",
+    "example": "She explained that the museum entrance was around the corner and that tickets were sold inside.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-word",
+    "word": "word",
+    "ipa": "",
+    "translation": "слово",
+    "example": "She forgot the word for crossing, so she described the place where people could safely walk across the road.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-described",
+    "word": "described",
+    "ipa": "",
+    "translation": "описал",
+    "example": "She forgot the word for crossing, so she described the place where people could safely walk across the road.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-place",
+    "word": "place",
+    "ipa": "",
+    "translation": "место",
+    "example": "She forgot the word for crossing, so she described the place where people could safely walk across the road.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-safely",
+    "word": "safely",
+    "ipa": "",
+    "translation": "безопасно",
+    "example": "She forgot the word for crossing, so she described the place where people could safely walk across the road.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-across",
+    "word": "across",
+    "ipa": "",
+    "translation": "через",
+    "example": "She forgot the word for crossing, so she described the place where people could safely walk across the road.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-understood",
+    "word": "understood",
+    "ipa": "",
+    "translation": "понял",
+    "example": "The visitor understood and thanked her.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-thanked",
+    "word": "thanked",
+    "ipa": "",
+    "translation": "поблагодарил",
+    "example": "The visitor understood and thanked her.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lasted",
+    "word": "lasted",
+    "ipa": "",
+    "translation": "последний, прошлый",
+    "example": "The conversation lasted less than two minutes, but Anna felt proud for the rest of the day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-mistakes",
+    "word": "mistakes",
+    "ipa": "",
+    "translation": "ошибка",
+    "example": "She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-perfect",
+    "word": "perfect",
+    "ipa": "",
+    "translation": "идеальный",
+    "example": "She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-communicated",
+    "word": "communicated",
+    "ipa": "",
+    "translation": "общалась",
+    "example": "She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-successfully",
+    "word": "successfully",
+    "ipa": "",
+    "translation": "успешно",
+    "example": "She had made mistakes, and her pronunciation was not perfect, but she had communicated successfully.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-since",
+    "word": "since",
+    "ipa": "",
+    "translation": "с тех пор, с",
+    "example": "Since then, she has started practising short conversations aloud at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-practising",
+    "word": "practising",
+    "ipa": "",
+    "translation": "практикуясь",
+    "example": "Since then, she has started practising short conversations aloud at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-aloud",
+    "word": "aloud",
+    "ipa": "",
+    "translation": "вслух",
+    "example": "Since then, she has started practising short conversations aloud at home.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-speak",
+    "word": "speak",
+    "ipa": "",
+    "translation": "говорить",
+    "example": "Her new goal is not to speak perfectly.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-another",
+    "word": "another",
+    "ipa": "",
+    "translation": "ещё один",
+    "example": "It is to keep speaking even when she has to find another way to explain an idea.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ben",
+    "word": "ben",
+    "ipa": "",
+    "translation": "Бен",
+    "example": "Ben and his friends planned a weekend in a village near the mountains.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-planned",
+    "word": "planned",
+    "ipa": "",
+    "translation": "запланировали",
+    "example": "Ben and his friends planned a weekend in a village near the mountains.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-weekend",
+    "word": "weekend",
+    "ipa": "",
+    "translation": "выходные",
+    "example": "Ben and his friends planned a weekend in a village near the mountains.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-village",
+    "word": "village",
+    "ipa": "",
+    "translation": "деревня",
+    "example": "Ben and his friends planned a weekend in a village near the mountains.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-mountains",
+    "word": "mountains",
+    "ipa": "",
+    "translation": "гора",
+    "example": "Ben and his friends planned a weekend in a village near the mountains.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-put",
+    "word": "put",
+    "ipa": "",
+    "translation": "класть",
+    "example": "They wanted a break from work, so they agreed to put away their phones except for emergencies.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-their",
+    "word": "their",
+    "ipa": "",
+    "translation": "их",
+    "example": "They wanted a break from work, so they agreed to put away their phones except for emergencies.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-phones",
+    "word": "phones",
+    "ipa": "",
+    "translation": "телефон",
+    "example": "They wanted a break from work, so they agreed to put away their phones except for emergencies.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-except",
+    "word": "except",
+    "ipa": "",
+    "translation": "кроме",
+    "example": "They wanted a break from work, so they agreed to put away their phones except for emergencies.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-emergencies",
+    "word": "emergencies",
+    "ipa": "",
+    "translation": "экстренные ситуации",
+    "example": "They wanted a break from work, so they agreed to put away their phones except for emergencies.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-off",
+    "word": "off",
+    "ipa": "",
+    "translation": "прочь; выключено",
+    "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-realised",
+    "word": "realised",
+    "ipa": "",
+    "translation": "осознал",
+    "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-remembered",
+    "word": "remembered",
+    "ipa": "",
+    "translation": "помнить",
+    "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cafe",
+    "word": "cafe",
+    "ipa": "",
+    "translation": "кафе",
+    "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-have",
+    "word": "have",
+    "ipa": "",
+    "translation": "иметь",
+    "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-would",
+    "word": "would",
+    "ipa": "",
+    "translation": "бы; условное наклонение",
+    "example": "Usually, Ben would look it up immediately.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-immediately",
+    "word": "immediately",
+    "ipa": "",
+    "translation": "немедленно",
+    "example": "Usually, Ben would look it up immediately.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-woman",
+    "word": "woman",
+    "ipa": "",
+    "translation": "женщина",
+    "example": "Instead, they asked a woman working in her garden.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cafes",
+    "word": "cafes",
+    "ipa": "",
+    "translation": "кафе",
+    "example": "She described two cafes and recommended the smaller one near the bridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-recommended",
+    "word": "recommended",
+    "ipa": "",
+    "translation": "рекомендовал",
+    "example": "She described two cafes and recommended the smaller one near the bridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-smaller",
+    "word": "smaller",
+    "ipa": "",
+    "translation": "меньше",
+    "example": "She described two cafes and recommended the smaller one near the bridge.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-followed",
+    "word": "followed",
+    "ipa": "",
+    "translation": "последовали",
+    "example": "The friends followed her directions and found a place with homemade soup and fresh bread.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-found",
+    "word": "found",
+    "ipa": "",
+    "translation": "нашёл",
+    "example": "The friends followed her directions and found a place with homemade soup and fresh bread.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-homemade",
+    "word": "homemade",
+    "ipa": "",
+    "translation": "домашнего приготовления",
+    "example": "The friends followed her directions and found a place with homemade soup and fresh bread.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-soup",
+    "word": "soup",
+    "ipa": "",
+    "translation": "суп",
+    "example": "The friends followed her directions and found a place with homemade soup and fresh bread.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-talked",
+    "word": "talked",
+    "ipa": "",
+    "translation": "говорить",
+    "example": "While waiting for lunch, they talked to the owner about walking routes.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-walking",
+    "word": "walking",
+    "ipa": "",
+    "translation": "гулять, идти пешком",
+    "example": "While waiting for lunch, they talked to the owner about walking routes.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-routes",
+    "word": "routes",
+    "ipa": "",
+    "translation": "маршруты",
+    "example": "While waiting for lunch, they talked to the owner about walking routes.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-drew",
+    "word": "drew",
+    "ipa": "",
+    "translation": "нарисовал",
+    "example": "He drew a simple map on the back of a receipt.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-back",
+    "word": "back",
+    "ipa": "",
+    "translation": "назад; спина",
+    "example": "He drew a simple map on the back of a receipt.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-path",
+    "word": "path",
+    "ipa": "",
+    "translation": "тропинка",
+    "example": "That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-mentioned",
+    "word": "mentioned",
+    "ipa": "",
+    "translation": "упомянутый",
+    "example": "That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-guidebook",
+    "word": "guidebook",
+    "ipa": "",
+    "translation": "путеводитель",
+    "example": "That afternoon, they discovered a quiet path beside the river that was not mentioned in their guidebook.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-turned",
+    "word": "turned",
+    "ipa": "",
+    "translation": "повернули",
+    "example": "When they turned on their phones again on Sunday, there were many messages, but nothing urgent.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-nothing",
+    "word": "nothing",
+    "ipa": "",
+    "translation": "ничего",
+    "example": "When they turned on their phones again on Sunday, there were many messages, but nothing urgent.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-urgent",
+    "word": "urgent",
+    "ipa": "",
+    "translation": "срочный",
+    "example": "When they turned on their phones again on Sunday, there were many messages, but nothing urgent.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-offline",
+    "word": "offline",
+    "ipa": "",
+    "translation": "без интернета",
+    "example": "They decided to have another offline day together the following month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-together",
+    "word": "together",
+    "ipa": "",
+    "translation": "вместе",
+    "example": "They decided to have another offline day together the following month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-following",
+    "word": "following",
+    "ipa": "",
+    "translation": "следующий",
+    "example": "They decided to have another offline day together the following month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-daniel",
+    "word": "daniel",
+    "ipa": "",
+    "translation": "Дэниел",
+    "example": "Daniel wanted to learn enough Spanish to visit his partner's family.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-enough",
+    "word": "enough",
+    "ipa": "",
+    "translation": "достаточно",
+    "example": "Daniel wanted to learn enough Spanish to visit his partner's family.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-spanish",
+    "word": "spanish",
+    "ipa": "",
+    "translation": "испанский",
+    "example": "Daniel wanted to learn enough Spanish to visit his partner's family.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-partner's",
+    "word": "partner's",
+    "ipa": "",
+    "translation": "принадлежащий партнёр",
+    "example": "Daniel wanted to learn enough Spanish to visit his partner's family.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-downloaded",
+    "word": "downloaded",
+    "ipa": "",
+    "translation": "скачивать",
+    "example": "He downloaded several apps and bought a thick grammar book.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-apps",
+    "word": "apps",
+    "ipa": "",
+    "translation": "приложения",
+    "example": "He downloaded several apps and bought a thick grammar book.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-thick",
+    "word": "thick",
+    "ipa": "",
+    "translation": "толстый",
+    "example": "He downloaded several apps and bought a thick grammar book.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-began",
+    "word": "began",
+    "ipa": "",
+    "translation": "начал",
+    "example": "By the second week, he was tired and began to avoid studying altogether.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-avoid",
+    "word": "avoid",
+    "ipa": "",
+    "translation": "избегать",
+    "example": "By the second week, he was tired and began to avoid studying altogether.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-studying",
+    "word": "studying",
+    "ipa": "",
+    "translation": "заниматься",
+    "example": "By the second week, he was tired and began to avoid studying altogether.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-altogether",
+    "word": "altogether",
+    "ipa": "",
+    "translation": "совсем",
+    "example": "By the second week, he was tired and began to avoid studying altogether.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-simply",
+    "word": "simply",
+    "ipa": "",
+    "translation": "просто",
+    "example": "He felt disappointed because he thought he was simply bad at languages.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bad",
+    "word": "bad",
+    "ipa": "",
+    "translation": "плохой",
+    "example": "He felt disappointed because he thought he was simply bad at languages.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-languages",
+    "word": "languages",
+    "ipa": "",
+    "translation": "языки",
+    "example": "He felt disappointed because he thought he was simply bad at languages.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-describe",
+    "word": "describe",
+    "ipa": "",
+    "translation": "описывать",
+    "example": "A friend asked him to describe his routine and suggested making it smaller.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fifteen",
+    "word": "fifteen",
+    "ipa": "",
+    "translation": "пятнадцать",
+    "example": "Daniel decided to practise for fifteen minutes after breakfast instead.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-phrases",
+    "word": "phrases",
+    "ipa": "",
+    "translation": "фразы",
+    "example": "He wrote five useful phrases in a notebook and used them aloud during the day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-during",
+    "word": "during",
+    "ipa": "",
+    "translation": "во время",
+    "example": "He wrote five useful phrases in a notebook and used them aloud during the day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-chose",
+    "word": "chose",
+    "ipa": "",
+    "translation": "выбрал",
+    "example": "Instead, he chose words he could use in real conversations about food, family and travel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-words",
+    "word": "words",
+    "ipa": "",
+    "translation": "слова",
+    "example": "Instead, he chose words he could use in real conversations about food, family and travel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-use",
+    "word": "use",
+    "ipa": "",
+    "translation": "использовать",
+    "example": "Instead, he chose words he could use in real conversations about food, family and travel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-travel",
+    "word": "travel",
+    "ipa": "",
+    "translation": "путешествовать",
+    "example": "Instead, he chose words he could use in real conversations about food, family and travel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ask",
+    "word": "ask",
+    "ipa": "",
+    "translation": "спрашивать",
+    "example": "After a month, he could introduce himself and ask simple questions more confidently.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-questions",
+    "word": "questions",
+    "ipa": "",
+    "translation": "вопрос",
+    "example": "After a month, he could introduce himself and ask simple questions more confidently.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-confidently",
+    "word": "confidently",
+    "ipa": "",
+    "translation": "уверенно",
+    "example": "After a month, he could introduce himself and ask simple questions more confidently.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-only",
+    "word": "only",
+    "ipa": "",
+    "translation": "только",
+    "example": "He still used his grammar book, but only when he needed an explanation.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-explanation",
+    "word": "explanation",
+    "ipa": "",
+    "translation": "объяснение",
+    "example": "He still used his grammar book, but only when he needed an explanation.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-believes",
+    "word": "believes",
+    "ipa": "",
+    "translation": "считает, верит",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-taught",
+    "word": "taught",
+    "ipa": "",
+    "translation": "научил",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-build",
+    "word": "build",
+    "ipa": "",
+    "translation": "строить",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-continue",
+    "word": "continue",
+    "ipa": "",
+    "translation": "продолжать",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-looked",
+    "word": "looked",
+    "ipa": "",
+    "translation": "смотрел",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-impressive",
+    "word": "impressive",
+    "ipa": "",
+    "translation": "впечатляющий",
+    "example": "Daniel now believes that his first mistake was useful: it taught him to build a routine he could continue, rather than one that looked impressive for a week.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-club",
+    "word": "club",
+    "ipa": "",
+    "translation": "клуб",
+    "example": "A new repair club is held at the town library once a month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-held",
+    "word": "held",
+    "ipa": "",
+    "translation": "проводимый",
+    "example": "A new repair club is held at the town library once a month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-once",
+    "word": "once",
+    "ipa": "",
+    "translation": "однажды, один раз",
+    "example": "A new repair club is held at the town library once a month.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-visitors",
+    "word": "visitors",
+    "ipa": "",
+    "translation": "посетители",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-broken",
+    "word": "broken",
+    "ipa": "",
+    "translation": "сломанный",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-objects",
+    "word": "objects",
+    "ipa": "",
+    "translation": "предметы",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-such",
+    "word": "such",
+    "ipa": "",
+    "translation": "такой",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lamps",
+    "word": "lamps",
+    "ipa": "",
+    "translation": "лампы",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bags",
+    "word": "bags",
+    "ipa": "",
+    "translation": "сумки",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-toys",
+    "word": "toys",
+    "ipa": "",
+    "translation": "игрушки",
+    "example": "Visitors bring small broken objects such as lamps, bags and wooden toys.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-welcomed",
+    "word": "welcomed",
+    "ipa": "",
+    "translation": "приветствовал",
+    "example": "They are welcomed by volunteers who know how to repair different materials.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-who",
+    "word": "who",
+    "ipa": "",
+    "translation": "кто",
+    "example": "They are welcomed by volunteers who know how to repair different materials.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-materials",
+    "word": "materials",
+    "ipa": "",
+    "translation": "материалы",
+    "example": "They are welcomed by volunteers who know how to repair different materials.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fixed",
+    "word": "fixed",
+    "ipa": "",
+    "translation": "починенный",
+    "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-dangerous",
+    "word": "dangerous",
+    "ipa": "",
+    "translation": "опасный",
+    "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-electrical",
+    "word": "electrical",
+    "ipa": "",
+    "translation": "электрический",
+    "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-equipment",
+    "word": "equipment",
+    "ipa": "",
+    "translation": "оборудование",
+    "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-twelve",
+    "word": "twelve",
+    "ipa": "",
+    "translation": "двенадцать",
+    "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-repaired",
+    "word": "repaired",
+    "ipa": "",
+    "translation": "чинить",
+    "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-including",
+    "word": "including",
+    "ipa": "",
+    "translation": "включая",
+    "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-child's",
+    "word": "child's",
+    "ipa": "",
+    "translation": "принадлежащий ребёнок",
+    "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-toy",
+    "word": "toy",
+    "ipa": "",
+    "translation": "игрушка",
+    "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-rule",
+    "word": "rule",
+    "ipa": "",
+    "translation": "правило",
+    "example": "The most important rule is that owners must stay and help.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-owners",
+    "word": "owners",
+    "ipa": "",
+    "translation": "владельцы",
+    "example": "The most important rule is that owners must stay and help.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-must",
+    "word": "must",
+    "ipa": "",
+    "translation": "должен",
+    "example": "The most important rule is that owners must stay and help.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stay",
+    "word": "stay",
+    "ipa": "",
+    "translation": "оставаться",
+    "example": "The most important rule is that owners must stay and help.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-shown",
+    "word": "shown",
+    "ipa": "",
+    "translation": "показанный",
+    "example": "They are shown how the repair is done so that they can learn a useful skill.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-done",
+    "word": "done",
+    "ipa": "",
+    "translation": "сделанный",
+    "example": "They are shown how the repair is done so that they can learn a useful skill.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-provided",
+    "word": "provided",
+    "ipa": "",
+    "translation": "предоставленный",
+    "example": "Tools are provided, but people sometimes need to buy replacement parts.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-buy",
+    "word": "buy",
+    "ipa": "",
+    "translation": "покупать",
+    "example": "Tools are provided, but people sometimes need to buy replacement parts.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-replacement",
+    "word": "replacement",
+    "ipa": "",
+    "translation": "замена",
+    "example": "Tools are provided, but people sometimes need to buy replacement parts.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-parts",
+    "word": "parts",
+    "ipa": "",
+    "translation": "детали",
+    "example": "Tools are provided, but people sometimes need to buy replacement parts.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-generations",
+    "word": "generations",
+    "ipa": "",
+    "translation": "поколения",
+    "example": "Now it is also a place where different generations meet.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-meet",
+    "word": "meet",
+    "ipa": "",
+    "translation": "встречать",
+    "example": "Now it is also a place where different generations meet.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-practical",
+    "word": "practical",
+    "ipa": "",
+    "translation": "практический",
+    "example": "Older volunteers share practical knowledge, while younger visitors help people find instructions online.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-younger",
+    "word": "younger",
+    "ipa": "",
+    "translation": "младший",
+    "example": "Older volunteers share practical knowledge, while younger visitors help people find instructions online.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-instructions",
+    "word": "instructions",
+    "ipa": "",
+    "translation": "инструкции",
+    "example": "Older volunteers share practical knowledge, while younger visitors help people find instructions online.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-brought",
+    "word": "brought",
+    "ipa": "",
+    "translation": "принёс",
+    "example": "The library manager says the club has brought in people who had never visited before.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-object",
+    "word": "object",
+    "ipa": "",
+    "translation": "предмет",
+    "example": "Everyone leaves with either a repaired object or a better understanding of how it works.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-better",
+    "word": "better",
+    "ipa": "",
+    "translation": "лучше",
+    "example": "Everyone leaves with either a repaired object or a better understanding of how it works.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-understanding",
+    "word": "understanding",
+    "ipa": "",
+    "translation": "понимать",
+    "example": "Everyone leaves with either a repaired object or a better understanding of how it works.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-group",
+    "word": "group",
+    "ipa": "",
+    "translation": "группа",
+    "example": "Every spring, a group of residents cleans the path beside the river.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-residents",
+    "word": "residents",
+    "ipa": "",
+    "translation": "жители",
+    "example": "Every spring, a group of residents cleans the path beside the river.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-cleans",
+    "word": "cleans",
+    "ipa": "",
+    "translation": "убирает",
+    "example": "Every spring, a group of residents cleans the path beside the river.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-year",
+    "word": "year",
+    "ipa": "",
+    "translation": "год",
+    "example": "This year, the organisers want to do more than collect rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-organisers",
+    "word": "organisers",
+    "ipa": "",
+    "translation": "организаторы",
+    "example": "This year, the organisers want to do more than collect rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-want",
+    "word": "want",
+    "ipa": "",
+    "translation": "хотеть",
+    "example": "This year, the organisers want to do more than collect rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-collect",
+    "word": "collect",
+    "ipa": "",
+    "translation": "собирать",
+    "example": "This year, the organisers want to do more than collect rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-record",
+    "word": "record",
+    "ipa": "",
+    "translation": "записывать",
+    "example": "They have asked volunteers to record what they find and where they find it.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-comes",
+    "word": "comes",
+    "ipa": "",
+    "translation": "приходить",
+    "example": "If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-takeaway",
+    "word": "takeaway",
+    "ipa": "",
+    "translation": "еда навынос",
+    "example": "If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bins",
+    "word": "bins",
+    "ipa": "",
+    "translation": "мусорные баки",
+    "example": "If most of the waste comes from takeaway food, they will speak to nearby cafes about better bins.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-plastic",
+    "word": "plastic",
+    "ipa": "",
+    "translation": "пластиковый",
+    "example": "If they find a lot of plastic bottles, they will ask the council to install a drinking-water station.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-bottles",
+    "word": "bottles",
+    "ipa": "",
+    "translation": "бутылки",
+    "example": "If they find a lot of plastic bottles, they will ask the council to install a drinking-water station.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-council",
+    "word": "council",
+    "ipa": "",
+    "translation": "городской совет",
+    "example": "If they find a lot of plastic bottles, they will ask the council to install a drinking-water station.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-problem",
+    "word": "problem",
+    "ipa": "",
+    "translation": "проблема",
+    "example": "The group knows that one clean-up cannot solve every problem.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-believe",
+    "word": "believe",
+    "ipa": "",
+    "translation": "верить",
+    "example": "However, they believe that useful information can lead to practical changes.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-lead",
+    "word": "lead",
+    "ipa": "",
+    "translation": "вести",
+    "example": "However, they believe that useful information can lead to practical changes.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-ten",
+    "word": "ten",
+    "ipa": "",
+    "translation": "десять",
+    "example": "Volunteers will meet at the bridge at ten on Sunday.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-gloves",
+    "word": "gloves",
+    "ipa": "",
+    "translation": "перчатки",
+    "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-should",
+    "word": "should",
+    "ipa": "",
+    "translation": "следует",
+    "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-wear",
+    "word": "wear",
+    "ipa": "",
+    "translation": "носить",
+    "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-strong",
+    "word": "strong",
+    "ipa": "",
+    "translation": "сильный",
+    "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-shoes",
+    "word": "shoes",
+    "ipa": "",
+    "translation": "обувь",
+    "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-children",
+    "word": "children",
+    "ipa": "",
+    "translation": "дети",
+    "example": "Children can join if an adult stays with them.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-join",
+    "word": "join",
+    "ipa": "",
+    "translation": "присоединяться",
+    "example": "Children can join if an adult stays with them.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-adult",
+    "word": "adult",
+    "ipa": "",
+    "translation": "взрослый",
+    "example": "Children can join if an adult stays with them.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-stays",
+    "word": "stays",
+    "ipa": "",
+    "translation": "остаётся",
+    "example": "Children can join if an adult stays with them.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-event",
+    "word": "event",
+    "ipa": "",
+    "translation": "мероприятие",
+    "example": "If the weather is dangerous, the event will be moved to the following weekend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-moved",
+    "word": "moved",
+    "ipa": "",
+    "translation": "переехала",
+    "example": "If the weather is dangerous, the event will be moved to the following weekend.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-collected",
+    "word": "collected",
+    "ipa": "",
+    "translation": "собрали",
+    "example": "Last year, the group collected over fifty bags of rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-fifty",
+    "word": "fifty",
+    "ipa": "",
+    "translation": "пятьдесят",
+    "example": "Last year, the group collected over fifty bags of rubbish.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-reached",
+    "word": "reached",
+    "ipa": "",
+    "translation": "достиг",
+    "example": "This year, they hope to collect fewer because less waste has reached the river in the first place.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sara",
+    "word": "sara",
+    "ipa": "",
+    "translation": "Сара",
+    "example": "When Sara moved to a new city, she expected to make friends at work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-expected",
+    "word": "expected",
+    "ipa": "",
+    "translation": "ожидала",
+    "example": "When Sara moved to a new city, she expected to make friends at work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-make",
+    "word": "make",
+    "ipa": "",
+    "translation": "делать, создавать",
+    "example": "When Sara moved to a new city, she expected to make friends at work.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-colleagues",
+    "word": "colleagues",
+    "ipa": "",
+    "translation": "коллега",
+    "example": "Her colleagues were friendly, but most of them went straight home after the working day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-straight",
+    "word": "straight",
+    "ipa": "",
+    "translation": "прямо",
+    "example": "Her colleagues were friendly, but most of them went straight home after the working day.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-alone",
+    "word": "alone",
+    "ipa": "",
+    "translation": "один, в одиночестве",
+    "example": "For the first month, she spent many evenings alone.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-saw",
+    "word": "saw",
+    "ipa": "",
+    "translation": "увидел",
+    "example": "Then she saw a notice for a weekend walking group at the local library.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-notice",
+    "word": "notice",
+    "ipa": "",
+    "translation": "замечать; объявление",
+    "example": "Then she saw a notice for a weekend walking group at the local library.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-joining",
+    "word": "joining",
+    "ipa": "",
+    "translation": "присоединение",
+    "example": "She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-organiser",
+    "word": "organiser",
+    "ipa": "",
+    "translation": "организатор",
+    "example": "She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-introduced",
+    "word": "introduced",
+    "ipa": "",
+    "translation": "представил",
+    "example": "She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-newcomer",
+    "word": "newcomer",
+    "ipa": "",
+    "translation": "новичок",
+    "example": "She was nervous about joining people she did not know, but the organiser welcomed her and introduced her to another newcomer.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-happened",
+    "word": "happened",
+    "ipa": "",
+    "translation": "произошло",
+    "example": "During the walk, conversations happened naturally because there was always something to look at or ask about.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-naturally",
+    "word": "naturally",
+    "ipa": "",
+    "translation": "естественно",
+    "example": "During the walk, conversations happened naturally because there was always something to look at or ask about.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-retired",
+    "word": "retired",
+    "ipa": "",
+    "translation": "вышедший на пенсию",
+    "example": "Sara met a woman who had also moved recently and a retired teacher who knew the history of every street.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-teacher",
+    "word": "teacher",
+    "ipa": "",
+    "translation": "учитель",
+    "example": "Sara met a woman who had also moved recently and a retired teacher who knew the history of every street.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-history",
+    "word": "history",
+    "ipa": "",
+    "translation": "история",
+    "example": "Sara met a woman who had also moved recently and a retired teacher who knew the history of every street.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-sit",
+    "word": "sit",
+    "ipa": "",
+    "translation": "сидеть",
+    "example": "They stopped at a cafe where everyone could sit together.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-few",
+    "word": "few",
+    "ipa": "",
+    "translation": "мало, несколько",
+    "example": "Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-months",
+    "word": "months",
+    "ipa": "",
+    "translation": "месяц",
+    "example": "Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-joined",
+    "word": "joined",
+    "ipa": "",
+    "translation": "присоединилась",
+    "example": "Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-inviting",
+    "word": "inviting",
+    "ipa": "",
+    "translation": "приглашая",
+    "example": "Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-afterwards",
+    "word": "afterwards",
+    "ipa": "",
+    "translation": "после этого",
+    "example": "Over the next few months, Sara joined more walks and began inviting a few people for coffee afterwards.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-friendships",
+    "word": "friendships",
+    "ipa": "",
+    "translation": "дружба",
+    "example": "She realised that friendships often grow through repeated small meetings.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-repeated",
+    "word": "repeated",
+    "ipa": "",
+    "translation": "повторяющийся",
+    "example": "She realised that friendships often grow through repeated small meetings.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-meetings",
+    "word": "meetings",
+    "ipa": "",
+    "translation": "встреча",
+    "example": "She realised that friendships often grow through repeated small meetings.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-helps",
+    "word": "helps",
+    "ipa": "",
+    "translation": "помощь, помогать",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-welcome",
+    "word": "welcome",
+    "ipa": "",
+    "translation": "добро пожаловать",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-members",
+    "word": "members",
+    "ipa": "",
+    "translation": "участники",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-remembers",
+    "word": "remembers",
+    "ipa": "",
+    "translation": "помнить",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-difficult",
+    "word": "difficult",
+    "ipa": "",
+    "translation": "трудный",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  },
+  {
+    "id": "reading-feel",
+    "word": "feel",
+    "ipa": "",
+    "translation": "чувствовать",
+    "example": "Now she helps welcome new members because she remembers how difficult the first visit can feel.",
+    "theme": "Чтение"
+  }
+]

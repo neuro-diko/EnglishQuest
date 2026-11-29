@@ -1,0 +1,962 @@
+[
+  {
+    "id": "ielts-word-1",
+    "word": "significant increase",
+    "ipa": "",
+    "translation": "значительный рост",
+    "example": "There was a significant increase in rail travel.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-2",
+    "word": "gradual decline",
+    "ipa": "",
+    "translation": "постепенное снижение",
+    "example": "The graph shows a gradual decline in sales.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-3",
+    "word": "remain stable",
+    "ipa": "",
+    "translation": "оставаться стабильным",
+    "example": "The population is expected to remain stable.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-4",
+    "word": "reach a peak",
+    "ipa": "",
+    "translation": "достичь пика",
+    "example": "Visitor numbers reached a peak in August.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-5",
+    "word": "account for",
+    "ipa": "",
+    "translation": "составлять долю",
+    "example": "Transport accounts for a third of the budget.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-6",
+    "word": "in contrast",
+    "ipa": "",
+    "translation": "в отличие от этого",
+    "example": "In contrast, the second group reported lower costs.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-7",
+    "word": "whereas",
+    "ipa": "",
+    "translation": "тогда как",
+    "example": "Bus use rose, whereas car use fell.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-8",
+    "word": "approximately",
+    "ipa": "",
+    "translation": "приблизительно",
+    "example": "Approximately forty people attended the meeting.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-9",
+    "word": "proportion",
+    "ipa": "",
+    "translation": "доля",
+    "example": "The proportion of older residents increased.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-10",
+    "word": "percentage point",
+    "ipa": "",
+    "translation": "процентный пункт",
+    "example": "The share rose by one percentage point.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-11",
+    "word": "fluctuate",
+    "ipa": "",
+    "translation": "колебаться",
+    "example": "Prices tend to fluctuate during the year.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-12",
+    "word": "steadily",
+    "ipa": "",
+    "translation": "неуклонно",
+    "example": "The number of cyclists grew steadily.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-13",
+    "word": "sharply",
+    "ipa": "",
+    "translation": "резко",
+    "example": "Demand fell sharply after the holiday.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-14",
+    "word": "respectively",
+    "ipa": "",
+    "translation": "соответственно",
+    "example": "The figures were ten and twenty, respectively.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-15",
+    "word": "overtake",
+    "ipa": "",
+    "translation": "обогнать",
+    "example": "Online sales may overtake shop sales.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-16",
+    "word": "double",
+    "ipa": "",
+    "translation": "удвоиться",
+    "example": "The number of users could double in a decade.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-17",
+    "word": "halve",
+    "ipa": "",
+    "translation": "сократиться вдвое",
+    "example": "The cost has halved since last year.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-18",
+    "word": "majority",
+    "ipa": "",
+    "translation": "большинство",
+    "example": "The majority of respondents preferred walking.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-19",
+    "word": "minority",
+    "ipa": "",
+    "translation": "меньшинство",
+    "example": "Only a minority selected the final option.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-20",
+    "word": "overall trend",
+    "ipa": "",
+    "translation": "общая тенденция",
+    "example": "The overall trend was upward.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-21",
+    "word": "initially",
+    "ipa": "",
+    "translation": "первоначально",
+    "example": "Initially, the service was available only in cities.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-22",
+    "word": "subsequently",
+    "ipa": "",
+    "translation": "впоследствии",
+    "example": "The project was subsequently extended.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-23",
+    "word": "by comparison",
+    "ipa": "",
+    "translation": "для сравнения",
+    "example": "By comparison, the smaller town grew slowly.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-24",
+    "word": "roughly equal",
+    "ipa": "",
+    "translation": "приблизительно равный",
+    "example": "The two groups were roughly equal in size.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-25",
+    "word": "fall slightly",
+    "ipa": "",
+    "translation": "немного снизиться",
+    "example": "Revenue is likely to fall slightly.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-26",
+    "word": "level off",
+    "ipa": "",
+    "translation": "выйти на плато",
+    "example": "The figures began to level off in June.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-27",
+    "word": "starting point",
+    "ipa": "",
+    "translation": "исходная точка",
+    "example": "The starting point was twelve percent.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-28",
+    "word": "final figure",
+    "ipa": "",
+    "translation": "итоговый показатель",
+    "example": "The final figure was twice the initial value.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-29",
+    "word": "annual income",
+    "ipa": "",
+    "translation": "годовой доход",
+    "example": "The table compares annual income in two regions.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-30",
+    "word": "average expenditure",
+    "ipa": "",
+    "translation": "средние расходы",
+    "example": "Average expenditure on food declined.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-31",
+    "word": "survey respondent",
+    "ipa": "",
+    "translation": "участник опроса",
+    "example": "Each survey respondent completed five questions.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-32",
+    "word": "reliable data",
+    "ipa": "",
+    "translation": "надёжные данные",
+    "example": "Reliable data are essential for comparison.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-33",
+    "word": "measurement",
+    "ipa": "",
+    "translation": "измерение",
+    "example": "Each measurement was recorded twice.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-34",
+    "word": "sample size",
+    "ipa": "",
+    "translation": "размер выборки",
+    "example": "A small sample size can limit a study.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-35",
+    "word": "correlation",
+    "ipa": "",
+    "translation": "корреляция",
+    "example": "Correlation does not necessarily show causation.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-36",
+    "word": "consequence",
+    "ipa": "",
+    "translation": "последствие",
+    "example": "One consequence was a reduction in traffic.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-37",
+    "word": "initial stage",
+    "ipa": "",
+    "translation": "начальный этап",
+    "example": "At the initial stage, the material is sorted.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-38",
+    "word": "raw material",
+    "ipa": "",
+    "translation": "сырьё",
+    "example": "The raw material is transported to a factory.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-39",
+    "word": "be processed",
+    "ipa": "",
+    "translation": "подвергаться обработке",
+    "example": "The waste is processed before reuse.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-40",
+    "word": "end product",
+    "ipa": "",
+    "translation": "конечный продукт",
+    "example": "The end product is ready for distribution.",
+    "theme": "IELTS · графики"
+  },
+  {
+    "id": "ielts-word-41",
+    "word": "to some extent",
+    "ipa": "",
+    "translation": "в некоторой степени",
+    "example": "I agree with this view to some extent.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-42",
+    "word": "on the other hand",
+    "ipa": "",
+    "translation": "с другой стороны",
+    "example": "On the other hand, the proposal would be expensive.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-43",
+    "word": "provided that",
+    "ipa": "",
+    "translation": "при условии что",
+    "example": "The policy could work provided that funding is available.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-44",
+    "word": "take into account",
+    "ipa": "",
+    "translation": "учитывать",
+    "example": "We should take into account the needs of local residents.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-45",
+    "word": "play a role",
+    "ipa": "",
+    "translation": "играть роль",
+    "example": "Schools play a role in developing healthy habits.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-46",
+    "word": "raise awareness",
+    "ipa": "",
+    "translation": "повышать осведомлённость",
+    "example": "The campaign aims to raise awareness of food waste.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-47",
+    "word": "long-term benefit",
+    "ipa": "",
+    "translation": "долгосрочная польза",
+    "example": "The investment could bring a long-term benefit.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-48",
+    "word": "short-term cost",
+    "ipa": "",
+    "translation": "краткосрочные издержки",
+    "example": "The short-term cost may be substantial.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-49",
+    "word": "public funding",
+    "ipa": "",
+    "translation": "государственное финансирование",
+    "example": "Public funding supports the local library.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-50",
+    "word": "financial pressure",
+    "ipa": "",
+    "translation": "финансовое давление",
+    "example": "Higher rents create financial pressure on families.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-51",
+    "word": "equal access",
+    "ipa": "",
+    "translation": "равный доступ",
+    "example": "Equal access to education should be a priority.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-52",
+    "word": "social inequality",
+    "ipa": "",
+    "translation": "социальное неравенство",
+    "example": "Poor transport can increase social inequality.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-53",
+    "word": "quality of life",
+    "ipa": "",
+    "translation": "качество жизни",
+    "example": "Green spaces can improve quality of life.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-54",
+    "word": "working conditions",
+    "ipa": "",
+    "translation": "условия труда",
+    "example": "Better working conditions can reduce staff turnover.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-55",
+    "word": "job satisfaction",
+    "ipa": "",
+    "translation": "удовлетворённость работой",
+    "example": "Flexible hours may improve job satisfaction.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-56",
+    "word": "career prospects",
+    "ipa": "",
+    "translation": "карьерные перспективы",
+    "example": "Training can improve career prospects.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-57",
+    "word": "practical skill",
+    "ipa": "",
+    "translation": "практический навык",
+    "example": "Cooking is a useful practical skill.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-58",
+    "word": "critical thinking",
+    "ipa": "",
+    "translation": "критическое мышление",
+    "example": "Discussion can encourage critical thinking.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-59",
+    "word": "independent learning",
+    "ipa": "",
+    "translation": "самостоятельное обучение",
+    "example": "Independent learning requires a clear plan.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-60",
+    "word": "academic achievement",
+    "ipa": "",
+    "translation": "учебные достижения",
+    "example": "Sleep can affect academic achievement.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-61",
+    "word": "environmental impact",
+    "ipa": "",
+    "translation": "воздействие на среду",
+    "example": "The environmental impact should be assessed.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-62",
+    "word": "renewable energy",
+    "ipa": "",
+    "translation": "возобновляемая энергия",
+    "example": "The town invested in renewable energy.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-63",
+    "word": "carbon emissions",
+    "ipa": "",
+    "translation": "выбросы углерода",
+    "example": "Public transport can reduce carbon emissions.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-64",
+    "word": "waste reduction",
+    "ipa": "",
+    "translation": "сокращение отходов",
+    "example": "Waste reduction begins with product design.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-65",
+    "word": "natural resources",
+    "ipa": "",
+    "translation": "природные ресурсы",
+    "example": "Natural resources must be used responsibly.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-66",
+    "word": "local community",
+    "ipa": "",
+    "translation": "местное сообщество",
+    "example": "The project benefits the local community.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-67",
+    "word": "public transport",
+    "ipa": "",
+    "translation": "общественный транспорт",
+    "example": "Public transport should be reliable and affordable.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-68",
+    "word": "affordable housing",
+    "ipa": "",
+    "translation": "доступное жильё",
+    "example": "The city needs more affordable housing.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-69",
+    "word": "population growth",
+    "ipa": "",
+    "translation": "рост населения",
+    "example": "Population growth can put pressure on services.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-70",
+    "word": "rural area",
+    "ipa": "",
+    "translation": "сельская местность",
+    "example": "Young adults often leave rural areas for work.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-71",
+    "word": "urban development",
+    "ipa": "",
+    "translation": "городское развитие",
+    "example": "Urban development requires careful planning.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-72",
+    "word": "healthcare provision",
+    "ipa": "",
+    "translation": "оказание медицинской помощи",
+    "example": "Healthcare provision varies across regions.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-73",
+    "word": "preventive measure",
+    "ipa": "",
+    "translation": "профилактическая мера",
+    "example": "Regular exercise is a useful preventive measure.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-74",
+    "word": "balanced diet",
+    "ipa": "",
+    "translation": "сбалансированное питание",
+    "example": "A balanced diet supports good health.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-75",
+    "word": "sedentary lifestyle",
+    "ipa": "",
+    "translation": "малоподвижный образ жизни",
+    "example": "A sedentary lifestyle can affect wellbeing.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-76",
+    "word": "cultural heritage",
+    "ipa": "",
+    "translation": "культурное наследие",
+    "example": "Museums help preserve cultural heritage.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-77",
+    "word": "cultural exchange",
+    "ipa": "",
+    "translation": "культурный обмен",
+    "example": "Travel can encourage cultural exchange.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-78",
+    "word": "commercial interest",
+    "ipa": "",
+    "translation": "коммерческий интерес",
+    "example": "Commercial interests can influence advertising.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-79",
+    "word": "consumer choice",
+    "ipa": "",
+    "translation": "выбор потребителя",
+    "example": "Clear information improves consumer choice.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-80",
+    "word": "reach a conclusion",
+    "ipa": "",
+    "translation": "прийти к выводу",
+    "example": "It is difficult to reach a conclusion without evidence.",
+    "theme": "IELTS · эссе"
+  },
+  {
+    "id": "ielts-word-81",
+    "word": "as far as I know",
+    "ipa": "",
+    "translation": "насколько я знаю",
+    "example": "As far as I know, the library opens at nine.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-82",
+    "word": "to be honest",
+    "ipa": "",
+    "translation": "честно говоря",
+    "example": "To be honest, I prefer travelling by train.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-83",
+    "word": "what I mean is",
+    "ipa": "",
+    "translation": "я имею в виду",
+    "example": "What I mean is that the plan needs more detail.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-84",
+    "word": "let me think",
+    "ipa": "",
+    "translation": "дай подумать",
+    "example": "Let me think of a suitable example.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-85",
+    "word": "it depends on",
+    "ipa": "",
+    "translation": "это зависит от",
+    "example": "It depends on how much time I have.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-86",
+    "word": "in my experience",
+    "ipa": "",
+    "translation": "по моему опыту",
+    "example": "In my experience, short daily sessions work well.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-87",
+    "word": "from my point of view",
+    "ipa": "",
+    "translation": "с моей точки зрения",
+    "example": "From my point of view, the main issue is cost.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-88",
+    "word": "for instance",
+    "ipa": "",
+    "translation": "например",
+    "example": "For instance, we could share the equipment.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-89",
+    "word": "particularly",
+    "ipa": "",
+    "translation": "особенно",
+    "example": "I particularly enjoy walking near the river.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-90",
+    "word": "memorable",
+    "ipa": "",
+    "translation": "запоминающийся",
+    "example": "It was a memorable journey because everything was new.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-91",
+    "word": "challenging",
+    "ipa": "",
+    "translation": "сложный и интересный",
+    "example": "Learning to drive was challenging at first.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-92",
+    "word": "rewarding",
+    "ipa": "",
+    "translation": "приносящий удовлетворение",
+    "example": "Helping at the event was rewarding.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-93",
+    "word": "convenient",
+    "ipa": "",
+    "translation": "удобный",
+    "example": "The new station is convenient for commuters.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-94",
+    "word": "worthwhile",
+    "ipa": "",
+    "translation": "стоящий усилий",
+    "example": "The course was a worthwhile experience.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-95",
+    "word": "get used to",
+    "ipa": "",
+    "translation": "привыкнуть к",
+    "example": "It took me a week to get used to the schedule.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-96",
+    "word": "look forward to",
+    "ipa": "",
+    "translation": "ждать с нетерпением",
+    "example": "I look forward to hearing from you.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-97",
+    "word": "keep in touch",
+    "ipa": "",
+    "translation": "поддерживать связь",
+    "example": "We keep in touch even though we live far apart.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-98",
+    "word": "make an effort",
+    "ipa": "",
+    "translation": "приложить усилие",
+    "example": "I try to make an effort to speak every day.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-99",
+    "word": "take part in",
+    "ipa": "",
+    "translation": "участвовать в",
+    "example": "I would like to take part in a local project.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-100",
+    "word": "come up with",
+    "ipa": "",
+    "translation": "придумать",
+    "example": "We need to come up with a better solution.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-101",
+    "word": "deal with",
+    "ipa": "",
+    "translation": "справляться с",
+    "example": "I learned to deal with unexpected changes.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-102",
+    "word": "carry out",
+    "ipa": "",
+    "translation": "выполнять",
+    "example": "The team will carry out a survey.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-103",
+    "word": "put off",
+    "ipa": "",
+    "translation": "откладывать",
+    "example": "I used to put off difficult tasks.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-104",
+    "word": "work out",
+    "ipa": "",
+    "translation": "разобраться или найти решение",
+    "example": "We managed to work out what had happened.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-105",
+    "word": "set aside",
+    "ipa": "",
+    "translation": "выделить",
+    "example": "I set aside twenty minutes for reading.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-106",
+    "word": "make progress",
+    "ipa": "",
+    "translation": "добиваться прогресса",
+    "example": "I make progress when I practise consistently.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-107",
+    "word": "build confidence",
+    "ipa": "",
+    "translation": "развивать уверенность",
+    "example": "Small conversations help me build confidence.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-108",
+    "word": "first impression",
+    "ipa": "",
+    "translation": "первое впечатление",
+    "example": "My first impression of the city was positive.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-109",
+    "word": "turning point",
+    "ipa": "",
+    "translation": "поворотный момент",
+    "example": "Moving away was a turning point in my life.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-110",
+    "word": "sense of achievement",
+    "ipa": "",
+    "translation": "чувство достижения",
+    "example": "Finishing the project gave me a sense of achievement.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-111",
+    "word": "spare time",
+    "ipa": "",
+    "translation": "свободное время",
+    "example": "In my spare time, I enjoy reading.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-112",
+    "word": "daily routine",
+    "ipa": "",
+    "translation": "распорядок дня",
+    "example": "Walking is part of my daily routine.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-113",
+    "word": "close friend",
+    "ipa": "",
+    "translation": "близкий друг",
+    "example": "A close friend recommended the course.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-114",
+    "word": "shared interest",
+    "ipa": "",
+    "translation": "общий интерес",
+    "example": "Our shared interest in music brought us together.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-115",
+    "word": "pleasant surprise",
+    "ipa": "",
+    "translation": "приятный сюрприз",
+    "example": "The visit was a pleasant surprise.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-116",
+    "word": "change my mind",
+    "ipa": "",
+    "translation": "передумать",
+    "example": "I changed my mind after hearing the explanation.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-117",
+    "word": "weigh up",
+    "ipa": "",
+    "translation": "взвесить варианты",
+    "example": "I had to weigh up the advantages and disadvantages.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-118",
+    "word": "step by step",
+    "ipa": "",
+    "translation": "шаг за шагом",
+    "example": "I learned the process step by step.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-119",
+    "word": "once in a while",
+    "ipa": "",
+    "translation": "время от времени",
+    "example": "Once in a while, I go to a live concert.",
+    "theme": "IELTS · Speaking"
+  },
+  {
+    "id": "ielts-word-120",
+    "word": "in the long run",
+    "ipa": "",
+    "translation": "в долгосрочной перспективе",
+    "example": "Regular practice saves time in the long run.",
+    "theme": "IELTS · Speaking"
+  }
+]
