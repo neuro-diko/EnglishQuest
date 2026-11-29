@@ -1,6 +1,8 @@
 import {create} from 'zustand';
 import {useProgress} from '../store';
 import {splitSpeech,speechLanguage} from './speechText';
+import {getTts,claudeVoice} from '../claude/bridge';
+declare const __CLAUDE__:boolean;
 export type AudioProvider='elevenlabs'|'browser';
 type Status='idle'|'loading'|'playing'|'paused'|'ended'|'error';
 interface AudioState {text:string;status:Status;error:string;current:number;duration:number;part:number;parts:number;needsGesture:boolean;provider:AudioProvider;voiceId:string;connected:boolean;conversationReady:boolean;voices:{id:string;name:string;accent:string;language:string}[]}
@@ -11,12 +13,12 @@ function getAudio(){if(audio)return audio;audio=new Audio();return audio}
 export function configureAudio(value:Partial<Pick<AudioState,'provider'|'voiceId'>>){stopSpeech();useAudio.setState(value);const s=useAudio.getState();try{localStorage.setItem('englishquest-audio',JSON.stringify({provider:s.provider,voiceId:s.voiceId}))}catch{}}
 export async function audioStatus(){try{const r=await fetch('/api/audio/status',{headers:{Accept:'application/json'}});if(!r.ok)return;const data=await r.json();useAudio.setState({connected:!!data.connected,conversationReady:!!data.conversations})}catch{}}
 export async function loadVoices(){const r=await fetch('/api/audio/voices',{headers:{Accept:'application/json'}});const data=await r.json();if(!r.ok)throw Error(data.error??'Не удалось загрузить голоса.');useAudio.setState({voices:data.voices.filter((v:{language:string})=>!v.language||['en','english'].includes(v.language.toLowerCase()))})}
-export function stopSpeech(){generation++;controller?.abort();controller=null;if(audio){audio.onended=null;audio.ontimeupdate=null;audio.ondurationchange=null;audio.onerror=null;audio.pause();audio.currentTime=0}if('speechSynthesis'in window)window.speechSynthesis.cancel();useAudio.setState({status:'idle',current:0,needsGesture:false});}
+export function stopSpeech(){generation++;controller?.abort();controller=null;if(audio){audio.onended=null;audio.ontimeupdate=null;audio.ondurationchange=null;audio.onerror=null;audio.pause();audio.currentTime=0}if('speechSynthesis'in window)window.speechSynthesis.cancel();if(__CLAUDE__)void getTts().then(t=>{try{t?.stop()}catch{}});useAudio.setState({status:'idle',current:0,needsGesture:false});}
 export function dismissPlayer(){stopSpeech();useAudio.setState({text:''})}
 export function setAudioRate(rate:number){useProgress.getState().setSettings({rate});if(audio)audio.playbackRate=rate;if(useAudio.getState().provider==='browser'&&['playing','paused'].includes(useAudio.getState().status))void playSpeech(useAudio.getState().text)}
 export function seekAudio(seconds:number){if(audio&&Number.isFinite(seconds))audio.currentTime=Math.max(0,Math.min(seconds,audio.duration||0))}
-export function pauseSpeech(){const s=useAudio.getState();if(s.provider==='browser')window.speechSynthesis?.pause();else audio?.pause();useAudio.setState({status:'paused'})}
-export async function resumeSpeech(){const s=useAudio.getState();try{if(s.provider==='browser')window.speechSynthesis?.resume();else await audio?.play();useAudio.setState({status:'playing',needsGesture:false})}catch{useAudio.setState({status:'error',error:'Браузер приостановил звук. Нажми «Воспроизвести аудио».'})}}
+export function pauseSpeech(){const s=useAudio.getState();if(s.provider==='browser')window.speechSynthesis?.pause();else if(__CLAUDE__)void getTts().then(t=>{try{t?.pause()}catch{}});else audio?.pause();useAudio.setState({status:'paused'})}
+export async function resumeSpeech(){const s=useAudio.getState();try{if(s.provider==='browser')window.speechSynthesis?.resume();else if(__CLAUDE__){const t=await getTts();t?.resume()}else await audio?.play();useAudio.setState({status:'playing',needsGesture:false})}catch{useAudio.setState({status:'error',error:'Браузер приостановил звук. Нажми «Воспроизвести аудио».'})}}
 export async function playSpeech(text:string){
  stopSpeech();const turn=generation;const state=useAudio.getState();const chunks=splitSpeech(text);if(!chunks.length)return;
  useAudio.setState({text,status:'loading',error:'',duration:0,part:1,parts:chunks.length,needsGesture:false});
@@ -30,6 +32,14 @@ export async function playSpeech(text:string){
    if(!('speechSynthesis'in window)){useAudio.setState({status:'error',error:'Этот браузер не поддерживает озвучку.'});return}
    const utterance=new SpeechSynthesisUtterance(current);utterance.lang=speechLanguage(current,settings.accent);utterance.rate=settings.rate;const voice=window.speechSynthesis.getVoices().find(v=>v.lang===utterance.lang);if(voice)utterance.voice=voice;
    utterance.onstart=()=>{if(turn===generation)useAudio.setState({status:'playing'})};utterance.onend=ended;utterance.onerror=e=>{if(turn===generation&&e.error!=='canceled'&&e.error!=='interrupted')useAudio.setState({status:'error',error:'Голос устройства недоступен. Выбери ElevenLabs или установи нужный голос.'})};window.speechSynthesis.speak(utterance);return;
+  }
+  if(__CLAUDE__){
+   const tts=await getTts();if(turn!==generation||signal.aborted)return;
+   if(!tts){useAudio.setState({status:'error',error:'Голос Claude здесь недоступен. Выбери «голос браузера» в настройках.'});return}
+   useAudio.setState({status:'playing'});
+   try{await tts.speak(current,{voice:claudeVoice(state.voiceId),rate:Math.min(1.5,Math.max(.7,settings.rate)),language:/[а-яё]/i.test(current)?'ru':'en'});ended()}
+   catch(e){if(turn!==generation||signal.aborted)return;const code=(e as {code?:string})?.code;if(code==='viewer_stopped'||code==='interrupted')return;useAudio.setState({status:'error',error:code==='rate_limited'?'Слишком часто — подожди немного.':code==='not_granted'?'Голос Claude выключен. Выбери голос браузера в настройках.':'Нажми «Воспроизвести аудио», чтобы Claude прочитал текст.',needsGesture:true})}
+   return;
   }
   try{
    const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(state.voiceId+'|eleven_v4|'+current)))).map(v=>v.toString(16).padStart(2,'0')).join('');

@@ -6,3 +6,9 @@ dist/
 .DS_Store
 # Local secrets written by `elevenlabs onboard`
 /.env.local
+.netlify
+
+/dist-claude/
+/.env
+/.env.*
+!/.env.example
