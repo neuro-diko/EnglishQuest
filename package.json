@@ -13,6 +13,7 @@
   "dependencies": {
     "@elevenlabs/client": "^1.33.0",
     "@elevenlabs/elevenlabs-js": "^2.75.0",
+    "@supabase/supabase-js": "^2.120.0",
     "framer-motion": "^12.0.0",
     "lucide-react": "^0.468.0",
     "react": "^19.0.0",
