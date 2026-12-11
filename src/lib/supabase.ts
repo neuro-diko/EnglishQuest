@@ -3,7 +3,7 @@ import { createClient } from '@supabase/supabase-js';
 const url = import.meta.env.VITE_SUPABASE_URL as string | undefined;
 const anonKey = import.meta.env.VITE_SUPABASE_ANON_KEY as string | undefined;
 
-export const supabase = url && anonKey ? createClient(url, anonKey, { auth: { flowType: 'pkce', detectSessionInUrl: true, persistSession: true } }) : null;
+export const supabase = url && anonKey ? createClient(url, anonKey, { auth: { flowType: 'implicit', detectSessionInUrl: true, persistSession: true } }) : null;
 
 export function requireSupabase() {
   if (!supabase) {
@@ -12,10 +12,14 @@ export function requireSupabase() {
   return supabase;
 }
 
-/** Redirect target that works on a sub-folder host (GitHub Pages) with HashRouter. */
+/** Redirect target for email/OAuth links. Supabase appends the session in the hash; main.tsx hands it to the client, then opens #/account. */
 export function accountRedirectUrl() {
-  const base = window.location.href.split('#')[0].split('?')[0];
-  return `${base}#/account`;
+  return window.location.href.split('#')[0].split('?')[0];
+}
+
+/** True when the page was opened from a sign-in link (works even on another device: no stored verifier needed). */
+export function isAuthCallback() {
+  return /(^|[#&])(access_token|error_description)=/.test(window.location.hash);
 }
 
 /** Asks Supabase which OAuth providers are switched on, so we never show a dead button. */

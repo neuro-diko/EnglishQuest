@@ -16,7 +16,14 @@ export default function AccountPage() {
     reminder_time: '18:00',
     time_zone: Intl.DateTimeFormat().resolvedOptions().timeZone || 'UTC',
   });
-  const [notice, setNotice] = useState('');
+  const [notice, setNotice] = useState(() => {
+    const failure = sessionStorage.getItem('eq-auth-error');
+    if (!failure) return '';
+    sessionStorage.removeItem('eq-auth-error');
+    return /expired|invalid/i.test(failure)
+      ? 'Ссылка для входа устарела или уже использована. Запроси новую — она придёт за минуту.'
+      : `Не получилось войти: ${failure}`;
+  });
   const [busy, setBusy] = useState(false);
   const [googleEnabled, setGoogleEnabled] = useState(false);
 
@@ -40,9 +47,6 @@ export default function AccountPage() {
     const { data: listener } = client.auth.onAuthStateChange((_event, session) => {
       if (!active) return;
       setSignedInEmail(session?.user.email ?? null);
-      if (session && window.location.search.includes('code=')) {
-        window.history.replaceState(null, '', accountRedirectUrl());
-      }
     });
     return () => {
       active = false;
