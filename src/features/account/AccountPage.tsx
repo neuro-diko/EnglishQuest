@@ -67,7 +67,12 @@ export default function AccountPage() {
       if (error) throw error;
       setNotice('Письмо со ссылкой уже в пути. Открой почту (проверь «Спам») и нажми на ссылку — откроется EnglishQuest, и ты войдёшь.');
     } catch (error) {
-      setNotice(error instanceof Error ? error.message : 'Не удалось отправить письмо. Попробуй ещё раз.');
+      const message = error instanceof Error ? error.message : '';
+      setNotice(/rate limit|security purposes|too many/i.test(message)
+        ? 'Сейчас слишком много запросов на вход. Подожди немного и попробуй ещё раз — или открой ссылку из последнего письма, если оно уже пришло.'
+        : /invalid.*email|email.*invalid/i.test(message)
+          ? 'Похоже, в адресе почты опечатка. Проверь и попробуй ещё раз.'
+          : 'Не удалось отправить письмо. Попробуй ещё раз через минуту.');
     } finally {
       setBusy(false);
     }
