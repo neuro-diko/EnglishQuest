@@ -1,5 +1,5 @@
 import { FormEvent, useEffect, useState } from 'react';
-import { accountRedirectUrl, requireSupabase, supabase } from '../../lib/supabase';
+import { accountRedirectUrl, enabledProviders, requireSupabase, supabase } from '../../lib/supabase';
 import './account.css';
 
 type Reminder = {
@@ -18,6 +18,11 @@ export default function AccountPage() {
   });
   const [notice, setNotice] = useState('');
   const [busy, setBusy] = useState(false);
+  const [googleEnabled, setGoogleEnabled] = useState(false);
+
+  useEffect(() => {
+    enabledProviders().then((providers) => setGoogleEnabled(Boolean(providers.google)));
+  }, []);
 
   useEffect(() => {
     if (!supabase) return;
@@ -56,7 +61,7 @@ export default function AccountPage() {
         options: { emailRedirectTo: accountRedirectUrl() },
       });
       if (error) throw error;
-      setNotice('Письмо со ссылкой уже в пути. Открой почту и нажми на ссылку для входа.');
+      setNotice('Письмо со ссылкой уже в пути. Открой почту (проверь «Спам») и нажми на ссылку — откроется EnglishQuest, и ты войдёшь.');
     } catch (error) {
       setNotice(error instanceof Error ? error.message : 'Не удалось отправить письмо. Попробуй ещё раз.');
     } finally {
@@ -123,10 +128,14 @@ export default function AccountPage() {
 
       {!signedInEmail ? (
         <section className="eq-account__panel">
-          <button className="eq-account__google" type="button" disabled={busy} onClick={signInWithGoogle}>
-            Продолжить с Google
-          </button>
-          <div className="eq-account__divider"><span>или по email</span></div>
+          {googleEnabled && (
+            <>
+              <button className="eq-account__google" type="button" disabled={busy} onClick={signInWithGoogle}>
+                Продолжить с Google
+              </button>
+              <div className="eq-account__divider"><span>или по email</span></div>
+            </>
+          )}
           <form onSubmit={sendMagicLink} className="eq-account__form">
             <label htmlFor="eq-email">Твоя почта</label>
             <input id="eq-email" type="email" autoComplete="email" required value={email} onChange={(e) => setEmail(e.target.value)} placeholder="you@example.com" />

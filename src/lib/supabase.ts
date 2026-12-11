@@ -17,3 +17,16 @@ export function accountRedirectUrl() {
   const base = window.location.href.split('#')[0].split('?')[0];
   return `${base}#/account`;
 }
+
+/** Asks Supabase which OAuth providers are switched on, so we never show a dead button. */
+export async function enabledProviders(): Promise<Record<string, boolean>> {
+  if (!url || !anonKey) return {};
+  try {
+    const response = await fetch(`${url}/auth/v1/settings`, { headers: { apikey: anonKey } });
+    if (!response.ok) return {};
+    const settings = await response.json();
+    return settings.external ?? {};
+  } catch {
+    return {};
+  }
+}
