@@ -17,9 +17,9 @@ window.fetch = async (input: RequestInfo | URL, init?: RequestInit) => {
     if (path === '/api/audio/status') return json({connected: true, conversations: true, model: 'gemini-tts'});
     if (path === '/api/audio/voices') return json({voices: GEMINI_VOICES});
     if (path === '/api/audio/speech') {
-      // Живой голос ждём не больше 15 секунд, дальше сайт читает голосом устройства.
+      // Живой голос ждём не больше 20 секунд, дальше сайт читает голосом устройства.
       const ctrl = new AbortController();
-      const timer = setTimeout(() => ctrl.abort(), 15000);
+      const timer = setTimeout(() => ctrl.abort(), 20000);
       init?.signal?.addEventListener('abort', () => ctrl.abort(), {once: true});
       try { return await original(AI_BASE + '/ai/speech', {method: 'POST', headers: {'Content-Type': 'application/json'}, body: init?.body, signal: ctrl.signal}); }
       finally { clearTimeout(timer); }

@@ -1,3 +1,4 @@
+import {bestVoice} from '../lib/bestVoice';
 // Gemini через наш серверный прокси (Netlify Edge Function /ai/chat): ключ Google не попадает в браузер.
 const BASE = ((import.meta.env.VITE_AI_BASE as string | undefined) ?? '').replace(/\/$/, '');
 type Msg = {role: 'user' | 'assistant'; content: string};
@@ -23,8 +24,8 @@ export function browserTts() {
       const u = new SpeechSynthesisUtterance(text);
       u.lang = 'en-US';
       u.rate = rate;
-      const voice = speechSynthesis.getVoices().find(v => v.lang.startsWith('en'));
-      if (voice) u.voice = voice;
+      const voice = bestVoice('en-US');
+      if (voice) { u.voice = voice; u.lang = voice.lang; }
       u.onend = () => resolve();
       u.onerror = () => resolve();
       speechSynthesis.cancel();
