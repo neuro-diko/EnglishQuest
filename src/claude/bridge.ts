@@ -1,4 +1,6 @@
 // Мост к возможностям Claude-артефакта (sample = ответы Claude, tts = голос Claude).
+import {geminiSample, browserTts} from '../gemini/llm';
+declare const __GEMINI__: boolean;
 type Sample = ((input: unknown, opts?: Record<string, unknown>) => Promise<{text: string}>);
 type Tts = {speak:(t:string,o?:Record<string,unknown>)=>Promise<void>;stop:()=>void;pause:()=>void;resume:()=>void;setRate:(r:number)=>void};
 type ClaudeWin = {claude?: {use: (n: string) => Promise<unknown>}};
@@ -17,8 +19,8 @@ async function waitFor<T>(name: string): Promise<T | null> {
   }
   return null;
 }
-export const getSample = () => (samplePromise ??= waitFor<Sample>('sample'));
-export const getTts = () => (ttsPromise ??= waitFor<Tts>('tts'));
+export const getSample = () => (samplePromise ??= __GEMINI__ ? Promise.resolve(geminiSample as Sample) : waitFor<Sample>('sample'));
+export const getTts = () => (ttsPromise ??= __GEMINI__ ? Promise.resolve(browserTts() as Tts | null) : waitFor<Tts>('tts'));
 export const CLAUDE_VOICES = [
   {id: 'buttery', name: 'Claude · Buttery', accent: '', gender: '', language: 'en'},
   {id: 'airy', name: 'Claude · Airy', accent: '', gender: '', language: 'en'},
