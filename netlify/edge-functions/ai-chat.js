@@ -46,7 +46,7 @@ export default async (request, context) => {
         method: 'POST',
         headers: {'x-goog-api-key': key, 'Content-Type': 'application/json'},
         body: JSON.stringify({model, input, generation_config: {temperature: 0.5, max_output_tokens: 4096}}),
-        signal: AbortSignal.timeout(45000),
+        signal: AbortSignal.timeout(18000),
       });
       const data = await response.json().catch(() => ({}));
       if (!response.ok) {
