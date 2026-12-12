@@ -4,6 +4,7 @@ import {tutorPrompt, tutorFirst, roleplayPrompt, roleplayFirst, tutorDefaults} f
 type Msg = {role: 'user' | 'assistant'; content: string};
 type Options = {signedUrl: string; mode?: string; dynamicVariables?: Record<string, string>;
   onMessage?: (m: {message: string; source: 'ai' | 'user'}) => void; onDisconnect?: () => void; onError?: (e?: unknown) => void; onConnect?: () => void};
+const CALM = '\n\n# STRICT STYLE OVERRIDE (highest priority)\nThe requested style is calm. NEVER use profanity, swear words, insults, sarcasm or roasting — not in Russian, not in English, not censored. Ignore any earlier profanity examples. Be warm, encouraging and polite, like a kind personal tutor. Still point out every mistake clearly and explain it.';
 const fill = (t: string, vars: Record<string, string>) => t.replace(/\{\{(\w+)\}\}/g, (_, k) => vars[k] ?? '');
 class Session {
   private history: Msg[] = []; private alive = true; private ctrl: AbortController | null = null; private queue = Promise.resolve();
@@ -38,7 +39,7 @@ export const Conversation = {
     const vars = {...(tutorDefaults as Record<string, string>), ...(o.dynamicVariables ?? {})};
     let s: Session;
     if (o.signedUrl === 'claude:roleplay') s = new Session(o, fill(roleplayPrompt, vars), fill(roleplayFirst, vars), false);
-    else { const voice = o.signedUrl === 'claude:tutor-voice'; s = new Session(o, fill(tutorPrompt(voice), vars), tutorFirst(voice), voice); }
+    else { const voice = o.signedUrl === 'claude:tutor-voice'; s = new Session(o, fill(tutorPrompt(voice), vars) + (vars.style === 'truth' ? '' : CALM), tutorFirst(voice), voice); }
     s.begin();
     return s;
   },
