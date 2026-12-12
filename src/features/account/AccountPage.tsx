@@ -132,7 +132,7 @@ export default function AccountPage() {
       <header className="eq-account__intro">
         <span className="eq-account__eyebrow">ТВОЙ УЧЕБНЫЙ РИТМ</span>
         <h1>{signedInEmail ? 'Рада видеть тебя снова!' : 'Продолжим английский?'}</h1>
-        <p>Войди, чтобы сохранить настройки и получать мягкие напоминания о следующем уроке.</p>
+        <p>{signedInEmail ? 'Твой прогресс сохраняется в аккаунте — продолжай с телефона или компьютера.' : 'Войди, чтобы прогресс не потерялся, был на всех твоих устройствах и чтобы мы мягко напоминали о занятиях.'}</p>
       </header>
 
       {!signedInEmail ? (
@@ -155,6 +155,7 @@ export default function AccountPage() {
       ) : (
         <section className="eq-account__panel">
           <p className="eq-account__signed">Вошёл как <strong>{signedInEmail}</strong></p>
+          <p className="eq-account__sync">✓ Прогресс, словарь и IELTS-попытки синхронизируются автоматически.</p>
           <form onSubmit={saveReminder} className="eq-account__form">
             <label className="eq-account__toggle">
               <input type="checkbox" checked={reminder.enabled} onChange={(e) => setReminder({ ...reminder, enabled: e.target.checked })} />
@@ -170,6 +171,7 @@ export default function AccountPage() {
         </section>
       )}
       {notice && <p className="eq-account__notice" role="status">{notice}</p>}
+      <p className="eq-account__privacy">Твою почту видим только мы: она нужна для входа и напоминаний, мы никому её не передаём и не шлём рекламу. Прогресс хранится в защищённой базе, доступ к нему есть только у тебя. Удалить аккаунт — напиши владельцу EnglishQuest.</p>
     </div>
   );
 }

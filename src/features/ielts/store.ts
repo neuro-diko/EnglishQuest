@@ -1,6 +1,6 @@
 import {create} from 'zustand';import {persist} from 'zustand/middleware';import {useProgress} from '../../store';import type {Attempt,ExamProfile,ExamSkill,TutorThread,TutorTurn} from './types';
 export interface IeltsData{version:1;profile:ExamProfile|null;attempts:Attempt[];truth:boolean;threads:TutorThread[];completed:string[];issues:{id:string;quote:string;fix:string;why:string;at:number}[]}
-export const initialIelts=():IeltsData=>({version:1,profile:null,attempts:[],truth:true,threads:[],completed:[],issues:[]});
+export const initialIelts=():IeltsData=>({version:1,profile:null,attempts:[],truth:false,threads:[],completed:[],issues:[]});
 interface Actions{setProfile:(p:ExamProfile)=>void;setTruth:(v:boolean)=>void;start:(contentId:string,skill:ExamSkill,mode:'practice'|'exam',minutes:number)=>string;update:(id:string,patch:Partial<Pick<Attempt,'answers'|'text'>>)=>void;submit:(id:string,result:Partial<Pick<Attempt,'correct'|'total'|'band'|'feedback'>>)=>void;saveThread:(id:string,mode:string,turns:TutorTurn[])=>void;clearThreads:()=>void;removeAttempt:(id:string)=>void;complete:(id:string)=>void;restore:(v:IeltsData)=>void;reset:()=>void}
 export function validIelts(v:unknown):v is IeltsData{
  if(!v||typeof v!=='object')return false;const d=v as IeltsData;

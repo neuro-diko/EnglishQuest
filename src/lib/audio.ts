@@ -7,7 +7,7 @@ export type AudioProvider='elevenlabs'|'browser';
 type Status='idle'|'loading'|'playing'|'paused'|'ended'|'error';
 interface AudioState {text:string;status:Status;error:string;current:number;duration:number;part:number;parts:number;needsGesture:boolean;provider:AudioProvider;voiceId:string;connected:boolean;conversationReady:boolean;voices:{id:string;name:string;accent:string;language:string}[]}
 let saved:Partial<AudioState>={};try{saved=JSON.parse(localStorage.getItem('englishquest-audio')??'{}')}catch{}
-export const useAudio=create<AudioState>(()=>({text:'',status:'idle',error:'',current:0,duration:0,part:1,parts:1,needsGesture:false,provider:saved.provider==='browser'?'browser':'elevenlabs',voiceId:typeof saved.voiceId==='string'?saved.voiceId:'JBFqnCBsd6RMkjVDRZzb',connected:false,conversationReady:false,voices:[]}));
+export const useAudio=create<AudioState>(()=>({text:'',status:'idle',error:'',current:0,duration:0,part:1,parts:1,needsGesture:false,provider:__GEMINI__||saved.provider==='browser'?'browser':'elevenlabs',voiceId:typeof saved.voiceId==='string'?saved.voiceId:'JBFqnCBsd6RMkjVDRZzb',connected:false,conversationReady:false,voices:[]}));
 let audio:HTMLAudioElement|null=null,objectUrl:string|null=null,controller:AbortController|null=null,generation=0;
 function getAudio(){if(audio)return audio;audio=new Audio();return audio}
 export function configureAudio(value:Partial<Pick<AudioState,'provider'|'voiceId'>>){stopSpeech();useAudio.setState(value);const s=useAudio.getState();try{localStorage.setItem('englishquest-audio',JSON.stringify({provider:s.provider,voiceId:s.voiceId}))}catch{}}
