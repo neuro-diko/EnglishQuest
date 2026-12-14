@@ -42,3 +42,13 @@
 [data-theme=dark] .brand-logo .logo-light{display:none}
 [data-theme=dark] .brand-logo .logo-dark{display:block}
 .mobile-header .brand-logo{height:30px}
+/* Full topic rules panel inside sessions */
+.topic-rules summary{cursor:pointer;font-weight:700}
+.topic-rules h3{font-size:13px;margin:16px 0 6px}
+.topic-rules ul{margin:0;padding-left:18px;display:grid;gap:6px;line-height:1.55}
+.topic-rules .formula{margin:12px 0 4px}
+.rule-examples span{font-weight:700}
+/* Item-specific feedback */
+.feedback .why{font-size:15px;line-height:1.6;margin-top:8px;color:inherit}
+.feedback .why b{display:block;font-size:12px;text-transform:uppercase;letter-spacing:.04em;opacity:.75;margin-bottom:2px}
+.feedback .rule-note{font-size:12px;opacity:.8;margin-top:8px}

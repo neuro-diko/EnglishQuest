@@ -99,7 +99,7 @@
     "id": "w13",
     "word": "blanket",
     "ipa": "/ˈblæŋkɪt/",
-    "translation": "одеяло",
+    "translation": "одеяло, плед",
     "example": "This blanket is warm.",
     "theme": "Повседневная жизнь"
   },
@@ -115,7 +115,7 @@
     "id": "w15",
     "word": "curtain",
     "ipa": "/ˈkɜːtn/",
-    "translation": "штора",
+    "translation": "штора, занавеска",
     "example": "Close the curtains, please.",
     "theme": "Повседневная жизнь"
   },
@@ -147,7 +147,7 @@
     "id": "w19",
     "word": "rent",
     "ipa": "/rent/",
-    "translation": "арендовать",
+    "translation": "арендовать, снимать (жильё)",
     "example": "We rent a small flat.",
     "theme": "Повседневная жизнь"
   },
@@ -171,7 +171,7 @@
     "id": "w22",
     "word": "laundry",
     "ipa": "/ˈlɔːndri/",
-    "translation": "стирка",
+    "translation": "стирка, бельё для стирки",
     "example": "I do the laundry on Sundays.",
     "theme": "Повседневная жизнь"
   },
@@ -179,7 +179,7 @@
     "id": "w23",
     "word": "tidy",
     "ipa": "/ˈtaɪdi/",
-    "translation": "опрятный",
+    "translation": "аккуратный, опрятный",
     "example": "Keep your room tidy.",
     "theme": "Повседневная жизнь"
   },
@@ -187,7 +187,7 @@
     "id": "w24",
     "word": "routine",
     "ipa": "/ruːˈtiːn/",
-    "translation": "распорядок",
+    "translation": "распорядок, режим дня",
     "example": "Exercise is part of my routine.",
     "theme": "Повседневная жизнь"
   },
@@ -235,7 +235,7 @@
     "id": "w30",
     "word": "relax",
     "ipa": "/rɪˈlæks/",
-    "translation": "отдыхать",
+    "translation": "отдыхать, расслабляться",
     "example": "I relax with a book.",
     "theme": "Повседневная жизнь"
   },
@@ -251,7 +251,7 @@
     "id": "w32",
     "word": "appointment",
     "ipa": "/əˈpɔɪntmənt/",
-    "translation": "запись на приём",
+    "translation": "назначенная встреча, запись",
     "example": "I have an appointment at ten.",
     "theme": "Повседневная жизнь"
   },
@@ -259,7 +259,7 @@
     "id": "w33",
     "word": "repair",
     "ipa": "/rɪˈpeə/",
-    "translation": "чинить",
+    "translation": "чинить, ремонтировать",
     "example": "Can you repair this chair?",
     "theme": "Повседневная жизнь"
   },
@@ -267,7 +267,7 @@
     "id": "w34",
     "word": "comfortable",
     "ipa": "/ˈkʌmftəbl/",
-    "translation": "удобный",
+    "translation": "удобный, комфортный",
     "example": "This sofa is comfortable.",
     "theme": "Повседневная жизнь"
   },
@@ -299,7 +299,7 @@
     "id": "w38",
     "word": "manager",
     "ipa": "/ˈmænɪdʒə/",
-    "translation": "руководитель",
+    "translation": "руководитель, менеджер",
     "example": "Ask the manager for help.",
     "theme": "Работа"
   },
@@ -307,7 +307,7 @@
     "id": "w39",
     "word": "meeting",
     "ipa": "/ˈmiːtɪŋ/",
-    "translation": "встреча",
+    "translation": "встреча, совещание",
     "example": "The meeting starts at nine.",
     "theme": "Работа"
   },
@@ -315,7 +315,7 @@
     "id": "w40",
     "word": "deadline",
     "ipa": "/ˈdedlaɪn/",
-    "translation": "срок сдачи",
+    "translation": "крайний срок, дедлайн",
     "example": "The deadline is Friday.",
     "theme": "Работа"
   },
@@ -355,7 +355,7 @@
     "id": "w45",
     "word": "apply",
     "ipa": "/əˈplaɪ/",
-    "translation": "подавать заявку",
+    "translation": "подавать заявку, подавать заявление",
     "example": "I will apply for this job.",
     "theme": "Работа"
   },
@@ -363,7 +363,7 @@
     "id": "w46",
     "word": "application",
     "ipa": "/ˌæplɪˈkeɪʃn/",
-    "translation": "заявка",
+    "translation": "заявка, заявление",
     "example": "Send your application today.",
     "theme": "Работа"
   },
@@ -411,7 +411,7 @@
     "id": "w52",
     "word": "customer",
     "ipa": "/ˈkʌstəmə/",
-    "translation": "клиент",
+    "translation": "клиент, покупатель",
     "example": "The customer needs advice.",
     "theme": "Работа"
   },
@@ -419,7 +419,7 @@
     "id": "w53",
     "word": "service",
     "ipa": "/ˈsɜːvɪs/",
-    "translation": "обслуживание",
+    "translation": "обслуживание, услуга",
     "example": "The service was excellent.",
     "theme": "Работа"
   },
@@ -435,7 +435,7 @@
     "id": "w55",
     "word": "training",
     "ipa": "/ˈtreɪnɪŋ/",
-    "translation": "обучение",
+    "translation": "обучение, подготовка",
     "example": "Training starts next week.",
     "theme": "Работа"
   },
@@ -443,7 +443,7 @@
     "id": "w56",
     "word": "promotion",
     "ipa": "/prəˈməʊʃn/",
-    "translation": "повышение",
+    "translation": "повышение (в должности)",
     "example": "She received a promotion.",
     "theme": "Работа"
   },
@@ -459,7 +459,7 @@
     "id": "w58",
     "word": "schedule",
     "ipa": "/ˈʃedjuːl/",
-    "translation": "расписание",
+    "translation": "расписание, график",
     "example": "Check the schedule first.",
     "theme": "Работа"
   },
@@ -491,7 +491,7 @@
     "id": "w62",
     "word": "busy",
     "ipa": "/ˈbɪzi/",
-    "translation": "занятой",
+    "translation": "занятой, занятый",
     "example": "Monday is a busy day.",
     "theme": "Работа"
   },
@@ -539,7 +539,7 @@
     "id": "w68",
     "word": "improve",
     "ipa": "/ɪmˈpruːv/",
-    "translation": "улучшать",
+    "translation": "улучшать, совершенствовать",
     "example": "I want to improve my skills.",
     "theme": "Работа"
   },
@@ -547,7 +547,7 @@
     "id": "w69",
     "word": "journey",
     "ipa": "/ˈdʒɜːni/",
-    "translation": "поездка",
+    "translation": "путь, поездка (дорога)",
     "example": "The journey took three hours.",
     "theme": "Путешествия"
   },
@@ -555,7 +555,7 @@
     "id": "w70",
     "word": "trip",
     "ipa": "/trɪp/",
-    "translation": "путешествие",
+    "translation": "поездка, путешествие",
     "example": "We planned a weekend trip.",
     "theme": "Путешествия"
   },
@@ -563,7 +563,7 @@
     "id": "w71",
     "word": "flight",
     "ipa": "/flaɪt/",
-    "translation": "авиарейс",
+    "translation": "авиарейс, полёт",
     "example": "Our flight leaves at noon.",
     "theme": "Путешествия"
   },
@@ -635,7 +635,7 @@
     "id": "w80",
     "word": "arrive",
     "ipa": "/əˈraɪv/",
-    "translation": "прибывать",
+    "translation": "прибывать, приезжать",
     "example": "We arrive at eight.",
     "theme": "Путешествия"
   },
@@ -643,7 +643,7 @@
     "id": "w81",
     "word": "departure",
     "ipa": "/dɪˈpɑːtʃə/",
-    "translation": "отправление",
+    "translation": "отправление, вылет",
     "example": "Departure is in ten minutes.",
     "theme": "Путешествия"
   },
@@ -659,7 +659,7 @@
     "id": "w83",
     "word": "reservation",
     "ipa": "/ˌrezəˈveɪʃn/",
-    "translation": "бронь",
+    "translation": "бронь, бронирование",
     "example": "I have a reservation.",
     "theme": "Путешествия"
   },
@@ -667,7 +667,7 @@
     "id": "w84",
     "word": "accommodation",
     "ipa": "/əˌkɒməˈdeɪʃn/",
-    "translation": "жильё",
+    "translation": "жильё, размещение",
     "example": "We found cheap accommodation.",
     "theme": "Путешествия"
   },
@@ -683,7 +683,7 @@
     "id": "w86",
     "word": "reception",
     "ipa": "/rɪˈsepʃn/",
-    "translation": "стойка регистрации",
+    "translation": "стойка регистрации, ресепшен",
     "example": "Ask at reception.",
     "theme": "Путешествия"
   },
@@ -707,7 +707,7 @@
     "id": "w89",
     "word": "guide",
     "ipa": "/ɡaɪd/",
-    "translation": "гид",
+    "translation": "гид, экскурсовод",
     "example": "Our guide knows the city well.",
     "theme": "Путешествия"
   },
@@ -731,7 +731,7 @@
     "id": "w92",
     "word": "abroad",
     "ipa": "/əˈbrɔːd/",
-    "translation": "за границей",
+    "translation": "за границей, за границу",
     "example": "She studies abroad.",
     "theme": "Путешествия"
   },
@@ -763,7 +763,7 @@
     "id": "w96",
     "word": "exchange",
     "ipa": "/ɪksˈtʃeɪndʒ/",
-    "translation": "обменивать",
+    "translation": "обменивать, менять",
     "example": "Where can I exchange money?",
     "theme": "Путешествия"
   },
@@ -787,7 +787,7 @@
     "id": "w99",
     "word": "explore",
     "ipa": "/ɪkˈsplɔː/",
-    "translation": "исследовать",
+    "translation": "исследовать, изучать (новое место)",
     "example": "Let's explore the old town.",
     "theme": "Путешествия"
   },
@@ -795,7 +795,7 @@
     "id": "w100",
     "word": "destination",
     "ipa": "/ˌdestɪˈneɪʃn/",
-    "translation": "место назначения",
+    "translation": "пункт назначения",
     "example": "Paris is our final destination.",
     "theme": "Путешествия"
   },
@@ -803,7 +803,7 @@
     "id": "w101",
     "word": "return",
     "ipa": "/rɪˈtɜːn/",
-    "translation": "возвращаться",
+    "translation": "возвращаться, возвращать",
     "example": "We return home on Monday.",
     "theme": "Путешествия"
   },
@@ -819,7 +819,7 @@
     "id": "w103",
     "word": "meal",
     "ipa": "/miːl/",
-    "translation": "приём пищи",
+    "translation": "приём пищи, еда",
     "example": "We cooked a delicious meal.",
     "theme": "Еда"
   },
@@ -843,7 +843,7 @@
     "id": "w106",
     "word": "snack",
     "ipa": "/snæk/",
-    "translation": "перекус",
+    "translation": "перекус, закуска",
     "example": "I had an apple as a snack.",
     "theme": "Еда"
   },
@@ -875,7 +875,7 @@
     "id": "w110",
     "word": "fruit",
     "ipa": "/fruːt/",
-    "translation": "фрукты",
+    "translation": "фрукты, фрукт",
     "example": "Eat fresh fruit every day.",
     "theme": "Еда"
   },
@@ -891,7 +891,7 @@
     "id": "w112",
     "word": "onion",
     "ipa": "/ˈʌnjən/",
-    "translation": "лук",
+    "translation": "лук (репчатый)",
     "example": "Fry the onion gently.",
     "theme": "Еда"
   },
@@ -923,7 +923,7 @@
     "id": "w116",
     "word": "chicken",
     "ipa": "/ˈtʃɪkɪn/",
-    "translation": "курица",
+    "translation": "курица, курятина",
     "example": "We had chicken for dinner.",
     "theme": "Еда"
   },
@@ -955,7 +955,7 @@
     "id": "w120",
     "word": "pasta",
     "ipa": "/ˈpæstə/",
-    "translation": "макароны",
+    "translation": "паста, макароны",
     "example": "The pasta is almost ready.",
     "theme": "Еда"
   },
@@ -1011,7 +1011,7 @@
     "id": "w127",
     "word": "boil",
     "ipa": "/bɔɪl/",
-    "translation": "варить",
+    "translation": "варить, кипятить",
     "example": "Boil the potatoes for twenty minutes.",
     "theme": "Еда"
   },
@@ -1027,7 +1027,7 @@
     "id": "w129",
     "word": "bake",
     "ipa": "/beɪk/",
-    "translation": "печь",
+    "translation": "печь, запекать",
     "example": "I bake bread on Sundays.",
     "theme": "Еда"
   },
@@ -1035,7 +1035,7 @@
     "id": "w130",
     "word": "taste",
     "ipa": "/teɪst/",
-    "translation": "вкус",
+    "translation": "вкус; пробовать на вкус",
     "example": "This sauce has a strong taste.",
     "theme": "Еда"
   },
@@ -1059,7 +1059,7 @@
     "id": "w133",
     "word": "spicy",
     "ipa": "/ˈspaɪsi/",
-    "translation": "острый",
+    "translation": "острый, пряный",
     "example": "I love spicy food.",
     "theme": "Еда"
   },
@@ -1075,7 +1075,7 @@
     "id": "w135",
     "word": "order",
     "ipa": "/ˈɔːdə/",
-    "translation": "заказывать",
+    "translation": "заказывать, заказ",
     "example": "Are you ready to order?",
     "theme": "Еда"
   },
@@ -1083,7 +1083,7 @@
     "id": "w136",
     "word": "bill",
     "ipa": "/bɪl/",
-    "translation": "счёт",
+    "translation": "счёт (к оплате)",
     "example": "Could we have the bill?",
     "theme": "Еда"
   },
@@ -1091,7 +1091,7 @@
     "id": "w137",
     "word": "healthy",
     "ipa": "/ˈhelθi/",
-    "translation": "здоровый",
+    "translation": "здоровый, полезный для здоровья",
     "example": "Walking keeps you healthy.",
     "theme": "Здоровье"
   },
@@ -1123,7 +1123,7 @@
     "id": "w141",
     "word": "stomach",
     "ipa": "/ˈstʌmək/",
-    "translation": "живот",
+    "translation": "желудок, живот",
     "example": "My stomach hurts.",
     "theme": "Здоровье"
   },
@@ -1139,7 +1139,7 @@
     "id": "w143",
     "word": "cough",
     "ipa": "/kɒf/",
-    "translation": "кашель",
+    "translation": "кашель; кашлять",
     "example": "This cough keeps me awake.",
     "theme": "Здоровье"
   },
@@ -1147,7 +1147,7 @@
     "id": "w144",
     "word": "fever",
     "ipa": "/ˈfiːvə/",
-    "translation": "жар",
+    "translation": "жар, высокая температура",
     "example": "He has a high fever.",
     "theme": "Здоровье"
   },
@@ -1155,7 +1155,7 @@
     "id": "w145",
     "word": "cold",
     "ipa": "/kəʊld/",
-    "translation": "простуда",
+    "translation": "простуда; холодный",
     "example": "I caught a cold.",
     "theme": "Здоровье"
   },
@@ -1163,7 +1163,7 @@
     "id": "w146",
     "word": "medicine",
     "ipa": "/ˈmedsn/",
-    "translation": "лекарство",
+    "translation": "лекарство; медицина",
     "example": "Take this medicine with food.",
     "theme": "Здоровье"
   },
@@ -1219,7 +1219,7 @@
     "id": "w153",
     "word": "recover",
     "ipa": "/rɪˈkʌvə/",
-    "translation": "выздоравливать",
+    "translation": "выздоравливать, поправляться",
     "example": "I hope you recover soon.",
     "theme": "Здоровье"
   },
@@ -1227,7 +1227,7 @@
     "id": "w154",
     "word": "rest",
     "ipa": "/rest/",
-    "translation": "отдых",
+    "translation": "отдых; отдыхать",
     "example": "You need some rest.",
     "theme": "Здоровье"
   },
@@ -1235,7 +1235,7 @@
     "id": "w155",
     "word": "exercise",
     "ipa": "/ˈeksəsaɪz/",
-    "translation": "физическая нагрузка",
+    "translation": "физические упражнения, нагрузка",
     "example": "Regular exercise is important.",
     "theme": "Здоровье"
   },
@@ -1243,7 +1243,7 @@
     "id": "w156",
     "word": "diet",
     "ipa": "/ˈdaɪət/",
-    "translation": "рацион",
+    "translation": "рацион, питание; диета",
     "example": "A balanced diet includes vegetables.",
     "theme": "Здоровье"
   },
@@ -1251,7 +1251,7 @@
     "id": "w157",
     "word": "sleep",
     "ipa": "/sliːp/",
-    "translation": "сон",
+    "translation": "сон; спать",
     "example": "I need eight hours of sleep.",
     "theme": "Здоровье"
   },
@@ -1299,7 +1299,7 @@
     "id": "w163",
     "word": "ankle",
     "ipa": "/ˈæŋkl/",
-    "translation": "лодыжка",
+    "translation": "лодыжка, щиколотка",
     "example": "She twisted her ankle.",
     "theme": "Здоровье"
   },
@@ -1307,7 +1307,7 @@
     "id": "w164",
     "word": "injury",
     "ipa": "/ˈɪndʒəri/",
-    "translation": "травма",
+    "translation": "травма, повреждение",
     "example": "His injury is not serious.",
     "theme": "Здоровье"
   },
@@ -1323,7 +1323,7 @@
     "id": "w166",
     "word": "appointment",
     "ipa": "/əˈpɔɪntmənt/",
-    "translation": "приём у врача",
+    "translation": "приём у врача, запись к врачу",
     "example": "Book an appointment for Monday.",
     "theme": "Здоровье"
   },
@@ -1347,7 +1347,7 @@
     "id": "w169",
     "word": "fit",
     "ipa": "/fɪt/",
-    "translation": "в хорошей форме",
+    "translation": "в хорошей форме, подтянутый",
     "example": "Cycling helps me stay fit.",
     "theme": "Здоровье"
   },
@@ -1355,7 +1355,7 @@
     "id": "w170",
     "word": "emergency",
     "ipa": "/ɪˈmɜːdʒənsi/",
-    "translation": "экстренная ситуация",
+    "translation": "экстренная ситуация, ЧП",
     "example": "Call for help in an emergency.",
     "theme": "Здоровье"
   },
@@ -1395,7 +1395,7 @@
     "id": "w175",
     "word": "cost",
     "ipa": "/kɒst/",
-    "translation": "стоить",
+    "translation": "стоить; стоимость",
     "example": "How much does it cost?",
     "theme": "Покупки"
   },
@@ -1427,7 +1427,7 @@
     "id": "w179",
     "word": "sale",
     "ipa": "/seɪl/",
-    "translation": "распродажа",
+    "translation": "распродажа; продажа",
     "example": "These shoes are in the sale.",
     "theme": "Покупки"
   },
@@ -1435,7 +1435,7 @@
     "id": "w180",
     "word": "receipt",
     "ipa": "/rɪˈsiːt/",
-    "translation": "чек",
+    "translation": "чек, квитанция",
     "example": "Keep the receipt.",
     "theme": "Покупки"
   },
@@ -1451,7 +1451,7 @@
     "id": "w182",
     "word": "change",
     "ipa": "/tʃeɪndʒ/",
-    "translation": "сдача",
+    "translation": "сдача; менять",
     "example": "Here is your change.",
     "theme": "Покупки"
   },
@@ -1467,7 +1467,7 @@
     "id": "w184",
     "word": "card",
     "ipa": "/kɑːd/",
-    "translation": "карта",
+    "translation": "карта (банковская), открытка",
     "example": "I paid by card.",
     "theme": "Покупки"
   },
@@ -1491,7 +1491,7 @@
     "id": "w187",
     "word": "fit",
     "ipa": "/fɪt/",
-    "translation": "подходить по размеру",
+    "translation": "подходить по размеру, сидеть (об одежде)",
     "example": "These jeans fit perfectly.",
     "theme": "Покупки"
   },
@@ -1531,7 +1531,7 @@
     "id": "w192",
     "word": "trolley",
     "ipa": "/ˈtrɒli/",
-    "translation": "тележка",
+    "translation": "тележка (для покупок)",
     "example": "The trolley is full.",
     "theme": "Покупки"
   },
@@ -1547,7 +1547,7 @@
     "id": "w194",
     "word": "brand",
     "ipa": "/brænd/",
-    "translation": "бренд",
+    "translation": "бренд, марка",
     "example": "This brand makes good shoes.",
     "theme": "Покупки"
   },
@@ -1571,7 +1571,7 @@
     "id": "w197",
     "word": "afford",
     "ipa": "/əˈfɔːd/",
-    "translation": "позволить себе",
+    "translation": "позволить себе (по деньгам)",
     "example": "I cannot afford a new laptop.",
     "theme": "Покупки"
   },
@@ -1579,7 +1579,7 @@
     "id": "w198",
     "word": "spend",
     "ipa": "/spend/",
-    "translation": "тратить",
+    "translation": "тратить; проводить (время)",
     "example": "I spend too much on coffee.",
     "theme": "Покупки"
   },
@@ -1587,7 +1587,7 @@
     "id": "w199",
     "word": "save",
     "ipa": "/seɪv/",
-    "translation": "копить",
+    "translation": "копить, экономить; сохранять",
     "example": "I save money every month.",
     "theme": "Покупки"
   },
@@ -1619,7 +1619,7 @@
     "id": "w203",
     "word": "customer service",
     "ipa": "/ˈkʌstəmə ˈsɜːvɪs/",
-    "translation": "служба поддержки",
+    "translation": "служба поддержки, обслуживание клиентов",
     "example": "Contact customer service for a refund.",
     "theme": "Покупки"
   },
@@ -1627,7 +1627,7 @@
     "id": "w204",
     "word": "second-hand",
     "ipa": "/ˌsekənd ˈhænd/",
-    "translation": "подержанный",
+    "translation": "подержанный, б/у",
     "example": "I bought a second-hand bike.",
     "theme": "Покупки"
   },
@@ -1651,7 +1651,7 @@
     "id": "w207",
     "word": "excited",
     "ipa": "/ɪkˈsaɪtɪd/",
-    "translation": "взволнованный от радости",
+    "translation": "взволнованный (в предвкушении), радостно возбуждённый",
     "example": "We are excited about the trip.",
     "theme": "Чувства"
   },
@@ -1659,7 +1659,7 @@
     "id": "w208",
     "word": "worried",
     "ipa": "/ˈwʌrid/",
-    "translation": "обеспокоенный",
+    "translation": "обеспокоенный, встревоженный",
     "example": "I am worried about the exam.",
     "theme": "Чувства"
   },
@@ -1667,7 +1667,7 @@
     "id": "w209",
     "word": "nervous",
     "ipa": "/ˈnɜːvəs/",
-    "translation": "нервничающий",
+    "translation": "нервничающий, волнующийся",
     "example": "He was nervous before the interview.",
     "theme": "Чувства"
   },
@@ -1683,7 +1683,7 @@
     "id": "w211",
     "word": "angry",
     "ipa": "/ˈæŋɡri/",
-    "translation": "сердитый",
+    "translation": "сердитый, злой",
     "example": "She was angry about the delay.",
     "theme": "Чувства"
   },
@@ -1699,7 +1699,7 @@
     "id": "w213",
     "word": "bored",
     "ipa": "/bɔːd/",
-    "translation": "скучающий",
+    "translation": "скучающий (кому скучно)",
     "example": "The children were bored.",
     "theme": "Чувства"
   },
@@ -1707,7 +1707,7 @@
     "id": "w214",
     "word": "boring",
     "ipa": "/ˈbɔːrɪŋ/",
-    "translation": "скучный",
+    "translation": "скучный, неинтересный",
     "example": "The meeting was boring.",
     "theme": "Чувства"
   },
@@ -1715,7 +1715,7 @@
     "id": "w215",
     "word": "tired",
     "ipa": "/ˈtaɪəd/",
-    "translation": "уставший",
+    "translation": "уставший, усталый",
     "example": "I feel tired today.",
     "theme": "Чувства"
   },
@@ -1779,7 +1779,7 @@
     "id": "w223",
     "word": "curious",
     "ipa": "/ˈkjʊəriəs/",
-    "translation": "любопытный",
+    "translation": "любопытный, любознательный",
     "example": "She is curious about other cultures.",
     "theme": "Чувства"
   },
@@ -1787,7 +1787,7 @@
     "id": "w224",
     "word": "hope",
     "ipa": "/həʊp/",
-    "translation": "надеяться",
+    "translation": "надеяться; надежда",
     "example": "I hope you feel better soon.",
     "theme": "Чувства"
   },
@@ -1811,7 +1811,7 @@
     "id": "w227",
     "word": "wish",
     "ipa": "/wɪʃ/",
-    "translation": "желать",
+    "translation": "желать; желание",
     "example": "I wish you a happy birthday.",
     "theme": "Чувства"
   },
@@ -1819,7 +1819,7 @@
     "id": "w228",
     "word": "miss",
     "ipa": "/mɪs/",
-    "translation": "скучать по",
+    "translation": "скучать по; пропускать, опаздывать на",
     "example": "I miss my family.",
     "theme": "Чувства"
   },
@@ -1827,7 +1827,7 @@
     "id": "w229",
     "word": "enjoy",
     "ipa": "/ɪnˈdʒɔɪ/",
-    "translation": "наслаждаться",
+    "translation": "наслаждаться, получать удовольствие",
     "example": "I enjoy learning languages.",
     "theme": "Чувства"
   },
@@ -1851,7 +1851,7 @@
     "id": "w232",
     "word": "pleased",
     "ipa": "/pliːzd/",
-    "translation": "довольный",
+    "translation": "довольный, радый",
     "example": "I am pleased with my results.",
     "theme": "Чувства"
   },
@@ -1859,7 +1859,7 @@
     "id": "w233",
     "word": "upset",
     "ipa": "/ʌpˈset/",
-    "translation": "расстроенный",
+    "translation": "расстроенный, огорчённый",
     "example": "She was upset about the argument.",
     "theme": "Чувства"
   },
@@ -1947,7 +1947,7 @@
     "id": "w244",
     "word": "battery",
     "ipa": "/ˈbætəri/",
-    "translation": "батарея",
+    "translation": "батарея, аккумулятор",
     "example": "The battery is low.",
     "theme": "Технологии"
   },
@@ -1963,7 +1963,7 @@
     "id": "w246",
     "word": "account",
     "ipa": "/əˈkaʊnt/",
-    "translation": "учётная запись",
+    "translation": "учётная запись, аккаунт; счёт (в банке)",
     "example": "I created a new account.",
     "theme": "Технологии"
   },
@@ -1987,7 +1987,7 @@
     "id": "w249",
     "word": "search",
     "ipa": "/sɜːtʃ/",
-    "translation": "искать",
+    "translation": "искать; поиск",
     "example": "Search for the word online.",
     "theme": "Технологии"
   },
@@ -1995,7 +1995,7 @@
     "id": "w250",
     "word": "download",
     "ipa": "/ˌdaʊnˈləʊd/",
-    "translation": "скачивать",
+    "translation": "скачивать, загружать (из сети)",
     "example": "Download the file here.",
     "theme": "Технологии"
   },
@@ -2003,7 +2003,7 @@
     "id": "w251",
     "word": "upload",
     "ipa": "/ˌʌpˈləʊd/",
-    "translation": "загружать",
+    "translation": "выкладывать, загружать (в сеть)",
     "example": "Upload your photo.",
     "theme": "Технологии"
   },
@@ -2035,7 +2035,7 @@
     "id": "w255",
     "word": "hardware",
     "ipa": "/ˈhɑːdweə/",
-    "translation": "оборудование",
+    "translation": "оборудование, «железо»",
     "example": "We need new hardware.",
     "theme": "Технологии"
   },
@@ -2043,7 +2043,7 @@
     "id": "w256",
     "word": "update",
     "ipa": "/ˈʌpdeɪt/",
-    "translation": "обновление",
+    "translation": "обновление; обновлять",
     "example": "The update fixed the problem.",
     "theme": "Технологии"
   },
@@ -2059,7 +2059,7 @@
     "id": "w258",
     "word": "connect",
     "ipa": "/kəˈnekt/",
-    "translation": "подключать",
+    "translation": "подключать, соединять",
     "example": "Connect your headphones.",
     "theme": "Технологии"
   },
@@ -2099,7 +2099,7 @@
     "id": "w263",
     "word": "attachment",
     "ipa": "/əˈtætʃmənt/",
-    "translation": "вложение",
+    "translation": "вложение (в письме)",
     "example": "The email has an attachment.",
     "theme": "Технологии"
   },
@@ -2123,7 +2123,7 @@
     "id": "w266",
     "word": "share",
     "ipa": "/ʃeə/",
-    "translation": "делиться",
+    "translation": "делиться, поделиться",
     "example": "You can share the file with me.",
     "theme": "Технологии"
   },
@@ -2131,7 +2131,7 @@
     "id": "w267",
     "word": "privacy",
     "ipa": "/ˈprɪvəsi/",
-    "translation": "конфиденциальность",
+    "translation": "конфиденциальность, частная жизнь",
     "example": "Check your privacy settings.",
     "theme": "Технологии"
   },
@@ -2155,7 +2155,7 @@
     "id": "w270",
     "word": "error",
     "ipa": "/ˈerə/",
-    "translation": "ошибка",
+    "translation": "ошибка (в программе), сбой",
     "example": "The screen shows an error.",
     "theme": "Технологии"
   },
@@ -2163,7 +2163,7 @@
     "id": "w271",
     "word": "restart",
     "ipa": "/ˌriːˈstɑːt/",
-    "translation": "перезапускать",
+    "translation": "перезапускать, перезагружать",
     "example": "Restart your computer.",
     "theme": "Технологии"
   },
@@ -2179,7 +2179,7 @@
     "id": "w273",
     "word": "learn",
     "ipa": "/lɜːn/",
-    "translation": "учить",
+    "translation": "учить, изучать; узнавать",
     "example": "I learn ten words every day.",
     "theme": "Учёба"
   },
@@ -2187,7 +2187,7 @@
     "id": "w274",
     "word": "study",
     "ipa": "/ˈstʌdi/",
-    "translation": "заниматься",
+    "translation": "учиться, заниматься, изучать",
     "example": "I study after dinner.",
     "theme": "Учёба"
   },
@@ -2211,7 +2211,7 @@
     "id": "w277",
     "word": "subject",
     "ipa": "/ˈsʌbdʒɪkt/",
-    "translation": "предмет",
+    "translation": "предмет (учебный); тема",
     "example": "History is my favourite subject.",
     "theme": "Учёба"
   },
@@ -2235,7 +2235,7 @@
     "id": "w280",
     "word": "mark",
     "ipa": "/mɑːk/",
-    "translation": "оценка",
+    "translation": "оценка, отметка",
     "example": "She got a good mark.",
     "theme": "Учёба"
   },
@@ -2259,7 +2259,7 @@
     "id": "w283",
     "word": "notebook",
     "ipa": "/ˈnəʊtbʊk/",
-    "translation": "тетрадь",
+    "translation": "тетрадь, блокнот",
     "example": "Write it in your notebook.",
     "theme": "Учёба"
   },
@@ -2299,7 +2299,7 @@
     "id": "w288",
     "word": "vocabulary",
     "ipa": "/vəˈkæbjələri/",
-    "translation": "словарный запас",
+    "translation": "словарный запас, лексика",
     "example": "Reading improves vocabulary.",
     "theme": "Учёба"
   },
@@ -2339,7 +2339,7 @@
     "id": "w293",
     "word": "mistake",
     "ipa": "/mɪˈsteɪk/",
-    "translation": "ошибка",
+    "translation": "ошибка, промах",
     "example": "Everyone makes mistakes.",
     "theme": "Учёба"
   },
@@ -2347,7 +2347,7 @@
     "id": "w294",
     "word": "practise",
     "ipa": "/ˈpræktɪs/",
-    "translation": "практиковаться",
+    "translation": "практиковаться, тренироваться",
     "example": "Practise speaking every day.",
     "theme": "Учёба"
   },
@@ -2355,7 +2355,7 @@
     "id": "w295",
     "word": "revise",
     "ipa": "/rɪˈvaɪz/",
-    "translation": "повторять материал",
+    "translation": "повторять (материал)",
     "example": "I need to revise for the exam.",
     "theme": "Учёба"
   },
@@ -2363,7 +2363,7 @@
     "id": "w296",
     "word": "remember",
     "ipa": "/rɪˈmembə/",
-    "translation": "помнить",
+    "translation": "помнить, вспоминать",
     "example": "I remember this word.",
     "theme": "Учёба"
   },
@@ -2411,7 +2411,7 @@
     "id": "w302",
     "word": "effort",
     "ipa": "/ˈefət/",
-    "translation": "усилие",
+    "translation": "усилие, старание",
     "example": "Learning takes time and effort.",
     "theme": "Учёба"
   },
@@ -2427,7 +2427,7 @@
     "id": "w304",
     "word": "research",
     "ipa": "/rɪˈsɜːtʃ/",
-    "translation": "исследование",
+    "translation": "исследование; исследовать",
     "example": "We did research for the project.",
     "theme": "Учёба"
   },
@@ -2435,7 +2435,7 @@
     "id": "w305",
     "word": "focus",
     "ipa": "/ˈfəʊkəs/",
-    "translation": "сосредоточиваться",
+    "translation": "сосредоточиваться, концентрироваться",
     "example": "Try to focus on one task.",
     "theme": "Учёба"
   },
@@ -2475,7 +2475,7 @@
     "id": "w310",
     "word": "crossing",
     "ipa": "/ˈkrɒsɪŋ/",
-    "translation": "переход",
+    "translation": "пешеходный переход",
     "example": "Use the pedestrian crossing.",
     "theme": "Город"
   },
@@ -2483,7 +2483,7 @@
     "id": "w311",
     "word": "traffic",
     "ipa": "/ˈtræfɪk/",
-    "translation": "движение транспорта",
+    "translation": "дорожное движение, транспорт",
     "example": "There is heavy traffic today.",
     "theme": "Город"
   },
@@ -2595,7 +2595,7 @@
     "id": "w325",
     "word": "town hall",
     "ipa": "/ˌtaʊn ˈhɔːl/",
-    "translation": "ратуша",
+    "translation": "ратуша, мэрия",
     "example": "The town hall is very old.",
     "theme": "Город"
   },
@@ -2627,7 +2627,7 @@
     "id": "w329",
     "word": "area",
     "ipa": "/ˈeəriə/",
-    "translation": "район",
+    "translation": "район, область",
     "example": "This area has good schools.",
     "theme": "Город"
   },
@@ -2691,7 +2691,7 @@
     "id": "w337",
     "word": "nearby",
     "ipa": "/ˌnɪəˈbaɪ/",
-    "translation": "поблизости",
+    "translation": "поблизости, рядом",
     "example": "Is there a pharmacy nearby?",
     "theme": "Город"
   },
@@ -2699,7 +2699,7 @@
     "id": "w338",
     "word": "crowded",
     "ipa": "/ˈkraʊdɪd/",
-    "translation": "многолюдный",
+    "translation": "многолюдный, переполненный",
     "example": "The bus was crowded.",
     "theme": "Город"
   },
@@ -2707,7 +2707,7 @@
     "id": "w339",
     "word": "quiet",
     "ipa": "/ˈkwaɪət/",
-    "translation": "тихий",
+    "translation": "тихий, спокойный",
     "example": "I prefer a quiet neighbourhood.",
     "theme": "Город"
   },
@@ -2715,7 +2715,7 @@
     "id": "w340",
     "word": "public",
     "ipa": "/ˈpʌblɪk/",
-    "translation": "общественный",
+    "translation": "общественный, публичный",
     "example": "Public transport is convenient.",
     "theme": "Город"
   },
@@ -2827,7 +2827,7 @@
     "id": "w354",
     "word": "storm",
     "ipa": "/stɔːm/",
-    "translation": "буря",
+    "translation": "буря, шторм",
     "example": "A storm is coming.",
     "theme": "Природа"
   },
@@ -2915,7 +2915,7 @@
     "id": "w365",
     "word": "leaf",
     "ipa": "/liːf/",
-    "translation": "лист",
+    "translation": "лист (растения)",
     "example": "A leaf fell from the tree.",
     "theme": "Природа"
   },
@@ -2963,7 +2963,7 @@
     "id": "w371",
     "word": "recycle",
     "ipa": "/ˌriːˈsaɪkl/",
-    "translation": "перерабатывать",
+    "translation": "перерабатывать (отходы)",
     "example": "We recycle paper and glass.",
     "theme": "Природа"
   },
@@ -2971,7 +2971,7 @@
     "id": "w372",
     "word": "waste",
     "ipa": "/weɪst/",
-    "translation": "отходы",
+    "translation": "отходы, мусор; тратить впустую",
     "example": "Try to produce less waste.",
     "theme": "Природа"
   },
@@ -3051,7 +3051,7 @@
     "id": "w382",
     "word": "single",
     "ipa": "/ˈsɪŋɡl/",
-    "translation": "не состоящий в браке",
+    "translation": "не в браке, холостой, незамужняя",
     "example": "He is single.",
     "theme": "Отношения"
   },
@@ -3091,7 +3091,7 @@
     "id": "w387",
     "word": "host",
     "ipa": "/həʊst/",
-    "translation": "хозяин мероприятия",
+    "translation": "хозяин, хозяйка (мероприятия), ведущий",
     "example": "The host welcomed everyone.",
     "theme": "Отношения"
   },
@@ -3115,7 +3115,7 @@
     "id": "w390",
     "word": "support",
     "ipa": "/səˈpɔːt/",
-    "translation": "поддерживать",
+    "translation": "поддерживать; поддержка",
     "example": "My friends support me.",
     "theme": "Отношения"
   },
@@ -3123,7 +3123,7 @@
     "id": "w391",
     "word": "helpful",
     "ipa": "/ˈhelpfl/",
-    "translation": "отзывчивый",
+    "translation": "готовый помочь, полезный",
     "example": "Our neighbours are helpful.",
     "theme": "Отношения"
   },
@@ -3171,7 +3171,7 @@
     "id": "w397",
     "word": "argue",
     "ipa": "/ˈɑːɡjuː/",
-    "translation": "спорить",
+    "translation": "спорить, ссориться",
     "example": "We sometimes argue about money.",
     "theme": "Отношения"
   },
@@ -3211,7 +3211,7 @@
     "id": "w402",
     "word": "promise",
     "ipa": "/ˈprɒmɪs/",
-    "translation": "обещание",
+    "translation": "обещание; обещать",
     "example": "I always keep my promises.",
     "theme": "Отношения"
   },
@@ -3227,7 +3227,7 @@
     "id": "w404",
     "word": "introduce",
     "ipa": "/ˌɪntrəˈdjuːs/",
-    "translation": "представлять",
+    "translation": "представлять, знакомить",
     "example": "Let me introduce my sister.",
     "theme": "Отношения"
   },
@@ -3251,7 +3251,7 @@
     "id": "w407",
     "word": "get along",
     "ipa": "/ɡet əˈlɒŋ/",
-    "translation": "ладить",
+    "translation": "ладить, уживаться",
     "example": "I get along with my colleagues.",
     "theme": "Отношения"
   },

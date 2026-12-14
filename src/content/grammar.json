@@ -65,7 +65,8 @@
           "works",
           "is working"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: She works in a bank."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: She works in a bank.",
+        "why": "Постоянный факт — где она работает → Present Simple, she + -s: works. «is working» — временно или прямо сейчас, а такого маркера нет."
       },
       {
         "id": "present-0-translate",
@@ -85,7 +86,7 @@
         "id": "present-1-gap",
         "topic": "present",
         "type": "gap",
-        "prompt": "I ____ a book now.",
+        "prompt": "I ____ (read) a book now.",
         "answer": [
           "am reading"
         ],
@@ -93,7 +94,8 @@
           "read",
           "am reading"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: I am reading a book now."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: I am reading a book now.",
+        "why": "now — действие прямо сейчас → Present Continuous: am reading. «read» (Present Simple) говорит о привычке, а не о моменте."
       },
       {
         "id": "present-1-order",
@@ -128,7 +130,8 @@
           "are playing",
           "play"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: They play tennis every Sunday."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: They play tennis every Sunday.",
+        "why": "every Sunday — регулярная привычка → Present Simple: play. «are playing» — действие в процессе прямо сейчас."
       },
       {
         "id": "present-2-error",
@@ -148,7 +151,7 @@
         "id": "present-3-gap",
         "topic": "present",
         "type": "gap",
-        "prompt": "He ____ dinner at the moment.",
+        "prompt": "He ____ (cook) dinner at the moment.",
         "answer": [
           "is cooking"
         ],
@@ -156,7 +159,8 @@
           "cooks",
           "is cooking"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: He is cooking dinner at the moment."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: He is cooking dinner at the moment.",
+        "why": "at the moment — действие в процессе → he + is + cooking. «cooks» описывал бы привычку: «он (обычно) готовит ужин»."
       },
       {
         "id": "present-3-dictation",
@@ -184,7 +188,8 @@
           "live",
           "are living"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: We live near the station."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: We live near the station.",
+        "why": "Постоянное место жительства → Present Simple: live. «are living» подчеркнуло бы временную ситуацию."
       },
       {
         "id": "present-4-speaking",
@@ -204,7 +209,7 @@
         "id": "present-5-gap",
         "topic": "present",
         "type": "gap",
-        "prompt": "It ____ outside now.",
+        "prompt": "It ____ (rain) outside now.",
         "answer": [
           "is raining"
         ],
@@ -212,7 +217,8 @@
           "rains",
           "is raining"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: It is raining outside now."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: It is raining outside now.",
+        "why": "now — дождь идёт прямо сейчас → it + is + raining. «rains» — для общих фактов: It often rains in autumn."
       },
       {
         "id": "present-5-translate",
@@ -240,7 +246,8 @@
           "is walking",
           "walks"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: My brother usually walks to work."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: My brother usually walks to work.",
+        "why": "usually — маркер привычки → Present Simple; my brother = he → walks."
       },
       {
         "id": "present-6-order",
@@ -267,7 +274,7 @@
         "id": "present-7-gap",
         "topic": "present",
         "type": "gap",
-        "prompt": "You ____ a lovely coat today.",
+        "prompt": "You ____ (wear) a lovely coat today.",
         "answer": [
           "are wearing"
         ],
@@ -275,7 +282,8 @@
           "wear",
           "are wearing"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: You are wearing a lovely coat today."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: You are wearing a lovely coat today.",
+        "why": "today и то, что видно сейчас → временная ситуация: you + are + wearing. «You wear» значило бы «ты обычно носишь»."
       },
       {
         "id": "present-7-error",
@@ -303,7 +311,8 @@
           "opens",
           "is opening"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: The shop opens at nine every day."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: The shop opens at nine every day.",
+        "why": "every day + расписание → Present Simple: opens. Расписания и регулярные события не ставят в Continuous."
       },
       {
         "id": "present-8-dictation",
@@ -323,7 +332,7 @@
         "id": "present-9-gap",
         "topic": "present",
         "type": "gap",
-        "prompt": "I ____ with friends this week.",
+        "prompt": "I ____ (stay) with friends this week.",
         "answer": [
           "am staying"
         ],
@@ -331,7 +340,8 @@
           "stay",
           "am staying"
         ],
-        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: I am staying with friends this week."
+        "explanation": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing. Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Полное предложение: I am staying with friends this week.",
+        "why": "this week — временная ситуация, а не постоянная → Present Continuous: am staying. «I stay with friends» звучит как постоянная привычка."
       },
       {
         "id": "present-9-speaking",
@@ -415,7 +425,8 @@
           "visited",
           "visit"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: We visited London last year."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: We visited London last year.",
+        "why": "last year — завершённое время в прошлом → Past Simple: visited. visit — настоящее время."
       },
       {
         "id": "past-0-translate",
@@ -435,7 +446,7 @@
         "id": "past-1-gap",
         "topic": "past",
         "type": "gap",
-        "prompt": "She ____ a ticket yesterday.",
+        "prompt": "She ____ (buy) a ticket yesterday.",
         "answer": [
           "bought"
         ],
@@ -443,7 +454,8 @@
           "buyed",
           "bought"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: She bought a ticket yesterday."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: She bought a ticket yesterday.",
+        "why": "yesterday — завершённое время в прошлом → Past Simple. buy — неправильный глагол: buy → bought → bought."
       },
       {
         "id": "past-1-order",
@@ -477,7 +489,8 @@
           "saw",
           "see"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: I did not see him on Monday."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: I did not see him on Monday.",
+        "why": "После did not — начальная форма: see. Прошедшее время уже выражено словом did, поэтому saw здесь ошибка."
       },
       {
         "id": "past-2-error",
@@ -497,7 +510,7 @@
         "id": "past-3-gap",
         "topic": "past",
         "type": "gap",
-        "prompt": "They ____ to Spain in June.",
+        "prompt": "They ____ (go) to Spain in June.",
         "answer": [
           "went"
         ],
@@ -505,7 +518,8 @@
           "goed",
           "went"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: They went to Spain in June."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: They went to Spain in June.",
+        "why": "in June (в прошлом) → Past Simple. go — неправильный глагол: go → went → gone; «goed» не существует."
       },
       {
         "id": "past-3-dictation",
@@ -533,7 +547,8 @@
           "arrived",
           "arrive"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: He arrived late last night."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: He arrived late last night.",
+        "why": "last night → Past Simple: arrived. arrive — форма настоящего времени."
       },
       {
         "id": "past-4-speaking",
@@ -553,7 +568,7 @@
         "id": "past-5-gap",
         "topic": "past",
         "type": "gap",
-        "prompt": "Did you ____ the trip?",
+        "prompt": "Did you ____ (enjoy) the trip?",
         "answer": [
           "enjoy"
         ],
@@ -561,7 +576,8 @@
           "enjoyed",
           "enjoy"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: Did you enjoy the trip?"
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: Did you enjoy the trip?",
+        "why": "После Did глагол стоит в начальной форме: прошедшее время уже показано словом did. «Did you enjoyed» — ошибка."
       },
       {
         "id": "past-5-translate",
@@ -589,7 +605,8 @@
           "written",
           "wrote"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: I wrote a letter yesterday."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: I wrote a letter yesterday.",
+        "why": "yesterday → Past Simple, вторая форма: write → wrote → written. written — третья форма, она нужна после have/has или в пассиве."
       },
       {
         "id": "past-6-order",
@@ -615,7 +632,7 @@
         "id": "past-7-gap",
         "topic": "past",
         "type": "gap",
-        "prompt": "We ____ in a small hotel.",
+        "prompt": "We ____ (stay) in a small hotel.",
         "answer": [
           "stayed"
         ],
@@ -623,7 +640,8 @@
           "stay",
           "stayed"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: We stayed in a small hotel."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: We stayed in a small hotel.",
+        "why": "Рассказ о прошлой поездке → Past Simple. stay — правильный глагол: stay + -ed = stayed."
       },
       {
         "id": "past-7-error",
@@ -651,7 +669,8 @@
           "took",
           "taked"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: She took the bus this morning."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: She took the bus this morning.",
+        "why": "this morning (уже прошло) → Past Simple. take — неправильный глагол: take → took → taken; «taked» не существует."
       },
       {
         "id": "past-8-dictation",
@@ -671,7 +690,7 @@
         "id": "past-9-gap",
         "topic": "past",
         "type": "gap",
-        "prompt": "The flight ____ very long.",
+        "prompt": "The flight ____ (be) very long.",
         "answer": [
           "was"
         ],
@@ -679,7 +698,8 @@
           "were",
           "was"
         ],
-        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: The flight was very long."
+        "explanation": "V-ed / V2 | did not + V | Did + subject + V?. Past Simple описывает завершённые события в прошлом. Полное предложение: The flight was very long.",
+        "why": "Полёт уже был → Past Simple от be. С единственным числом (the flight = it) — was, с you/we/they и множественным — were."
       },
       {
         "id": "past-9-speaking",
@@ -763,7 +783,8 @@
           "was sleeping",
           "slept"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: I was sleeping at midnight."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: I was sleeping at midnight.",
+        "why": "at midnight — конкретный момент, когда действие было в процессе → Past Continuous: was sleeping."
       },
       {
         "id": "past-continuous-0-translate",
@@ -783,7 +804,7 @@
         "id": "past-continuous-1-gap",
         "topic": "past-continuous",
         "type": "gap",
-        "prompt": "They ____ TV when I called.",
+        "prompt": "They ____ (watch) TV when I called.",
         "answer": [
           "were watching"
         ],
@@ -791,7 +812,8 @@
           "watched",
           "were watching"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: They were watching TV when I called."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: They were watching TV when I called.",
+        "why": "Действие шло, когда его прервали (when I called) → Past Continuous: were watching. Короткое действие-прерывание — в Past Simple (called)."
       },
       {
         "id": "past-continuous-1-order",
@@ -827,7 +849,8 @@
           "drove",
           "was driving"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: She was driving when it started to rain."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: She was driving when it started to rain.",
+        "why": "Длительное действие (ехала), которое прервало короткое (started to rain) → Past Continuous: was driving."
       },
       {
         "id": "past-continuous-2-error",
@@ -847,15 +870,17 @@
         "id": "past-continuous-3-gap",
         "topic": "past-continuous",
         "type": "gap",
-        "prompt": "We ____ dinner at seven.",
+        "prompt": "We ____ (have) dinner at seven.",
         "answer": [
-          "were having"
+          "were having",
+          "had"
         ],
         "options": [
           "had",
           "were having"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: We were having dinner at seven."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: We were having dinner at seven.",
+        "why": "at seven — конкретный момент, ужин был в процессе → were having. «had» тоже верно, но смысл другой: «ужинали в семь» как факт, а не процесс."
       },
       {
         "id": "past-continuous-3-dictation",
@@ -883,7 +908,8 @@
           "was reading",
           "reads"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: He was reading while I was cooking."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: He was reading while I was cooking.",
+        "why": "while I was cooking — два параллельных процесса в прошлом → was reading. reads — настоящее время."
       },
       {
         "id": "past-continuous-4-speaking",
@@ -903,15 +929,17 @@
         "id": "past-continuous-5-gap",
         "topic": "past-continuous",
         "type": "gap",
-        "prompt": "It ____ all morning.",
+        "prompt": "It ____ (snow) all morning.",
         "answer": [
-          "was snowing"
+          "was snowing",
+          "snowed"
         ],
         "options": [
           "snows",
           "was snowing"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: It was snowing all morning."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: It was snowing all morning.",
+        "why": "all morning — процесс длился всё утро → was snowing. «snowed» тоже верно — это просто факт; Continuous подчёркивает длительность."
       },
       {
         "id": "past-continuous-5-translate",
@@ -939,7 +967,8 @@
           "work",
           "working"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: Were you working at ten?"
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: Were you working at ten?",
+        "why": "Вопрос в Past Continuous: Were + подлежащее + V-ing → working."
       },
       {
         "id": "past-continuous-6-order",
@@ -965,7 +994,7 @@
         "id": "past-continuous-7-gap",
         "topic": "past-continuous",
         "type": "gap",
-        "prompt": "I was not ____ to music then.",
+        "prompt": "I was not ____ (listen) to music then.",
         "answer": [
           "listening"
         ],
@@ -973,7 +1002,8 @@
           "listen",
           "listening"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: I was not listening to music then."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: I was not listening to music then.",
+        "why": "После was not нужна форма -ing: was/were (not) + V-ing → listening."
       },
       {
         "id": "past-continuous-7-error",
@@ -1001,7 +1031,8 @@
           "were playing",
           "was playing"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: The children were playing outside."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: The children were playing outside.",
+        "why": "children — множественное число → were playing. was — для I/he/she/it."
       },
       {
         "id": "past-continuous-8-dictation",
@@ -1021,7 +1052,7 @@
         "id": "past-continuous-9-gap",
         "topic": "past-continuous",
         "type": "gap",
-        "prompt": "My phone rang while I ____.",
+        "prompt": "My phone rang while I ____ (walk).",
         "answer": [
           "was walking"
         ],
@@ -1029,7 +1060,8 @@
           "walk",
           "was walking"
         ],
-        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: My phone rang while I was walking."
+        "explanation": "was/were + V-ing. Past Continuous показывает процесс в определённый момент прошлого. Полное предложение: My phone rang while I was walking.",
+        "why": "while + длительный процесс, который прервало короткое действие (rang) → Past Continuous: was walking."
       },
       {
         "id": "past-continuous-9-speaking",
@@ -1113,7 +1145,8 @@
           "will help",
           "will to help"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I will help you with that bag."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I will help you with that bag.",
+        "why": "Спонтанное предложение помощи → will. После will глагол без to: will help."
       },
       {
         "id": "future-0-translate",
@@ -1133,7 +1166,7 @@
         "id": "future-1-gap",
         "topic": "future",
         "type": "gap",
-        "prompt": "Look at those clouds! It ____.",
+        "prompt": "Look at those clouds! It ____ (rain).",
         "answer": [
           "is going to rain"
         ],
@@ -1141,7 +1174,8 @@
           "rains",
           "is going to rain"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: Look at those clouds! It is going to rain."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: Look at those clouds! It is going to rain.",
+        "why": "Видимый признак (тучи) → прогноз по тому, что видно: be going to → is going to rain. «will rain» — прогноз-мнение без опоры на факты; в таких фразах правило требует going to."
       },
       {
         "id": "future-1-order",
@@ -1179,7 +1213,8 @@
           "met",
           "are meeting"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: We are meeting Anna at six tomorrow."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: We are meeting Anna at six tomorrow.",
+        "why": "tomorrow + договорённость на конкретное время → Present Continuous для будущего: are meeting. met — прошедшее время."
       },
       {
         "id": "future-2-error",
@@ -1199,15 +1234,17 @@
         "id": "future-3-gap",
         "topic": "future",
         "type": "gap",
-        "prompt": "I think you ____ this film.",
+        "prompt": "I think you ____ (enjoy) this film.",
         "answer": [
-          "will enjoy"
+          "will enjoy",
+          "are going to enjoy"
         ],
         "options": [
           "enjoyed",
           "will enjoy"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I think you will enjoy this film."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I think you will enjoy this film.",
+        "why": "I think — прогноз-мнение → will + V: will enjoy. «are going to enjoy» тоже допустимо и засчитывается; will здесь самый типичный вариант."
       },
       {
         "id": "future-3-dictation",
@@ -1235,7 +1272,8 @@
           "is going to",
           "going"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: She is going to study medicine."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: She is going to study medicine.",
+        "why": "Намерение, план → be going to + V. Без is форма неполная: she is going to."
       },
       {
         "id": "future-4-speaking",
@@ -1255,7 +1293,7 @@
         "id": "future-5-gap",
         "topic": "future",
         "type": "gap",
-        "prompt": "I promise I ____ you.",
+        "prompt": "I promise I ____ (call) you.",
         "answer": [
           "will call"
         ],
@@ -1263,7 +1301,8 @@
           "called",
           "will call"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I promise I will call you."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I promise I will call you.",
+        "why": "promise — обещание → will: I will call you. going to звучало бы как заранее составленный план, а не обещание."
       },
       {
         "id": "future-5-translate",
@@ -1291,7 +1330,8 @@
           "flew",
           "are flying"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: They are flying to Rome on Friday."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: They are flying to Rome on Friday.",
+        "why": "on Friday (будущее) + запланированная поездка → Present Continuous: are flying. flew — прошедшее время."
       },
       {
         "id": "future-6-order",
@@ -1319,15 +1359,16 @@
         "id": "future-7-gap",
         "topic": "future",
         "type": "gap",
-        "prompt": "Be careful! You ____ fall.",
+        "prompt": "Be careful! You ____ (fall).",
         "answer": [
-          "are going to"
+          "are going to fall"
         ],
         "options": [
-          "will to",
-          "are going to"
+          "will to fall",
+          "are going to fall"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: Be careful! You are going to fall."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: Be careful! You are going to fall.",
+        "why": "Видно, что сейчас произойдёт (человек вот-вот упадёт) → be going to: are going to fall."
       },
       {
         "id": "future-7-error",
@@ -1355,7 +1396,8 @@
           "will have",
           "had"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I will have the soup, please."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: I will have the soup, please.",
+        "why": "Решение в момент речи (заказ в кафе) → will: I will have the soup. had — прошедшее время."
       },
       {
         "id": "future-8-dictation",
@@ -1375,15 +1417,16 @@
         "id": "future-9-gap",
         "topic": "future",
         "type": "gap",
-        "prompt": "We ____ save for a car.",
+        "prompt": "We have decided: we ____ (save) for a car.",
         "answer": [
-          "are going to"
+          "are going to save"
         ],
         "options": [
-          "going to",
-          "are going to"
+          "going to save",
+          "are going to save"
         ],
-        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: We are going to save for a car."
+        "explanation": "will + V | am/is/are going to + V | am/is/are + V-ing. Will подходит для спонтанного решения, обещания и прогноза-мнения. Полное предложение: We are going to save for a car.",
+        "why": "Решение принято заранее (have decided) → намерение: be going to → are going to save. will используют для решения, принятого в момент речи."
       },
       {
         "id": "future-9-speaking",
@@ -1467,7 +1510,8 @@
           "cheaper",
           "more cheap"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This bag is cheaper than that one."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This bag is cheaper than that one.",
+        "why": "cheap — короткое прилагательное (1 слог) → -er: cheaper. more ставят с длинными прилагательными."
       },
       {
         "id": "comparatives-0-translate",
@@ -1487,7 +1531,7 @@
         "id": "comparatives-1-gap",
         "topic": "comparatives",
         "type": "gap",
-        "prompt": "She is the ____ person here.",
+        "prompt": "She is the ____ (tall) person here.",
         "answer": [
           "tallest"
         ],
@@ -1495,7 +1539,8 @@
           "taller",
           "tallest"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: She is the tallest person here."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: She is the tallest person here.",
+        "why": "the + «самый» → превосходная степень; короткое прилагательное + -est: tallest."
       },
       {
         "id": "comparatives-1-order",
@@ -1530,7 +1575,8 @@
           "interestinger",
           "more interesting"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This book is more interesting than that one."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This book is more interesting than that one.",
+        "why": "interesting — длинное прилагательное → more interesting; формы «interestinger» нет."
       },
       {
         "id": "comparatives-2-error",
@@ -1550,7 +1596,7 @@
         "id": "comparatives-3-gap",
         "topic": "comparatives",
         "type": "gap",
-        "prompt": "Today is ____ than yesterday.",
+        "prompt": "Today is ____ (good) than yesterday.",
         "answer": [
           "better"
         ],
@@ -1558,7 +1604,8 @@
           "gooder",
           "better"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: Today is better than yesterday."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: Today is better than yesterday.",
+        "why": "than → сравнительная степень. good — исключение: good → better → best («gooder» не бывает)."
       },
       {
         "id": "comparatives-3-dictation",
@@ -1586,7 +1633,8 @@
           "most expensive",
           "more expensive"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: It is the most expensive hotel in town."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: It is the most expensive hotel in town.",
+        "why": "the + сравнение со всеми в городе → превосходная степень: the most expensive. more — сравнительная (обычно с than)."
       },
       {
         "id": "comparatives-4-speaking",
@@ -1606,7 +1654,7 @@
         "id": "comparatives-5-gap",
         "topic": "comparatives",
         "type": "gap",
-        "prompt": "My room is ____ than yours.",
+        "prompt": "My room is ____ (small) than yours.",
         "answer": [
           "smaller"
         ],
@@ -1614,7 +1662,8 @@
           "smallest",
           "smaller"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: My room is smaller than yours."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: My room is smaller than yours.",
+        "why": "than → сравнительная степень; короткое прилагательное + -er: smaller."
       },
       {
         "id": "comparatives-5-translate",
@@ -1642,7 +1691,8 @@
           "goodest",
           "best"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This is the best meal I have ever had."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: This is the best meal I have ever had.",
+        "why": "good — исключение: good → better → best; «goodest» не существует."
       },
       {
         "id": "comparatives-6-order",
@@ -1672,7 +1722,7 @@
         "id": "comparatives-7-gap",
         "topic": "comparatives",
         "type": "gap",
-        "prompt": "The train is ____ than the bus.",
+        "prompt": "The train is ____ (fast) than the bus.",
         "answer": [
           "faster"
         ],
@@ -1680,7 +1730,8 @@
           "fastest",
           "faster"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: The train is faster than the bus."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: The train is faster than the bus.",
+        "why": "than → сравнительная степень; fast + -er = faster."
       },
       {
         "id": "comparatives-7-error",
@@ -1708,7 +1759,8 @@
           "colder",
           "more cold"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: Winter is colder than autumn."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: Winter is colder than autumn.",
+        "why": "cold — короткое прилагательное → colder than. «more cold» — ошибка."
       },
       {
         "id": "comparatives-8-dictation",
@@ -1728,7 +1780,7 @@
         "id": "comparatives-9-gap",
         "topic": "comparatives",
         "type": "gap",
-        "prompt": "It was the ____ day of the trip.",
+        "prompt": "It was the ____ (bad) day of the trip.",
         "answer": [
           "worst"
         ],
@@ -1736,7 +1788,8 @@
           "baddest",
           "worst"
         ],
-        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: It was the worst day of the trip."
+        "explanation": "adjective-er + than | the + adjective-est | more / the most. Для коротких прилагательных используй -er и the -est. Полное предложение: It was the worst day of the trip.",
+        "why": "the + «самый» → превосходная степень. bad — исключение: bad → worse → worst."
       },
       {
         "id": "comparatives-9-speaking",
@@ -1820,7 +1873,8 @@
           "many",
           "much"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: How many apples do we need?"
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: How many apples do we need?",
+        "why": "apples — исчисляемые во множественном → How many. much — для неисчисляемых: How much water."
       },
       {
         "id": "quantity-0-translate",
@@ -1842,13 +1896,15 @@
         "type": "gap",
         "prompt": "There is not ____ milk left.",
         "answer": [
-          "much"
+          "much",
+          "any"
         ],
         "options": [
           "many",
           "much"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: There is not much milk left."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: There is not much milk left.",
+        "why": "milk — неисчисляемое; в отрицании подходят much и any (оба засчитываются). many — только с исчисляемыми во множественном."
       },
       {
         "id": "quantity-1-order",
@@ -1883,7 +1939,8 @@
           "an",
           "some"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: I have some bread."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: I have some bread.",
+        "why": "bread — неисчисляемое, с ним нельзя a/an. В утверждении — some bread."
       },
       {
         "id": "quantity-2-error",
@@ -1905,13 +1962,15 @@
         "type": "gap",
         "prompt": "Are there ____ eggs in the fridge?",
         "answer": [
-          "any"
+          "any",
+          "many"
         ],
         "options": [
           "much",
           "any"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Are there any eggs in the fridge?"
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Are there any eggs in the fridge?",
+        "why": "В общем вопросе «есть ли вообще» → any. «many» тоже грамматически верно («много ли яиц»), поэтому засчитывается. much с исчисляемыми eggs нельзя."
       },
       {
         "id": "quantity-3-dictation",
@@ -1939,7 +1998,8 @@
           "a lot of",
           "many"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: We need a lot of water."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: We need a lot of water.",
+        "why": "water — неисчисляемое, many с ним нельзя. a lot of подходит и к исчисляемым, и к неисчисляемым."
       },
       {
         "id": "quantity-4-speaking",
@@ -1967,7 +2027,8 @@
           "a",
           "some"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Would you like some tea?"
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Would you like some tea?",
+        "why": "Исключение: в предложениях и просьбах (Would you like…?) ставят some, а не any, — ожидаем ответ «да». tea неисчисляемое, поэтому не a и не many."
       },
       {
         "id": "quantity-5-translate",
@@ -1995,7 +2056,8 @@
           "advices",
           "advice"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: She gave me some useful advice."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: She gave me some useful advice.",
+        "why": "advice — неисчисляемое в английском (хотя «советы» в русском — множественное), формы advices нет."
       },
       {
         "id": "quantity-6-order",
@@ -2022,15 +2084,17 @@
         "id": "quantity-7-gap",
         "topic": "quantity",
         "type": "gap",
-        "prompt": "There are ____ oranges on the table.",
+        "prompt": "There are ____ (несколько) oranges on the table.",
         "answer": [
-          "a few"
+          "a few",
+          "some"
         ],
         "options": [
           "a little",
           "a few"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: There are a few oranges on the table."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: There are a few oranges on the table.",
+        "why": "«несколько» с исчисляемыми во множественном → a few; some тоже верно. a little — только с неисчисляемыми."
       },
       {
         "id": "quantity-7-error",
@@ -2058,7 +2122,8 @@
           "a little",
           "a few"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Add a little sugar to the tea."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: Add a little sugar to the tea.",
+        "why": "sugar — неисчисляемое → a little. a few — с исчисляемыми во множественном: a few apples."
       },
       {
         "id": "quantity-8-dictation",
@@ -2080,13 +2145,15 @@
         "type": "gap",
         "prompt": "I do not have ____ money.",
         "answer": [
-          "any"
+          "any",
+          "much"
         ],
         "options": [
           "many",
           "any"
         ],
-        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: I do not have any money."
+        "explanation": "many + plural | much + uncountable | a lot of + оба типа. Исчисляемые существительные можно посчитать: an apple, two apples. Полное предложение: I do not have any money.",
+        "why": "money — неисчисляемое; в отрицании any («совсем нет») или much («немного») — оба верны. many с money нельзя."
       },
       {
         "id": "quantity-9-speaking",
@@ -2170,7 +2237,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: She is a doctor."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: She is a doctor.",
+        "why": "doctor начинается с согласного звука [d] → a. Профессию называют с a/an: She is a doctor."
       },
       {
         "id": "articles-0-translate",
@@ -2198,7 +2266,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: I saw an elephant at the zoo."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: I saw an elephant at the zoo.",
+        "why": "Одного слона упоминаем впервые → a/an; elephant начинается с гласного звука [e] → an."
       },
       {
         "id": "articles-1-order",
@@ -2234,7 +2303,8 @@
           "an",
           "the"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: Please close the door."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: Please close the door.",
+        "why": "Понятно, какую дверь закрыть (ту, что здесь) → the. К тому же an не ставят перед согласным звуком [d]."
       },
       {
         "id": "articles-2-error",
@@ -2262,7 +2332,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: He waited for an hour."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: He waited for an hour.",
+        "why": "hour читается [ˈaʊə]: h не произносится, слово начинается с гласного звука → an. a/an выбирают по звуку, а не по букве."
       },
       {
         "id": "articles-3-dictation",
@@ -2290,7 +2361,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: This is a university."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: This is a university.",
+        "why": "university начинается с согласного звука [j] → a, хотя буква u гласная. Артикль выбирают по звуку."
       },
       {
         "id": "articles-4-speaking",
@@ -2318,7 +2390,8 @@
           "A",
           "The"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: The sun is shining."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: The sun is shining.",
+        "why": "Солнце одно-единственное → the (как the moon, the sky)."
       },
       {
         "id": "articles-5-translate",
@@ -2346,7 +2419,8 @@
           "an",
           "a"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: I bought a book yesterday."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: I bought a book yesterday.",
+        "why": "book начинается с согласного звука → a; книга упоминается впервые."
       },
       {
         "id": "articles-6-order",
@@ -2380,7 +2454,8 @@
           "An",
           "The"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: The book you gave me is great."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: The book you gave me is great.",
+        "why": "Понятно, о какой книге речь — о той, что ты подарил (you gave me) → the."
       },
       {
         "id": "articles-7-error",
@@ -2408,7 +2483,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: We live in a small flat."
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: We live in a small flat.",
+        "why": "Артикль выбирают по первому звуку следующего слова — small, согласный [s] → a."
       },
       {
         "id": "articles-8-dictation",
@@ -2428,7 +2504,7 @@
         "id": "articles-9-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "C____ I have an orange?",
+        "prompt": "Can I have ____ orange?",
         "answer": [
           "an"
         ],
@@ -2436,7 +2512,8 @@
           "a",
           "an"
         ],
-        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: Can I have an orange?"
+        "explanation": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение. A/an вводит один неизвестный предмет. Полное предложение: Can I have an orange?",
+        "why": "Один любой апельсин, упоминаем впервые → a/an; orange начинается с гласного звука → an."
       },
       {
         "id": "articles-9-speaking",
@@ -2520,7 +2597,8 @@
           "should",
           "should to"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You should drink more water."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You should drink more water.",
+        "why": "Совет → should; после модальных глаголов to не ставится: should drink."
       },
       {
         "id": "modals-0-translate",
@@ -2541,7 +2619,7 @@
         "id": "modals-1-gap",
         "topic": "modals",
         "type": "gap",
-        "prompt": "I ____ swim very well.",
+        "prompt": "I ____ (умею) swim very well.",
         "answer": [
           "can"
         ],
@@ -2549,7 +2627,8 @@
           "cans",
           "can"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: I can swim very well."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: I can swim very well.",
+        "why": "Умение в настоящем → can + V без to. could — умение в прошлом."
       },
       {
         "id": "modals-1-order",
@@ -2583,7 +2662,8 @@
           "Could to",
           "Could"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: Could you open the window?"
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: Could you open the window?",
+        "why": "Вежливая просьба → Could you + V. После could нет to."
       },
       {
         "id": "modals-2-error",
@@ -2603,15 +2683,17 @@
         "id": "modals-3-gap",
         "topic": "modals",
         "type": "gap",
-        "prompt": "You ____ smoke here.",
+        "prompt": "You ____ (запрещено) smoke here.",
         "answer": [
-          "must not"
+          "must not",
+          "cannot"
         ],
         "options": [
           "do not have to",
           "must not"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You must not smoke here."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You must not smoke here.",
+        "why": "Запрет → must not (mustn't). cannot (can't) тоже передаёт «нельзя» и засчитывается. Не путай с do not have to — «не обязательно»."
       },
       {
         "id": "modals-3-dictation",
@@ -2639,7 +2721,8 @@
           "have to",
           "must to"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: I have to work tomorrow."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: I have to work tomorrow.",
+        "why": "Обязанность → have to + V. «must to» не бывает: после must глагол без to (must work)."
       },
       {
         "id": "modals-4-speaking",
@@ -2659,15 +2742,17 @@
         "id": "modals-5-gap",
         "topic": "modals",
         "type": "gap",
-        "prompt": "She ____ read when she was four.",
+        "prompt": "She ____ (умела) read when she was four.",
         "answer": [
-          "could"
+          "could",
+          "was able to"
         ],
         "options": [
           "can to",
           "could"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: She could read when she was four."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: She could read when she was four.",
+        "why": "Умение в прошлом (when she was four) → could. «was able to» тоже верно и засчитывается."
       },
       {
         "id": "modals-5-translate",
@@ -2695,7 +2780,8 @@
           "must not",
           "do not have to"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You do not have to come early."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You do not have to come early.",
+        "why": "Смысл — «можно не приходить рано» → do not have to (не обязательно). must not значило бы запрет: «приходить рано нельзя»."
       },
       {
         "id": "modals-6-order",
@@ -2723,15 +2809,17 @@
         "id": "modals-7-gap",
         "topic": "modals",
         "type": "gap",
-        "prompt": "He ____ wear a uniform.",
+        "prompt": "He ____ (обязан по правилам) wear a uniform.",
         "answer": [
-          "has to"
+          "has to",
+          "must"
         ],
         "options": [
           "have to",
           "has to"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: He has to wear a uniform."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: He has to wear a uniform.",
+        "why": "Обязанность по внешним правилам → has to (с he — has, не have). must тоже передаёт обязанность и засчитывается; must чаще, когда обязанность исходит от говорящего."
       },
       {
         "id": "modals-7-error",
@@ -2759,7 +2847,8 @@
           "must",
           "must to"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: We must be quiet in the library."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: We must be quiet in the library.",
+        "why": "Правило (в библиотеке нужна тишина) → must + V без to: must be."
       },
       {
         "id": "modals-8-dictation",
@@ -2779,7 +2868,7 @@
         "id": "modals-9-gap",
         "topic": "modals",
         "type": "gap",
-        "prompt": "You ____ eat so much sugar.",
+        "prompt": "You ____ (не советую) eat so much sugar.",
         "answer": [
           "should not"
         ],
@@ -2787,7 +2876,8 @@
           "do not should",
           "should not"
         ],
-        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You should not eat so much sugar."
+        "explanation": "modal + V без to | have to + V. Can — умение и возможность; could — умение в прошлом или вежливая просьба. Полное предложение: You should not eat so much sugar.",
+        "why": "Совет «не стоит» → should not (shouldn't) + V без to. must not было бы строгим запретом, а не советом."
       },
       {
         "id": "modals-9-speaking",
@@ -2871,7 +2961,8 @@
           "have never been",
           "never was"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have never been to Canada."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have never been to Canada.",
+        "why": "Опыт за всю жизнь без даты → Present Perfect: have never been (been to — «бывать где-то»)."
       },
       {
         "id": "perfect-0-translate",
@@ -2893,7 +2984,7 @@
         "id": "perfect-1-gap",
         "topic": "perfect",
         "type": "gap",
-        "prompt": "She ____ her work.",
+        "prompt": "She ____ (just / finish) her work.",
         "answer": [
           "has just finished"
         ],
@@ -2901,7 +2992,8 @@
           "have just finished",
           "has just finished"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: She has just finished her work."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: She has just finished her work.",
+        "why": "just = «только что» → Present Perfect: has + just + V3 (finished). just стоит между has и причастием."
       },
       {
         "id": "perfect-1-order",
@@ -2936,7 +3028,8 @@
           "yet",
           "ever"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: Have you ever tried sushi?"
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: Have you ever tried sushi?",
+        "why": "ever — «когда-нибудь» в вопросе об опыте. yet — «уже» о том, что ожидается; обычно стоит в конце фразы."
       },
       {
         "id": "perfect-2-error",
@@ -2956,7 +3049,7 @@
         "id": "perfect-3-gap",
         "topic": "perfect",
         "type": "gap",
-        "prompt": "We have ____ eaten lunch.",
+        "prompt": "We have ____ (уже) eaten lunch.",
         "answer": [
           "already"
         ],
@@ -2964,7 +3057,8 @@
           "yet",
           "already"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: We have already eaten lunch."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: We have already eaten lunch.",
+        "why": "«уже» в утвердительном предложении → already между have и V3. yet ставят в вопросах и отрицаниях, обычно в конце фразы."
       },
       {
         "id": "perfect-3-dictation",
@@ -2992,7 +3086,8 @@
           "yet",
           "already"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: He has not called yet."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: He has not called yet.",
+        "why": "В отрицании в конце фразы → yet: has not called yet. already используют в утверждениях."
       },
       {
         "id": "perfect-4-speaking",
@@ -3012,7 +3107,7 @@
         "id": "perfect-5-gap",
         "topic": "perfect",
         "type": "gap",
-        "prompt": "I ____ my keys.",
+        "prompt": "I ____ (lose) my keys.",
         "answer": [
           "have lost"
         ],
@@ -3020,7 +3115,8 @@
           "have lose",
           "have lost"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have lost my keys."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have lost my keys.",
+        "why": "Результат важен сейчас (ключей нет) → Present Perfect: have lost (lose → lost → lost). Если бы был указан момент (yesterday), нужен был бы Past Simple: lost."
       },
       {
         "id": "perfect-5-translate",
@@ -3049,7 +3145,8 @@
           "has visited",
           "have visited"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: They have visited Paris twice."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: They have visited Paris twice.",
+        "why": "they → have. has — только с he/she/it. twice — опыт, Present Perfect."
       },
       {
         "id": "perfect-6-order",
@@ -3083,7 +3180,8 @@
           "Have",
           "Has"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: Has she arrived yet?"
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: Has she arrived yet?",
+        "why": "Вопрос в Present Perfect начинается с have/has; she → Has. yet в конце — маркер Present Perfect."
       },
       {
         "id": "perfect-7-error",
@@ -3111,7 +3209,8 @@
           "have known",
           "know"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have known him for years."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: I have known him for years.",
+        "why": "for years + состояние длится до сих пор → Present Perfect: have known. know (Present Simple) не передаёт «уже много лет»."
       },
       {
         "id": "perfect-8-dictation",
@@ -3139,7 +3238,8 @@
           "for",
           "since"
         ],
-        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: We have lived here since May."
+        "explanation": "have/has + past participle (V3). Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Полное предложение: We have lived here since May.",
+        "why": "May — точка отсчёта → since. for ставят с периодом: for two years."
       },
       {
         "id": "perfect-9-speaking",
@@ -3223,7 +3323,8 @@
           "saw",
           "have seen"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I saw that film last week."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I saw that film last week.",
+        "why": "last week — указан завершённый момент → Past Simple: saw. С точным прошлым временем Present Perfect не используют."
       },
       {
         "id": "perfect-past-0-translate",
@@ -3252,7 +3353,8 @@
           "Did",
           "Have"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: Have you ever met a famous person?"
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: Have you ever met a famous person?",
+        "why": "ever — опыт за всю жизнь без даты → Present Perfect: Have you ever + V3 (met)."
       },
       {
         "id": "perfect-past-1-order",
@@ -3288,7 +3390,8 @@
           "has moved",
           "moved"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: She moved here in 2020."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: She moved here in 2020.",
+        "why": "in 2020 — конкретный год в прошлом → Past Simple: moved."
       },
       {
         "id": "perfect-past-2-error",
@@ -3308,7 +3411,7 @@
         "id": "perfect-past-3-gap",
         "topic": "perfect-past",
         "type": "gap",
-        "prompt": "I ____ my phone, so I cannot call.",
+        "prompt": "I ____ (lose) my phone, so I cannot call.",
         "answer": [
           "have lost"
         ],
@@ -3316,7 +3419,8 @@
           "have lose",
           "have lost"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I have lost my phone, so I cannot call."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I have lost my phone, so I cannot call.",
+        "why": "Результат в настоящем (so I cannot call — звонить не могу сейчас) → Present Perfect: have lost."
       },
       {
         "id": "perfect-past-3-dictation",
@@ -3344,7 +3448,8 @@
           "did",
           "have"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: When did you start learning English?"
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: When did you start learning English?",
+        "why": "When — вопрос о моменте в прошлом → Past Simple: When did you start…? С When Present Perfect не ставят."
       },
       {
         "id": "perfect-past-4-speaking",
@@ -3364,7 +3469,7 @@
         "id": "perfect-past-5-gap",
         "topic": "perfect-past",
         "type": "gap",
-        "prompt": "We ____ the project yet.",
+        "prompt": "We ____ (not / finish) the project yet.",
         "answer": [
           "have not finished"
         ],
@@ -3372,7 +3477,8 @@
           "did not finish",
           "have not finished"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: We have not finished the project yet."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: We have not finished the project yet.",
+        "why": "yet в отрицании → Present Perfect: have not finished (haven't finished)."
       },
       {
         "id": "perfect-past-5-translate",
@@ -3400,7 +3506,8 @@
           "has gone",
           "went"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: He went to Rome two years ago."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: He went to Rome two years ago.",
+        "why": "two years ago → Past Simple: went. С ago Present Perfect не используют."
       },
       {
         "id": "perfect-past-6-order",
@@ -3428,7 +3535,7 @@
         "id": "perfect-past-7-gap",
         "topic": "perfect-past",
         "type": "gap",
-        "prompt": "I ____ Thai food.",
+        "prompt": "I ____ (never / eat) Thai food.",
         "answer": [
           "have never eaten"
         ],
@@ -3436,7 +3543,8 @@
           "did never eat",
           "have never eaten"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I have never eaten Thai food."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: I have never eaten Thai food.",
+        "why": "Опыт за всю жизнь → Present Perfect; never между have и V3: have never eaten (eat → ate → eaten)."
       },
       {
         "id": "perfect-past-7-error",
@@ -3464,7 +3572,8 @@
           "Did",
           "Have"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: Did you enjoy the concert yesterday?"
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: Did you enjoy the concert yesterday?",
+        "why": "yesterday → Past Simple: Did you enjoy…?"
       },
       {
         "id": "perfect-past-8-dictation",
@@ -3484,7 +3593,7 @@
         "id": "perfect-past-9-gap",
         "topic": "perfect-past",
         "type": "gap",
-        "prompt": "She ____ the tickets.",
+        "prompt": "She ____ (already / book) the tickets.",
         "answer": [
           "has already booked"
         ],
@@ -3492,7 +3601,8 @@
           "have already booked",
           "has already booked"
         ],
-        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: She has already booked the tickets."
+        "explanation": "finished time → V2 | experience/result → have/has + V3. Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Полное предложение: She has already booked the tickets.",
+        "why": "already → Present Perfect: has + already + V3 (booked)."
       },
       {
         "id": "perfect-past-9-speaking",
@@ -3576,7 +3686,8 @@
           "have been studying",
           "have studying"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: I have been studying for two hours."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: I have been studying for two hours.",
+        "why": "Present Perfect Continuous = have/has + been + V-ing; been пропускать нельзя."
       },
       {
         "id": "perfect-continuous-0-translate",
@@ -3597,15 +3708,17 @@
         "id": "perfect-continuous-1-gap",
         "topic": "perfect-continuous",
         "type": "gap",
-        "prompt": "She ____ here since June.",
+        "prompt": "She ____ (work) here since June.",
         "answer": [
-          "has been working"
+          "has been working",
+          "has worked"
         ],
         "options": [
           "has working",
           "has been working"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: She has been working here since June."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: She has been working here since June.",
+        "why": "since June, и она работает до сих пор → has been working. «has worked» тоже верно: с work, live, study обе формы звучат естественно."
       },
       {
         "id": "perfect-continuous-1-order",
@@ -3641,7 +3754,8 @@
           "have waiting",
           "have been waiting"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: We have been waiting for the bus."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: We have been waiting for the bus.",
+        "why": "have + been + V-ing: have been waiting. Без been формы не существует."
       },
       {
         "id": "perfect-continuous-2-error",
@@ -3661,7 +3775,7 @@
         "id": "perfect-continuous-3-gap",
         "topic": "perfect-continuous",
         "type": "gap",
-        "prompt": "It ____ all day.",
+        "prompt": "It ____ (rain) all day.",
         "answer": [
           "has been raining"
         ],
@@ -3669,7 +3783,8 @@
           "have been raining",
           "has been raining"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: It has been raining all day."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: It has been raining all day.",
+        "why": "all day — дождь идёт весь день и всё ещё идёт → Present Perfect Continuous: has been raining."
       },
       {
         "id": "perfect-continuous-3-dictation",
@@ -3697,7 +3812,8 @@
           "been",
           "be"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: Have you been running?"
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: Have you been running?",
+        "why": "Have you been running? — have + been (третья форма be) + V-ing."
       },
       {
         "id": "perfect-continuous-4-speaking",
@@ -3725,7 +3841,8 @@
           "since",
           "for"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: They have been living abroad for a year."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: They have been living abroad for a year.",
+        "why": "a year — период → for. since ставят с точкой отсчёта: since 2023."
       },
       {
         "id": "perfect-continuous-5-translate",
@@ -3753,7 +3870,8 @@
           "for",
           "since"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: He has been learning English since 2023."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: He has been learning English since 2023.",
+        "why": "2023 — точка отсчёта → since. for — с периодом: for two years."
       },
       {
         "id": "perfect-continuous-6-order",
@@ -3781,7 +3899,7 @@
         "id": "perfect-continuous-7-gap",
         "topic": "perfect-continuous",
         "type": "gap",
-        "prompt": "I ____ all morning.",
+        "prompt": "I ____ (cook) all morning.",
         "answer": [
           "have been cooking"
         ],
@@ -3789,7 +3907,8 @@
           "has been cooking",
           "have been cooking"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: I have been cooking all morning."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: I have been cooking all morning.",
+        "why": "all morning — длительное действие до настоящего момента → have been cooking (с I — have)."
       },
       {
         "id": "perfect-continuous-7-error",
@@ -3817,7 +3936,8 @@
           "has not been sleeping",
           "has not sleeping"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: She has not been sleeping well lately."
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: She has not been sleeping well lately.",
+        "why": "Отрицание: has not + been + V-ing → has not been sleeping."
       },
       {
         "id": "perfect-continuous-8-dictation",
@@ -3845,7 +3965,8 @@
           "has",
           "have"
         ],
-        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: How long have you been reading this book?"
+        "explanation": "have/has been + V-ing. Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Полное предложение: How long have you been reading this book?",
+        "why": "Вопрос в Present Perfect Continuous: How long + have + you + been + V-ing; с you — have."
       },
       {
         "id": "perfect-continuous-9-speaking",
@@ -3929,7 +4050,8 @@
           "used to",
           "use to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: I used to live in a village."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: I used to live in a village.",
+        "why": "Утверждение в прошлом → used to + V. use to — только после did / did not."
       },
       {
         "id": "used-to-0-translate",
@@ -3949,7 +4071,7 @@
         "id": "used-to-1-gap",
         "topic": "used-to",
         "type": "gap",
-        "prompt": "She ____ play the piano.",
+        "prompt": "She ____ (раньше, а теперь нет) play the piano.",
         "answer": [
           "used to"
         ],
@@ -3957,7 +4079,8 @@
           "was used",
           "used to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: She used to play the piano."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: She used to play the piano.",
+        "why": "Привычка в прошлом, которой больше нет → used to + V."
       },
       {
         "id": "used-to-1-order",
@@ -3992,7 +4115,8 @@
           "used to",
           "use to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: Did you use to walk to school?"
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: Did you use to walk to school?",
+        "why": "После Did → use to (без -d), как Did you play…?"
       },
       {
         "id": "used-to-2-error",
@@ -4020,7 +4144,8 @@
           "used to",
           "use to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: We did not use to have a car."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: We did not use to have a car.",
+        "why": "После did not окончание -d пропадает: did not use to (как did not play)."
       },
       {
         "id": "used-to-3-dictation",
@@ -4048,7 +4173,8 @@
           "be",
           "being"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: He used to be shy."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: He used to be shy.",
+        "why": "После used to — начальная форма глагола: used to be."
       },
       {
         "id": "used-to-4-speaking",
@@ -4068,7 +4194,7 @@
         "id": "used-to-5-gap",
         "topic": "used-to",
         "type": "gap",
-        "prompt": "They used to ____ us every summer.",
+        "prompt": "They used to ____ (visit) us every summer.",
         "answer": [
           "visit"
         ],
@@ -4076,7 +4202,8 @@
           "visited",
           "visit"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: They used to visit us every summer."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: They used to visit us every summer.",
+        "why": "После used to — начальная форма глагола без окончаний: visit, не visited и не visiting."
       },
       {
         "id": "used-to-5-translate",
@@ -4104,7 +4231,8 @@
           "ate",
           "eat"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: I used to eat a lot of sweets."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: I used to eat a lot of sweets.",
+        "why": "После used to — начальная форма: eat, не ate."
       },
       {
         "id": "used-to-6-order",
@@ -4133,7 +4261,7 @@
         "id": "used-to-7-gap",
         "topic": "used-to",
         "type": "gap",
-        "prompt": "This building ____ be a cinema.",
+        "prompt": "This building ____ (раньше) be a cinema.",
         "answer": [
           "used to"
         ],
@@ -4141,7 +4269,8 @@
           "uses to",
           "used to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: This building used to be a cinema."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: This building used to be a cinema.",
+        "why": "Состояние в прошлом, которое изменилось (раньше был кинотеатр) → used to be."
       },
       {
         "id": "used-to-7-error",
@@ -4169,7 +4298,8 @@
           "work",
           "working"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: My dad used to work at night."
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: My dad used to work at night.",
+        "why": "После used to — начальная форма: work. (be used to + V-ing — другое значение: «привык к».)"
       },
       {
         "id": "used-to-8-dictation",
@@ -4197,7 +4327,8 @@
           "used to",
           "use to"
         ],
-        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: Did she use to wear glasses?"
+        "explanation": "used to + V | did not use to + V. Used to описывает привычки и состояния в прошлом, которые теперь изменились. Полное предложение: Did she use to wear glasses?",
+        "why": "В вопросе с did: Did + подлежащее + use to + V (без -d)."
       },
       {
         "id": "used-to-9-speaking",
@@ -4281,7 +4412,8 @@
           "rains",
           "will rain"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If it rains, we will stay at home."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If it rains, we will stay at home.",
+        "why": "В части с if — Present Simple, хотя речь о будущем: If it rains. will стоит во второй части."
       },
       {
         "id": "first-conditional-0-translate",
@@ -4301,7 +4433,7 @@
         "id": "first-conditional-1-gap",
         "topic": "first-conditional",
         "type": "gap",
-        "prompt": "I will call you if I ____ early.",
+        "prompt": "I will call you if I ____ (arrive) early.",
         "answer": [
           "arrive"
         ],
@@ -4309,7 +4441,8 @@
           "will arrive",
           "arrive"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: I will call you if I arrive early."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: I will call you if I arrive early.",
+        "why": "First conditional: после if — Present Simple, даже если речь о будущем: if I arrive. «if I will arrive» — ошибка."
       },
       {
         "id": "first-conditional-1-order",
@@ -4346,7 +4479,8 @@
           "passed",
           "will pass"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If you study, you will pass the test."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If you study, you will pass the test.",
+        "why": "Главная часть first conditional → will + V: will pass. passed — прошедшее время."
       },
       {
         "id": "first-conditional-2-error",
@@ -4366,7 +4500,7 @@
         "id": "first-conditional-3-gap",
         "topic": "first-conditional",
         "type": "gap",
-        "prompt": "She will be happy if you ____.",
+        "prompt": "She will be happy if you ____ (come).",
         "answer": [
           "come"
         ],
@@ -4374,7 +4508,8 @@
           "will come",
           "come"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: She will be happy if you come."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: She will be happy if you come.",
+        "why": "После if — Present Simple, хотя речь о будущем: if you come. will стоит только в главной части (will be happy)."
       },
       {
         "id": "first-conditional-3-dictation",
@@ -4402,7 +4537,8 @@
           "leave",
           "will leave"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If we leave now, we will catch the train."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If we leave now, we will catch the train.",
+        "why": "После if — Present Simple: if we leave. will в части с if не ставят."
       },
       {
         "id": "first-conditional-4-speaking",
@@ -4430,7 +4566,8 @@
           "if",
           "unless"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: You will be late unless you hurry."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: You will be late unless you hurry.",
+        "why": "unless = if not: «опоздаешь, если не поторопишься». if здесь перевернул бы смысл."
       },
       {
         "id": "first-conditional-5-translate",
@@ -4458,7 +4595,8 @@
           "will have",
           "have"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If I have time, I will help you."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If I have time, I will help you.",
+        "why": "После if — Present Simple: if I have time."
       },
       {
         "id": "first-conditional-6-order",
@@ -4487,7 +4625,7 @@
         "id": "first-conditional-7-gap",
         "topic": "first-conditional",
         "type": "gap",
-        "prompt": "We will go hiking if the weather ____ good.",
+        "prompt": "We will go hiking if the weather ____ (be) good.",
         "answer": [
           "is"
         ],
@@ -4495,7 +4633,8 @@
           "will be",
           "is"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: We will go hiking if the weather is good."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: We will go hiking if the weather is good.",
+        "why": "После if — Present Simple: the weather is good. «will be» в части с if не ставят."
       },
       {
         "id": "first-conditional-7-error",
@@ -4523,7 +4662,8 @@
           "does not call",
           "will not call"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If he does not call, I will send a message."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If he does not call, I will send a message.",
+        "why": "После if — Present Simple и в отрицании: if he does not call."
       },
       {
         "id": "first-conditional-8-dictation",
@@ -4543,15 +4683,17 @@
         "id": "first-conditional-9-gap",
         "topic": "first-conditional",
         "type": "gap",
-        "prompt": "If you heat ice, it ____.",
+        "prompt": "If you heat ice, it ____ (melt).",
         "answer": [
-          "melts"
+          "melts",
+          "will melt"
         ],
         "options": [
           "melt",
           "melts"
         ],
-        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If you heat ice, it melts."
+        "explanation": "If + Present Simple, will + V. Первый тип условных предложений — реальная возможность в будущем. Полное предложение: If you heat ice, it melts.",
+        "why": "Исключение: общий факт, закон природы → zero conditional, Present Simple в обеих частях: it melts. «will melt» тоже понятно и засчитывается, но для фактов нормой считается Present Simple."
       },
       {
         "id": "first-conditional-9-speaking",
@@ -4635,7 +4777,8 @@
           "had",
           "have"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I had more time, I would travel."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I had more time, I would travel.",
+        "why": "Нереальное условие (времени нет) → if + Past Simple: had; во второй части — would + V."
       },
       {
         "id": "second-conditional-0-translate",
@@ -4655,7 +4798,7 @@
         "id": "second-conditional-1-gap",
         "topic": "second-conditional",
         "type": "gap",
-        "prompt": "If I ____ you, I would rest.",
+        "prompt": "If I ____ (be) you, I would rest.",
         "answer": [
           "were"
         ],
@@ -4663,7 +4806,8 @@
           "am",
           "were"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I were you, I would rest."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I were you, I would rest.",
+        "why": "Совет If I were you — устойчивая формула second conditional: were со всеми лицами, в том числе с I. «If I was you» встречается в разговоре, но в этой фразе правильно were."
       },
       {
         "id": "second-conditional-1-order",
@@ -4699,7 +4843,8 @@
           "wins",
           "won"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: She would buy a house if she won the lottery."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: She would buy a house if she won the lottery.",
+        "why": "would buy → second conditional; в части с if — Past Simple: won (win → won)."
       },
       {
         "id": "second-conditional-2-error",
@@ -4719,7 +4864,7 @@
         "id": "second-conditional-3-gap",
         "topic": "second-conditional",
         "type": "gap",
-        "prompt": "If he ____ nearby, we would meet more often.",
+        "prompt": "If he ____ (live) nearby, we would meet more often.",
         "answer": [
           "lived"
         ],
@@ -4727,7 +4872,8 @@
           "lives",
           "lived"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If he lived nearby, we would meet more often."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If he lived nearby, we would meet more often.",
+        "why": "Second conditional (нереальное настоящее): if + Past Simple, would + V. Он живёт далеко, поэтому lived — это нереальность, а не прошлое."
       },
       {
         "id": "second-conditional-3-dictation",
@@ -4755,7 +4901,8 @@
           "would learn",
           "will learn"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: I would learn French if I had time."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: I would learn French if I had time.",
+        "why": "Нереальное условие (if I had time — времени нет) → would + V. will — для реального first conditional."
       },
       {
         "id": "second-conditional-4-speaking",
@@ -4775,7 +4922,7 @@
         "id": "second-conditional-5-gap",
         "topic": "second-conditional",
         "type": "gap",
-        "prompt": "If we had a garden, we ____ vegetables.",
+        "prompt": "If we had a garden, we ____ (grow) vegetables.",
         "answer": [
           "would grow"
         ],
@@ -4783,7 +4930,8 @@
           "will grow",
           "would grow"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If we had a garden, we would grow vegetables."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If we had a garden, we would grow vegetables.",
+        "why": "Нереальное условие (if we had a garden — сада нет) → would + V: would grow. will — для реальных условий first conditional."
       },
       {
         "id": "second-conditional-5-translate",
@@ -4811,7 +4959,8 @@
           "lose",
           "lost"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: What would you do if you lost your phone?"
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: What would you do if you lost your phone?",
+        "why": "would you do → second conditional (воображаемая ситуация); if + Past Simple: lost."
       },
       {
         "id": "second-conditional-6-order",
@@ -4841,15 +4990,17 @@
         "id": "second-conditional-7-gap",
         "topic": "second-conditional",
         "type": "gap",
-        "prompt": "If it ____ warmer, we would swim.",
+        "prompt": "If it ____ (be) warmer, we would swim.",
         "answer": [
-          "were"
+          "were",
+          "was"
         ],
         "options": [
           "is",
           "were"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If it were warmer, we would swim."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If it were warmer, we would swim.",
+        "why": "Нереальное условие → if + were. С it в разговорной речи допустимо и was — засчитывается, но were считается нормой."
       },
       {
         "id": "second-conditional-7-error",
@@ -4877,7 +5028,8 @@
           "worked",
           "works"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: He would be happier if he worked less."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: He would be happier if he worked less.",
+        "why": "would be → second conditional; if + Past Simple: worked."
       },
       {
         "id": "second-conditional-8-dictation",
@@ -4897,7 +5049,7 @@
         "id": "second-conditional-9-gap",
         "topic": "second-conditional",
         "type": "gap",
-        "prompt": "If I ____ fly, I would visit every country.",
+        "prompt": "If I ____ (can) fly, I would visit every country.",
         "answer": [
           "could"
         ],
@@ -4905,7 +5057,8 @@
           "can",
           "could"
         ],
-        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I could fly, I would visit every country."
+        "explanation": "If + Past Simple, would + V. Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Полное предложение: If I could fly, I would visit every country.",
+        "why": "Нереальное условие → прошедшая форма can: could."
       },
       {
         "id": "second-conditional-9-speaking",
@@ -4989,7 +5142,8 @@
           "is spoken",
           "speaks"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: English is spoken in many countries."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: English is spoken in many countries.",
+        "why": "Язык не говорит сам — на нём говорят → пассив: is + V3 (spoken)."
       },
       {
         "id": "passive-0-translate",
@@ -5009,7 +5163,7 @@
         "id": "passive-1-gap",
         "topic": "passive",
         "type": "gap",
-        "prompt": "This bridge ____ in 1990.",
+        "prompt": "This bridge ____ (build) in 1990.",
         "answer": [
           "was built"
         ],
@@ -5017,7 +5171,8 @@
           "built",
           "was built"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: This bridge was built in 1990."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: This bridge was built in 1990.",
+        "why": "Мост не строит сам — его построили → пассив. in 1990 → Past Simple: was + V3 (build → built → built)."
       },
       {
         "id": "passive-1-order",
@@ -5052,7 +5207,8 @@
           "clean",
           "are cleaned"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The rooms are cleaned every day."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The rooms are cleaned every day.",
+        "why": "Комнаты убирают (не они убирают) → пассив: are cleaned; rooms — множественное → are."
       },
       {
         "id": "passive-2-error",
@@ -5072,7 +5228,7 @@
         "id": "passive-3-gap",
         "topic": "passive",
         "type": "gap",
-        "prompt": "My bike ____ yesterday.",
+        "prompt": "My bike ____ (steal) yesterday.",
         "answer": [
           "was stolen"
         ],
@@ -5080,7 +5236,8 @@
           "stole",
           "was stolen"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: My bike was stolen yesterday."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: My bike was stolen yesterday.",
+        "why": "Велосипед украли (действие над ним) → пассив в прошлом: was stolen (steal → stole → stolen)."
       },
       {
         "id": "passive-3-dictation",
@@ -5108,7 +5265,8 @@
           "are made",
           "is made"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: These phones are made in China."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: These phones are made in China.",
+        "why": "phones — множественное число → are made."
       },
       {
         "id": "passive-4-speaking",
@@ -5128,7 +5286,7 @@
         "id": "passive-5-gap",
         "topic": "passive",
         "type": "gap",
-        "prompt": "The letters ____ last week.",
+        "prompt": "The letters ____ (send) last week.",
         "answer": [
           "were sent"
         ],
@@ -5136,7 +5294,8 @@
           "was sent",
           "were sent"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The letters were sent last week."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The letters were sent last week.",
+        "why": "Письма отправили → пассив; letters — множественное число → were sent."
       },
       {
         "id": "passive-5-translate",
@@ -5164,7 +5323,8 @@
           "include",
           "included"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: Is breakfast included?"
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: Is breakfast included?",
+        "why": "Вопрос в пассиве: Is + подлежащее + V3 → included («включён ли завтрак»)."
       },
       {
         "id": "passive-6-order",
@@ -5188,7 +5348,7 @@
         "id": "passive-7-gap",
         "topic": "passive",
         "type": "gap",
-        "prompt": "The window ____ by a ball.",
+        "prompt": "The window ____ (break) by a ball.",
         "answer": [
           "was broken"
         ],
@@ -5196,7 +5356,8 @@
           "was broke",
           "was broken"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The window was broken by a ball."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The window was broken by a ball.",
+        "why": "by a ball — указано, кто сделал → пассив: was + V3 broken (не broke — это вторая форма)."
       },
       {
         "id": "passive-7-error",
@@ -5224,7 +5385,8 @@
           "was written",
           "was wrote"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: This book was written by Jane Austen."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: This book was written by Jane Austen.",
+        "why": "Пассив = be + третья форма: write → wrote → written. wrote — вторая форма."
       },
       {
         "id": "passive-8-dictation",
@@ -5244,7 +5406,7 @@
         "id": "passive-9-gap",
         "topic": "passive",
         "type": "gap",
-        "prompt": "The shop ____ on Sundays.",
+        "prompt": "The shop ____ (close) on Sundays.",
         "answer": [
           "is closed"
         ],
@@ -5252,7 +5414,8 @@
           "are closed",
           "is closed"
         ],
-        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The shop is closed on Sundays."
+        "explanation": "am/is/are + V3 | was/were + V3. Пассив ставит в центр объект действия. Полное предложение: The shop is closed on Sundays.",
+        "why": "Регулярно (on Sundays) → пассив в настоящем; shop — единственное число → is closed."
       },
       {
         "id": "passive-9-speaking",
@@ -5336,7 +5499,8 @@
           "who",
           "which"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: She is the person who helped me."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: She is the person who helped me.",
+        "why": "person — человек → who (или that). which — для предметов."
       },
       {
         "id": "relative-0-translate",
@@ -5358,13 +5522,15 @@
         "type": "gap",
         "prompt": "This is the book ____ I recommended.",
         "answer": [
-          "which"
+          "which",
+          "that"
         ],
         "options": [
           "who",
           "which"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: This is the book which I recommended."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: This is the book which I recommended.",
+        "why": "book — предмет → which или that (оба верны). who — только для людей."
       },
       {
         "id": "relative-1-order",
@@ -5400,7 +5566,8 @@
           "who",
           "where"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: This is the cafe where we met."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: This is the cafe where we met.",
+        "why": "cafe — место, и дальше полное предложение (we met) → where."
       },
       {
         "id": "relative-2-error",
@@ -5422,13 +5589,15 @@
         "type": "gap",
         "prompt": "I know a man ____ speaks five languages.",
         "answer": [
-          "who"
+          "who",
+          "that"
         ],
         "options": [
           "where",
           "who"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: I know a man who speaks five languages."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: I know a man who speaks five languages.",
+        "why": "man — человек → who (that тоже верно и засчитывается). where — для мест."
       },
       {
         "id": "relative-3-dictation",
@@ -5456,7 +5625,8 @@
           "that",
           "who"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The phone that I bought is broken."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The phone that I bought is broken.",
+        "why": "phone — предмет → that (или which). who — только для людей."
       },
       {
         "id": "relative-4-speaking",
@@ -5478,13 +5648,15 @@
         "type": "gap",
         "prompt": "A teacher is someone ____ helps people learn.",
         "answer": [
-          "who"
+          "who",
+          "that"
         ],
         "options": [
           "which",
           "who"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: A teacher is someone who helps people learn."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: A teacher is someone who helps people learn.",
+        "why": "someone — человек → who (that тоже верно). which — для предметов."
       },
       {
         "id": "relative-5-translate",
@@ -5512,7 +5684,8 @@
           "who",
           "where"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The house where I grew up is small."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The house where I grew up is small.",
+        "why": "house — место, где прошло детство (I grew up) → where."
       },
       {
         "id": "relative-6-order",
@@ -5543,13 +5716,15 @@
         "type": "gap",
         "prompt": "I like films ____ make me laugh.",
         "answer": [
-          "which"
+          "which",
+          "that"
         ],
         "options": [
           "where",
           "which"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: I like films which make me laugh."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: I like films which make me laugh.",
+        "why": "films — предметы → which или that (оба верны). where — для мест."
       },
       {
         "id": "relative-7-error",
@@ -5577,7 +5752,8 @@
           "who",
           "which"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The woman who lives next door is a nurse."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: The woman who lives next door is a nurse.",
+        "why": "woman — человек → who (или that). which — для предметов."
       },
       {
         "id": "relative-8-dictation",
@@ -5605,7 +5781,8 @@
           "who",
           "where"
         ],
-        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: That is the park where we play football."
+        "explanation": "person + who/that | thing + which/that | place + where. Определительные придаточные уточняют, о ком или о чём идёт речь. Полное предложение: That is the park where we play football.",
+        "why": "park — место, и дальше полное предложение (we play football) → where."
       },
       {
         "id": "relative-9-speaking",
@@ -5689,7 +5866,8 @@
           "reading",
           "to read"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I enjoy reading in the evening."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I enjoy reading in the evening.",
+        "why": "После enjoy — V-ing: enjoy reading."
       },
       {
         "id": "gerund-0-translate",
@@ -5709,7 +5887,7 @@
         "id": "gerund-1-gap",
         "topic": "gerund",
         "type": "gap",
-        "prompt": "She decided ____ Spanish.",
+        "prompt": "She decided ____ (learn) Spanish.",
         "answer": [
           "to learn"
         ],
@@ -5717,7 +5895,8 @@
           "learning",
           "to learn"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: She decided to learn Spanish."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: She decided to learn Spanish.",
+        "why": "После decide — to + V: decided to learn."
       },
       {
         "id": "gerund-1-order",
@@ -5751,7 +5930,8 @@
           "to clean",
           "cleaning"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: We finished cleaning the kitchen."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: We finished cleaning the kitchen.",
+        "why": "После finish — V-ing: finished cleaning."
       },
       {
         "id": "gerund-2-error",
@@ -5771,7 +5951,7 @@
         "id": "gerund-3-gap",
         "topic": "gerund",
         "type": "gap",
-        "prompt": "He wants ____ a doctor.",
+        "prompt": "He wants ____ (become) a doctor.",
         "answer": [
           "to become"
         ],
@@ -5779,7 +5959,8 @@
           "becoming",
           "to become"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: He wants to become a doctor."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: He wants to become a doctor.",
+        "why": "После want — to + V: wants to become."
       },
       {
         "id": "gerund-3-dictation",
@@ -5807,7 +5988,8 @@
           "eating",
           "to eat"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: Avoid eating too much sugar."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: Avoid eating too much sugar.",
+        "why": "После avoid — V-ing: avoid eating."
       },
       {
         "id": "gerund-4-speaking",
@@ -5827,7 +6009,7 @@
         "id": "gerund-5-gap",
         "topic": "gerund",
         "type": "gap",
-        "prompt": "I hope ____ you soon.",
+        "prompt": "I hope ____ (see) you soon.",
         "answer": [
           "to see"
         ],
@@ -5835,7 +6017,8 @@
           "seeing",
           "to see"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I hope to see you soon."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I hope to see you soon.",
+        "why": "После hope — to + V: hope to see."
       },
       {
         "id": "gerund-5-translate",
@@ -5863,7 +6046,8 @@
           "to learn",
           "learning"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: She is interested in learning languages."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: She is interested in learning languages.",
+        "why": "После предлога (interested in) — V-ing: learning."
       },
       {
         "id": "gerund-6-order",
@@ -5890,7 +6074,7 @@
         "id": "gerund-7-gap",
         "topic": "gerund",
         "type": "gap",
-        "prompt": "They plan ____ next year.",
+        "prompt": "They plan ____ (move) next year.",
         "answer": [
           "to move"
         ],
@@ -5898,7 +6082,8 @@
           "moving",
           "to move"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: They plan to move next year."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: They plan to move next year.",
+        "why": "После plan — to + V: plan to move."
       },
       {
         "id": "gerund-7-error",
@@ -5926,7 +6111,8 @@
           "helping",
           "to help"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: Thank you for helping me."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: Thank you for helping me.",
+        "why": "После предлога for — V-ing: Thank you for helping me."
       },
       {
         "id": "gerund-8-dictation",
@@ -5946,7 +6132,7 @@
         "id": "gerund-9-gap",
         "topic": "gerund",
         "type": "gap",
-        "prompt": "I look forward to ____ you.",
+        "prompt": "I look forward to ____ (meet) you.",
         "answer": [
           "meeting"
         ],
@@ -5954,7 +6140,8 @@
           "meet",
           "meeting"
         ],
-        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I look forward to meeting you."
+        "explanation": "enjoy/avoid/finish + V-ing | want/decide/hope + to V. После enjoy, avoid, finish ставь -ing. Полное предложение: I look forward to meeting you.",
+        "why": "look forward to: здесь to — предлог, после него V-ing → meeting. «look forward to meet» — частая ошибка."
       },
       {
         "id": "gerund-9-speaking",
@@ -6038,7 +6225,8 @@
           "was",
           "is"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She said that she was tired."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She said that she was tired.",
+        "why": "said (прошедшее) → время сдвигается назад: is → was."
       },
       {
         "id": "reported-0-translate",
@@ -6058,7 +6246,7 @@
         "id": "reported-1-gap",
         "topic": "reported",
         "type": "gap",
-        "prompt": "He told me that he ____ swim.",
+        "prompt": "He told me that he ____ (can) swim.",
         "answer": [
           "could"
         ],
@@ -6066,7 +6254,8 @@
           "can",
           "could"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He told me that he could swim."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He told me that he could swim.",
+        "why": "Косвенная речь после told (прошедшее): can сдвигается в could."
       },
       {
         "id": "reported-1-order",
@@ -6102,7 +6291,8 @@
           "will",
           "would"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: They said they would help."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: They said they would help.",
+        "why": "said → will сдвигается в would."
       },
       {
         "id": "reported-2-error",
@@ -6122,7 +6312,7 @@
         "id": "reported-3-gap",
         "topic": "reported",
         "type": "gap",
-        "prompt": "She ____ me that she lived in London.",
+        "prompt": "She ____ (say / tell) me that she lived in London.",
         "answer": [
           "told"
         ],
@@ -6130,7 +6320,8 @@
           "said",
           "told"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She told me that she lived in London."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She told me that she lived in London.",
+        "why": "После глагола сразу указано, кому сказали (me) → tell: told me. say без дополнения-человека: said that… или said to me."
       },
       {
         "id": "reported-3-dictation",
@@ -6158,7 +6349,8 @@
           "had finished",
           "has finished"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He said he had finished the work."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He said he had finished the work.",
+        "why": "said → Present Perfect сдвигается в Past Perfect: has finished → had finished."
       },
       {
         "id": "reported-4-speaking",
@@ -6178,7 +6370,7 @@
         "id": "reported-5-gap",
         "topic": "reported",
         "type": "gap",
-        "prompt": "She asked where ____.",
+        "prompt": "She asked where ____ (I / live).",
         "answer": [
           "I lived"
         ],
@@ -6186,7 +6378,8 @@
           "did I live",
           "I lived"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She asked where I lived."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She asked where I lived.",
+        "why": "Косвенный вопрос — прямой порядок слов (подлежащее + глагол) без did: where I lived."
       },
       {
         "id": "reported-5-translate",
@@ -6214,7 +6407,8 @@
           "is working",
           "was working"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He said he was working."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He said he was working.",
+        "why": "said → Present Continuous сдвигается в Past Continuous: was working."
       },
       {
         "id": "reported-6-order",
@@ -6240,7 +6434,7 @@
         "id": "reported-7-gap",
         "topic": "reported",
         "type": "gap",
-        "prompt": "They ____ us they were ready.",
+        "prompt": "They ____ (say / tell) us they were ready.",
         "answer": [
           "told"
         ],
@@ -6248,7 +6442,8 @@
           "said",
           "told"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: They told us they were ready."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: They told us they were ready.",
+        "why": "Сразу после глагола — кому сказали (us) → told us. said us — ошибка."
       },
       {
         "id": "reported-7-error",
@@ -6276,7 +6471,8 @@
           "the next day",
           "tomorrow"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She said she would call the next day."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: She said she would call the next day.",
+        "why": "В косвенной речи слова времени меняются: tomorrow → the next day."
       },
       {
         "id": "reported-8-dictation",
@@ -6296,7 +6492,7 @@
         "id": "reported-9-gap",
         "topic": "reported",
         "type": "gap",
-        "prompt": "He asked if ____ coffee.",
+        "prompt": "He asked if ____ (I / like) coffee.",
         "answer": [
           "I liked"
         ],
@@ -6304,7 +6500,8 @@
           "did I like",
           "I liked"
         ],
-        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He asked if I liked coffee."
+        "explanation": "said (that) + clause | told + person + clause. В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Полное предложение: He asked if I liked coffee.",
+        "why": "Косвенный вопрос — прямой порядок слов без did: if I liked coffee."
       },
       {
         "id": "reported-9-speaking",
@@ -6388,7 +6585,8 @@
           "turn off",
           "look after"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Please turn off the lights."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Please turn off the lights.",
+        "why": "turn off — выключить (свет, технику). look after — заботиться о ком-то."
       },
       {
         "id": "phrasal-0-translate",
@@ -6408,7 +6606,7 @@
         "id": "phrasal-1-gap",
         "topic": "phrasal",
         "type": "gap",
-        "prompt": "I ____ at seven.",
+        "prompt": "I ____ (встаю) at seven.",
         "answer": [
           "get up"
         ],
@@ -6416,7 +6614,8 @@
           "give up",
           "get up"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: I get up at seven."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: I get up at seven.",
+        "why": "get up — вставать (с кровати). give up — бросать (привычку, попытки)."
       },
       {
         "id": "phrasal-1-order",
@@ -6450,7 +6649,8 @@
           "looks up",
           "looks after"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: She looks after her younger brother."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: She looks after her younger brother.",
+        "why": "look after — присматривать, заботиться (о брате). look up — искать (в словаре)."
       },
       {
         "id": "phrasal-2-error",
@@ -6470,7 +6670,7 @@
         "id": "phrasal-3-gap",
         "topic": "phrasal",
         "type": "gap",
-        "prompt": "Do not ____ learning English.",
+        "prompt": "Do not ____ (бросать) learning English.",
         "answer": [
           "give up"
         ],
@@ -6478,7 +6678,8 @@
           "get up",
           "give up"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Do not give up learning English."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Do not give up learning English.",
+        "why": "give up — бросать, сдаваться: Do not give up learning. get up — вставать."
       },
       {
         "id": "phrasal-3-dictation",
@@ -6506,7 +6707,8 @@
           "Look up",
           "Look after"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Look up the word in a dictionary."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Look up the word in a dictionary.",
+        "why": "look up — найти (слово в словаре). look after — заботиться."
       },
       {
         "id": "phrasal-4-speaking",
@@ -6526,7 +6728,7 @@
         "id": "phrasal-5-gap",
         "topic": "phrasal",
         "type": "gap",
-        "prompt": "Please ____ your coat.",
+        "prompt": "Please ____ (надеть) your coat.",
         "answer": [
           "put on"
         ],
@@ -6534,7 +6736,8 @@
           "take off",
           "put on"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Please put on your coat."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Please put on your coat.",
+        "why": "put on — надевать. take off — снимать."
       },
       {
         "id": "phrasal-5-translate",
@@ -6562,7 +6765,8 @@
           "Turn on",
           "Take off"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Take off your shoes at the door."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Take off your shoes at the door.",
+        "why": "take off — снимать (обувь, одежду). turn on — включать."
       },
       {
         "id": "phrasal-6-order",
@@ -6590,15 +6794,17 @@
         "id": "phrasal-7-gap",
         "topic": "phrasal",
         "type": "gap",
-        "prompt": "I ____ milk.",
+        "prompt": "I ____ (у меня закончилось) milk.",
         "answer": [
-          "ran out of"
+          "ran out of",
+          "have run out of"
         ],
         "options": [
           "looked up",
           "ran out of"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: I ran out of milk."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: I ran out of milk.",
+        "why": "run out of — закончиться (у кого-то): I ran out of milk. «have run out of» тоже верно. look up — искать в словаре."
       },
       {
         "id": "phrasal-7-error",
@@ -6626,7 +6832,8 @@
           "looking forward to",
           "giving up"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: We are looking forward to the holiday."
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: We are looking forward to the holiday.",
+        "why": "look forward to — ждать с нетерпением (отпуска). give up — бросать."
       },
       {
         "id": "phrasal-8-dictation",
@@ -6646,7 +6853,7 @@
         "id": "phrasal-9-gap",
         "topic": "phrasal",
         "type": "gap",
-        "prompt": "Can you ____ at six?",
+        "prompt": "Can you ____ (заехать за мной) at six?",
         "answer": [
           "pick me up"
         ],
@@ -6654,7 +6861,8 @@
           "pick up me",
           "pick me up"
         ],
-        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Can you pick me up at six?"
+        "explanation": "verb + particle | turn it on | look after someone. Фразовый глагол — глагол с частицей, которая часто меняет смысл. Полное предложение: Can you pick me up at six?",
+        "why": "pick up — забрать, заехать за кем-то. Местоимение ставится между частями: pick me up, а не pick up me."
       },
       {
         "id": "phrasal-9-speaking",

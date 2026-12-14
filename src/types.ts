@@ -1,6 +1,6 @@
 export type Skill='Grammar'|'Vocabulary'|'Listening'|'Reading'|'Speaking'|'Writing';
 export type ExerciseType='choice'|'gap'|'order'|'match'|'error'|'translate'|'listening'|'dictation'|'speaking'|'reading'|'writing';
-export interface Exercise {questType?:Quest['type'];id:string;topic:string;type:ExerciseType;prompt:string;answer:string[];options?:string[];audio?:string;text?:string;translation?:string;explanation:string;pairs?:[string,string][];checklist?:string[]}
+export interface Exercise {questType?:Quest['type'];id:string;topic:string;type:ExerciseType;prompt:string;answer:string[];options?:string[];audio?:string;text?:string;translation?:string;explanation:string;/** Item-specific «why»: why the answer fits and why the distractor does not. */why?:string;pairs?:[string,string][];checklist?:string[]}
 export interface Topic {id:string;title:string;level:string;description:string;formula:string;explanation:string;mistakes:string[];examples:{en:string;ru:string}[];exercises:Exercise[]}
 export interface Word {id:string;word:string;ipa:string;translation:string;example:string;theme:string}
 export interface Reading {id:string;title:string;topic:string;text:string;questions:Exercise[]}
