@@ -23,12 +23,17 @@ export default async (request, context) => {
   const key = Netlify.env.get('GEMINI_API_KEY');
   if (!key) return json({error: 'ИИ-учитель ещё не подключён.'}, 503);
 
-  const minute = Math.floor(Date.now() / 60000);
-  const bucket = (context?.ip ?? 'anon') + ':' + minute;
-  const count = (hits.get(bucket) ?? 0) + 1;
-  hits.set(bucket, count);
-  if (hits.size > 5000) hits.clear();
-  if (count > 20) return json({error: 'Слишком много сообщений подряд. Подожди минуту.'}, 429);
+  // Ограничения против чужого использования ключа. Заголовок Origin можно подделать вне браузера,
+  // поэтому держим лимиты на IP (в минуту и в сутки) и общий лимит этого экземпляра функции.
+  const now = Date.now();
+  const minute = Math.floor(now / 60000);
+  const day = Math.floor(now / 86400000);
+  const ip = context?.ip ?? 'anon';
+  const bump = id => { const n = (hits.get(id) ?? 0) + 1; hits.set(id, n); return n; };
+  if (hits.size > 5000) for (const k of hits.keys()) { const [kind, , t] = k.split('|'); if ((kind === 'm' || kind === 'g') && Number(t) !== minute || kind === 'd' && Number(t) !== day) hits.delete(k); }
+  if (bump(`m|${ip}|${minute}`) > 12) return json({error: 'Слишком много сообщений подряд. Подожди минуту.'}, 429);
+  if (bump(`d|${ip}|${day}`) > 300) return json({error: 'На сегодня лимит сообщений ИИ-учителю исчерпан. Попробуй завтра.'}, 429);
+  if (bump(`g||${minute}`) > 120) return json({error: 'ИИ-учитель сейчас перегружен. Попробуй через минуту.'}, 503);
 
   const raw = await request.text();
   if (raw.length > 60000) return json({error: 'Слишком длинный запрос.'}, 413);

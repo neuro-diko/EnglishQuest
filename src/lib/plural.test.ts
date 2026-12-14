@@ -1,0 +1,2 @@
+import {it,expect} from 'vitest';import {plural,count,WORDS,ACTIVE_DAYS} from './plural';
+it('picks Russian forms after numbers',()=>{expect([0,1,2,4,5,11,12,14,21,22,25,101,111,1145].map(n=>plural(n,WORDS))).toEqual(['слов','слово','слова','слова','слов','слов','слов','слов','слово','слова','слов','слово','слов','слов']);expect(count(3,ACTIVE_DAYS)).toBe('3 активных дня');expect(count(1,ACTIVE_DAYS)).toBe('1 активный день')});
