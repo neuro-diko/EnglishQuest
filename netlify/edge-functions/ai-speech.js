@@ -36,10 +36,10 @@ export default async (request, context) => {
     const response = await fetch('https://generativelanguage.googleapis.com/v1beta/interactions', {
       method: 'POST', headers: {'x-goog-api-key': key, 'Content-Type': 'application/json'},
       body: JSON.stringify({model: 'gemini-2.5-flash-preview-tts', input: text, response_modalities: ['audio'], generation_config: {speech_config: [{voice, language: /[а-яё]/i.test(text) && !/[a-z]{3}/i.test(text) ? 'ru-RU' : 'en-US'}]}}),
-      signal: AbortSignal.timeout(40000),
+      signal: AbortSignal.timeout(18000),
     });
     const data = await response.json().catch(() => ({}));
-    if (!response.ok) { console.error('tts', response.status, JSON.stringify(data).slice(0, 300)); return json({error: response.status === 429 ? 'Живой голос на сегодня устал. Включаем голос устройства.' : 'Живой голос сейчас недоступен.'}, response.status === 429 ? 429 : 502); }
+    if (!response.ok) { console.error('tts', response.status, JSON.stringify(data).slice(0, 300)); return json(response.status === 429 ? {error: 'Живой голос на сегодня устал. Включаем голос устройства.', daily: true} : {error: 'Живой голос сейчас недоступен.'}, response.status === 429 ? 429 : 502); }
     const audio = (data.steps ?? []).flatMap(s => s.content ?? []).find(c => c.type === 'audio' && c.data);
     if (!audio) return json({error: 'Живой голос не вернул аудио.'}, 502);
     const pcm = Uint8Array.from(atob(audio.data), c => c.charCodeAt(0));
