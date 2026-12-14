@@ -10,7 +10,7 @@ type Row = { user_id: string; email: string; reminder_time: string; time_zone: s
 const messages = [
   { subject: '🦉 Quest скучает. Пять минут английского?', title: 'Пять минут — и день засчитан', text: 'Не нужно садиться на час. Одно задание, пара слов в словаре — и ты уже ближе к цели, чем вчера.' },
   { subject: '☕ Английский к чаю?', title: 'Маленький шаг на сегодня', text: 'Налей чай, открой EnglishQuest и сделай один квест. Мозг любит короткие и регулярные тренировки.' },
-  { subject: '🧭 Твой путь ждёт следующую станцию', title: 'Продолжим путешествие?', text: 'Ты остановился на полпути — самое время сделать ещё один шаг. Следующее задание уже готово.' },
+  { subject: '🐻 Твой путь ждёт следующую станцию', title: 'Продолжим путешествие?', text: 'Ты остановился на полпути — самое время сделать ещё один шаг. Следующее задание уже готово.' },
   { subject: '💬 Alex из кафе спрашивает, где ты', title: 'Пора поболтать по-английски', text: 'Пара реплик в «Разговорах» — и фразы начнут сами всплывать в голове, когда они нужны.' },
   { subject: '🎯 Минутка для IELTS', title: 'Один шаг к твоему баллу', text: 'Сегодня можно разобрать одно задание или потренировать Speaking с ИИ-учителем. Регулярность решает больше, чем марафоны.' },
 ];
@@ -28,7 +28,7 @@ function html(title: string, text: string, streak: number, siteUrl: string) {
     : '';
   return `<div style="background:#f4f2fb;padding:32px 12px;font-family:Arial,Helvetica,sans-serif">
 <div style="max-width:520px;margin:auto;background:#fff;border-radius:20px;padding:36px 32px;color:#1d2433">
-<p style="margin:0 0 20px;font-size:20px;font-weight:800;color:#1F5BFF">🧭 EnglishQuest</p>
+<p style="margin:0 0 24px"><img src="https://neuro-diko.github.io/EnglishQuest/brand/logo-horizontal.png" alt="EnglishQuest" width="182" height="40" style="display:block;border:0;height:40px;width:auto"></p>
 <h1 style="font-size:24px;line-height:1.25;margin:0 0 14px">${title}</h1>
 <p style="font-size:15px;line-height:1.7;color:#566176;margin:0 0 22px">${text}</p>${streakLine}
 <p style="margin:0 0 28px"><a href="${siteUrl}" style="display:inline-block;background:#1F5BFF;color:#fff;text-decoration:none;padding:14px 22px;border-radius:12px;font-weight:bold;font-size:15px">Продолжить занятие →</a></p>

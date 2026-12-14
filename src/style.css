@@ -34,3 +34,11 @@
 .teacher-talk-control{padding:12px 0}
 .teacher-talk-control button{touch-action:none;user-select:none}
 .teacher-talk-control span{color:var(--muted);font-size:13px}
+
+/* EnglishQuest brand logo */
+.brand-logo{display:block;height:36px;line-height:0}
+.brand-logo img{height:100%;width:auto;display:block}
+.brand-logo .logo-dark{display:none}
+[data-theme=dark] .brand-logo .logo-light{display:none}
+[data-theme=dark] .brand-logo .logo-dark{display:block}
+.mobile-header .brand-logo{height:30px}
