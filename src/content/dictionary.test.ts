@@ -1,0 +1,9 @@
+import {describe,it,expect} from 'vitest';import vocabulary from './words.json';import reading from './reading-words.json';import {normalizeWord,words} from '.';import {mainTranslation,meaningsOf} from '../lib/words';import type {Word} from '../types';
+const POS=['n','v','adj','adv','prep','phr','expr','pron','conj','num','det','int','name'];
+describe('dictionary',()=>{
+ it('every core word has meanings (main first = translation), part of speech and examples',()=>{for(const w of vocabulary as Word[]){expect(w.meanings?.length,w.word).toBeGreaterThanOrEqual(1);expect(w.meanings![0].translation,w.word).toBe(w.translation);expect(w.meanings![0].example,w.word).toBe(w.example);for(const m of w.meanings!){expect(POS,w.word).toContain(m.partOfSpeech);expect(m.translation.length,w.word).toBeGreaterThan(0)}}});
+ it('core words are enriched: synonyms or related words for almost all',()=>{const rich=(vocabulary as Word[]).filter(w=>w.synonyms?.length||w.related?.length).length;expect(rich/vocabulary.length).toBeGreaterThan(.95)});
+ it('homonyms carry a note',()=>{for(const w of words)for(const h of w.homonyms??[])expect(h.word&&h.note,w.word).toBeTruthy()});
+ it('reading words: polysemous ones enriched, main meaning unchanged',()=>{const rich=(reading as Word[]).filter(w=>w.meanings);expect(rich.length).toBeGreaterThanOrEqual(75);for(const w of rich)expect(w.meanings![0].translation).toBe(w.translation)});
+ it('legacy translation keeps working / is derived from meanings',()=>{const w=normalizeWord({id:'x',word:'x',meanings:[{translation:'икс',partOfSpeech:'n'}]} as Word);expect(w.translation).toBe('икс');expect(mainTranslation(w)).toBe('икс');expect(meaningsOf({id:'y',word:'y',translation:'игрек',example:'e',ipa:'',theme:''})).toEqual([{translation:'игрек',partOfSpeech:'',example:'e'}]);for(const w of words)expect(w.translation,w.id).toBeTruthy()});
+});

@@ -11,7 +11,7 @@
     "id": "reading-used",
     "word": "used",
     "ipa": "",
-    "translation": "использовал",
+    "translation": "использовал; used to — раньше (делал)",
     "example": "Emma used to start every morning by checking messages on her phone.",
     "theme": "Чтение"
   },
@@ -21,7 +21,38 @@
     "ipa": "",
     "translation": "к, в; частица инфинитива",
     "example": "Emma used to start every morning by checking messages on her phone.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "к, в; частица инфинитива",
+        "partOfSpeech": "prep",
+        "example": "Emma used to start every morning by checking messages on her phone."
+      },
+      {
+        "translation": "до (времени, места)",
+        "partOfSpeech": "prep",
+        "example": "from nine to five"
+      },
+      {
+        "translation": "(для сравнения) к",
+        "partOfSpeech": "prep",
+        "example": "I prefer tea to coffee."
+      }
+    ],
+    "related": [
+      "into",
+      "towards"
+    ],
+    "homonyms": [
+      {
+        "word": "two",
+        "note": "два (произносится так же)"
+      },
+      {
+        "word": "too",
+        "note": "тоже, слишком (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-start",
@@ -51,9 +82,43 @@
     "id": "reading-by",
     "word": "by",
     "ipa": "",
-    "translation": "около; кем-то",
+    "translation": "с помощью, путём (by + -ing); кем-то; к (сроку)",
     "example": "Emma used to start every morning by checking messages on her phone.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "с помощью, путём (by + -ing); кем-то; к (сроку)",
+        "partOfSpeech": "prep",
+        "example": "Emma used to start every morning by checking messages on her phone."
+      },
+      {
+        "translation": "на (транспорте)",
+        "partOfSpeech": "prep",
+        "example": "by bus"
+      },
+      {
+        "translation": "около, рядом с",
+        "partOfSpeech": "prep",
+        "example": "by the window"
+      }
+    ],
+    "synonyms": [
+      "near",
+      "beside"
+    ],
+    "related": [
+      "nearby"
+    ],
+    "homonyms": [
+      {
+        "word": "buy",
+        "note": "покупать (произносится так же)"
+      },
+      {
+        "word": "bye",
+        "note": "пока (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-checking",
@@ -77,7 +142,28 @@
     "ipa": "",
     "translation": "на",
     "example": "Emma used to start every morning by checking messages on her phone.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "на",
+        "partOfSpeech": "prep",
+        "example": "Emma used to start every morning by checking messages on her phone."
+      },
+      {
+        "translation": "в (о днях)",
+        "partOfSpeech": "prep",
+        "example": "on Monday"
+      },
+      {
+        "translation": "включено",
+        "partOfSpeech": "adv",
+        "example": "The light is on."
+      }
+    ],
+    "related": [
+      "onto",
+      "upon"
+    ]
   },
   {
     "id": "reading-her",
@@ -125,7 +211,34 @@
     "ipa": "",
     "translation": "в",
     "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "в",
+        "partOfSpeech": "prep",
+        "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast."
+      },
+      {
+        "translation": "через (время)",
+        "partOfSpeech": "prep",
+        "example": "in two days"
+      },
+      {
+        "translation": "в (месяце, году)",
+        "partOfSpeech": "prep",
+        "example": "in May"
+      }
+    ],
+    "related": [
+      "inside",
+      "into"
+    ],
+    "homonyms": [
+      {
+        "word": "inn",
+        "note": "гостиница (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-bed",
@@ -141,7 +254,34 @@
     "ipa": "",
     "translation": "для, в течение",
     "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "для, в течение",
+        "partOfSpeech": "prep",
+        "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast."
+      },
+      {
+        "translation": "за (в обмен)",
+        "partOfSpeech": "prep",
+        "example": "I paid ten dollars for it."
+      },
+      {
+        "translation": "ради, для",
+        "partOfSpeech": "prep",
+        "example": "This is for you."
+      }
+    ],
+    "related": [
+      "since",
+      "during"
+    ],
+    "homonyms": [
+      {
+        "word": "four",
+        "note": "четыре (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-twenty",
@@ -189,7 +329,32 @@
     "ipa": "",
     "translation": "работать, работа",
     "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "работать, работа",
+        "partOfSpeech": "v",
+        "example": "She often stayed in bed for twenty minutes and then rushed to work without breakfast."
+      },
+      {
+        "translation": "произведение",
+        "partOfSpeech": "n",
+        "example": "a work of art"
+      },
+      {
+        "translation": "работать, действовать (о механизме)",
+        "partOfSpeech": "v",
+        "example": "The lift doesn't work."
+      }
+    ],
+    "synonyms": [
+      "job",
+      "labour"
+    ],
+    "related": [
+      "worker",
+      "homework"
+    ]
   },
   {
     "id": "reading-without",
@@ -205,7 +370,32 @@
     "ipa": "",
     "translation": "последний, прошлый",
     "example": "Last month, she decided to try a different routine.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "последний, прошлый",
+        "partOfSpeech": "adj",
+        "example": "Last month, she decided to try a different routine."
+      },
+      {
+        "translation": "длиться",
+        "partOfSpeech": "v",
+        "example": "The film lasts two hours."
+      },
+      {
+        "translation": "в последний раз",
+        "partOfSpeech": "adv",
+        "example": "When did you last see him?"
+      }
+    ],
+    "synonyms": [
+      "final",
+      "previous"
+    ],
+    "related": [
+      "lasting",
+      "latest"
+    ]
   },
   {
     "id": "reading-month",
@@ -229,7 +419,31 @@
     "ipa": "",
     "translation": "пробовать",
     "example": "Last month, she decided to try a different routine.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "пробовать",
+        "partOfSpeech": "v",
+        "example": "Last month, she decided to try a different routine."
+      },
+      {
+        "translation": "примерять (try on)",
+        "partOfSpeech": "v",
+        "example": "Try on this jacket."
+      },
+      {
+        "translation": "попытка",
+        "partOfSpeech": "n",
+        "example": "Give it a try."
+      }
+    ],
+    "synonyms": [
+      "attempt"
+    ],
+    "related": [
+      "try out",
+      "trial"
+    ]
   },
   {
     "id": "reading-a",
@@ -261,7 +475,27 @@
     "ipa": "",
     "translation": "уходить, оставлять",
     "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "уходить, оставлять",
+        "partOfSpeech": "v",
+        "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed."
+      },
+      {
+        "translation": "листья (мн. ч. от leaf)",
+        "partOfSpeech": "n",
+        "example": "autumn leaves"
+      }
+    ],
+    "synonyms": [
+      "depart",
+      "go"
+    ],
+    "related": [
+      "leave",
+      "left"
+    ]
   },
   {
     "id": "reading-the",
@@ -277,7 +511,23 @@
     "ipa": "",
     "translation": "у, в",
     "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "у, в",
+        "partOfSpeech": "prep",
+        "example": "Now she leaves her phone in the kitchen at night and puts a book beside her bed."
+      },
+      {
+        "translation": "в (о времени)",
+        "partOfSpeech": "prep",
+        "example": "at seven o'clock"
+      }
+    ],
+    "related": [
+      "in",
+      "on"
+    ]
   },
   {
     "id": "reading-night",
@@ -333,7 +583,32 @@
     "ipa": "",
     "translation": "получать, становиться",
     "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "получать, становиться",
+        "partOfSpeech": "v",
+        "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water."
+      },
+      {
+        "translation": "добираться",
+        "partOfSpeech": "v",
+        "example": "How do you get to work?"
+      },
+      {
+        "translation": "понимать (разг.)",
+        "partOfSpeech": "v",
+        "example": "I don't get it."
+      }
+    ],
+    "synonyms": [
+      "become",
+      "receive"
+    ],
+    "related": [
+      "get up",
+      "get on"
+    ]
   },
   {
     "id": "reading-up",
@@ -341,7 +616,28 @@
     "ipa": "",
     "translation": "вверх",
     "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "вверх",
+        "partOfSpeech": "adv",
+        "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water."
+      },
+      {
+        "translation": "до конца (eat up, use up)",
+        "partOfSpeech": "adv",
+        "example": "Eat it up."
+      },
+      {
+        "translation": "вставший, не спящий",
+        "partOfSpeech": "adj",
+        "example": "Are you up?"
+      }
+    ],
+    "related": [
+      "down",
+      "upstairs"
+    ]
   },
   {
     "id": "reading-opens",
@@ -373,7 +669,23 @@
     "ipa": "",
     "translation": "стекло, стакан",
     "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "стекло, стакан",
+        "partOfSpeech": "n",
+        "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water."
+      },
+      {
+        "translation": "очки (glasses, мн. ч.)",
+        "partOfSpeech": "n",
+        "example": "reading glasses"
+      }
+    ],
+    "related": [
+      "window",
+      "cup"
+    ]
   },
   {
     "id": "reading-of",
@@ -381,7 +693,18 @@
     "ipa": "",
     "translation": "из; принадлежность",
     "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "из; принадлежность",
+        "partOfSpeech": "prep",
+        "example": "When the alarm rings, she gets up, opens the curtains and drinks a glass of water."
+      }
+    ],
+    "related": [
+      "from",
+      "about"
+    ]
   },
   {
     "id": "reading-water",
@@ -397,7 +720,32 @@
     "ipa": "",
     "translation": "делать, создавать",
     "example": "Then she makes breakfast and sits near the window.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "делать, создавать",
+        "partOfSpeech": "v",
+        "example": "Then she makes breakfast and sits near the window."
+      },
+      {
+        "translation": "заставлять",
+        "partOfSpeech": "v",
+        "example": "She made me laugh."
+      },
+      {
+        "translation": "зарабатывать",
+        "partOfSpeech": "v",
+        "example": "He makes a lot of money."
+      }
+    ],
+    "synonyms": [
+      "create",
+      "do"
+    ],
+    "related": [
+      "make up",
+      "maker"
+    ]
   },
   {
     "id": "reading-sits",
@@ -477,7 +825,38 @@
     "ipa": "",
     "translation": "проверять",
     "example": "She does not check her messages until she has finished eating.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "проверять",
+        "partOfSpeech": "v",
+        "example": "She does not check her messages until she has finished eating."
+      },
+      {
+        "translation": "проверка",
+        "partOfSpeech": "n",
+        "example": "a security check"
+      },
+      {
+        "translation": "счёт (амер.)",
+        "partOfSpeech": "n",
+        "example": "Can I have the check?"
+      }
+    ],
+    "synonyms": [
+      "inspect",
+      "test"
+    ],
+    "related": [
+      "check in",
+      "check out"
+    ],
+    "homonyms": [
+      {
+        "word": "cheque",
+        "note": "чек (банковский, произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-until",
@@ -541,7 +920,31 @@
     "ipa": "",
     "translation": "тот, что",
     "example": "Emma worried that she might miss something important.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "тот, что",
+        "partOfSpeech": "pron",
+        "example": "Emma worried that she might miss something important."
+      },
+      {
+        "translation": "что (союз)",
+        "partOfSpeech": "conj",
+        "example": "I know that he is right."
+      },
+      {
+        "translation": "который",
+        "partOfSpeech": "pron",
+        "example": "the book that I read"
+      }
+    ],
+    "synonyms": [
+      "which"
+    ],
+    "related": [
+      "this",
+      "those"
+    ]
   },
   {
     "id": "reading-might",
@@ -549,7 +952,27 @@
     "ipa": "",
     "translation": "возможно; мог бы",
     "example": "Emma worried that she might miss something important.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "возможно; мог бы",
+        "partOfSpeech": "v",
+        "example": "Emma worried that she might miss something important."
+      },
+      {
+        "translation": "мощь, сила",
+        "partOfSpeech": "n",
+        "example": "with all his might"
+      }
+    ],
+    "synonyms": [
+      "may",
+      "could"
+    ],
+    "related": [
+      "maybe",
+      "possibly"
+    ]
   },
   {
     "id": "reading-something",
@@ -613,7 +1036,38 @@
     "ipa": "",
     "translation": "путь, способ",
     "example": "After a week, however, she noticed that she felt calmer on the way to work.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "путь, способ",
+        "partOfSpeech": "n",
+        "example": "After a week, however, she noticed that she felt calmer on the way to work."
+      },
+      {
+        "translation": "способ",
+        "partOfSpeech": "n",
+        "example": "the best way to learn"
+      },
+      {
+        "translation": "намного (разг.)",
+        "partOfSpeech": "adv",
+        "example": "way too expensive"
+      }
+    ],
+    "synonyms": [
+      "path",
+      "method"
+    ],
+    "related": [
+      "road",
+      "route"
+    ],
+    "homonyms": [
+      {
+        "word": "weigh",
+        "note": "взвешивать (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-still",
@@ -621,7 +1075,31 @@
     "ipa": "",
     "translation": "всё ещё",
     "example": "She still has busy days, but her mornings are no longer a race.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "всё ещё",
+        "partOfSpeech": "adv",
+        "example": "She still has busy days, but her mornings are no longer a race."
+      },
+      {
+        "translation": "неподвижный, тихий",
+        "partOfSpeech": "adj",
+        "example": "Sit still!"
+      },
+      {
+        "translation": "тем не менее",
+        "partOfSpeech": "adv",
+        "example": "It was hard. Still, we did it."
+      }
+    ],
+    "synonyms": [
+      "yet"
+    ],
+    "related": [
+      "already",
+      "stillness"
+    ]
   },
   {
     "id": "reading-days",
@@ -661,7 +1139,30 @@
     "ipa": "",
     "translation": "нет, никакой",
     "example": "She still has busy days, but her mornings are no longer a race.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "нет, никакой",
+        "partOfSpeech": "det",
+        "example": "She still has busy days, but her mornings are no longer a race."
+      },
+      {
+        "translation": "нет (ответ)",
+        "partOfSpeech": "int",
+        "example": "No, thanks."
+      }
+    ],
+    "related": [
+      "not",
+      "none",
+      "nobody"
+    ],
+    "homonyms": [
+      {
+        "word": "know",
+        "note": "знать (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-longer",
@@ -677,7 +1178,32 @@
     "ipa": "",
     "translation": "гонка",
     "example": "She still has busy days, but her mornings are no longer a race.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "гонка",
+        "partOfSpeech": "n",
+        "example": "She still has busy days, but her mornings are no longer a race."
+      },
+      {
+        "translation": "раса",
+        "partOfSpeech": "n",
+        "example": "the human race"
+      },
+      {
+        "translation": "мчаться",
+        "partOfSpeech": "v",
+        "example": "We raced to the station."
+      }
+    ],
+    "synonyms": [
+      "competition",
+      "contest"
+    ],
+    "related": [
+      "runner",
+      "racing"
+    ]
   },
   {
     "id": "reading-this",
@@ -763,9 +1289,33 @@
     "id": "reading-changes",
     "word": "changes",
     "ipa": "",
-    "translation": "сдача",
+    "translation": "изменения",
     "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "изменения",
+        "partOfSpeech": "n",
+        "example": "She knows that small changes are easier to keep than a completely new lifestyle."
+      },
+      {
+        "translation": "меняет(ся)",
+        "partOfSpeech": "v",
+        "example": "Everything changes."
+      },
+      {
+        "translation": "сдача (change, ед. ч.)",
+        "partOfSpeech": "n",
+        "example": "Keep the change."
+      }
+    ],
+    "synonyms": [
+      "alterations"
+    ],
+    "related": [
+      "exchange",
+      "change"
+    ]
   },
   {
     "id": "reading-easier",
@@ -781,7 +1331,32 @@
     "ipa": "",
     "translation": "хранить",
     "example": "She knows that small changes are easier to keep than a completely new lifestyle.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "хранить",
+        "partOfSpeech": "v",
+        "example": "She knows that small changes are easier to keep than a completely new lifestyle."
+      },
+      {
+        "translation": "продолжать (keep doing)",
+        "partOfSpeech": "v",
+        "example": "Keep going!"
+      },
+      {
+        "translation": "держать (обещание)",
+        "partOfSpeech": "v",
+        "example": "keep a promise"
+      }
+    ],
+    "synonyms": [
+      "hold",
+      "store"
+    ],
+    "related": [
+      "keeper",
+      "keep up"
+    ]
   },
   {
     "id": "reading-than",
@@ -941,7 +1516,38 @@
     "ipa": "",
     "translation": "табло, доска",
     "example": "The information board showed platform four, so he went there and bought a coffee.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "табло, доска",
+        "partOfSpeech": "n",
+        "example": "The information board showed platform four, so he went there and bought a coffee."
+      },
+      {
+        "translation": "садиться (на поезд, самолёт)",
+        "partOfSpeech": "v",
+        "example": "Passengers are boarding now."
+      },
+      {
+        "translation": "правление, совет",
+        "partOfSpeech": "n",
+        "example": "the board of directors"
+      }
+    ],
+    "synonyms": [
+      "panel",
+      "notice board"
+    ],
+    "related": [
+      "boarding pass",
+      "aboard"
+    ],
+    "homonyms": [
+      {
+        "word": "bored",
+        "note": "скучающий (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-showed",
@@ -973,7 +1579,37 @@
     "ipa": "",
     "translation": "так, поэтому",
     "example": "The information board showed platform four, so he went there and bought a coffee.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "так, поэтому",
+        "partOfSpeech": "adv",
+        "example": "The information board showed platform four, so he went there and bought a coffee."
+      },
+      {
+        "translation": "поэтому",
+        "partOfSpeech": "conj",
+        "example": "It rained, so we stayed home."
+      },
+      {
+        "translation": "так, настолько",
+        "partOfSpeech": "adv",
+        "example": "so beautiful"
+      }
+    ],
+    "synonyms": [
+      "therefore",
+      "very"
+    ],
+    "related": [
+      "such"
+    ],
+    "homonyms": [
+      {
+        "word": "sew",
+        "note": "шить (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-went",
@@ -1005,7 +1641,31 @@
     "ipa": "",
     "translation": "пока",
     "example": "While he was waiting, he listened to a podcast through his headphones.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "пока",
+        "partOfSpeech": "conj",
+        "example": "While he was waiting, he listened to a podcast through his headphones."
+      },
+      {
+        "translation": "некоторое время",
+        "partOfSpeech": "n",
+        "example": "for a while"
+      },
+      {
+        "translation": "тогда как",
+        "partOfSpeech": "conj",
+        "example": "I like tea, while she likes coffee."
+      }
+    ],
+    "synonyms": [
+      "whereas",
+      "when"
+    ],
+    "related": [
+      "during"
+    ]
   },
   {
     "id": "reading-was",
@@ -1157,7 +1817,31 @@
     "ipa": "",
     "translation": "ушёл; левый",
     "example": "A station worker explained that his train had left from platform two five minutes earlier.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "ушёл; левый",
+        "partOfSpeech": "v",
+        "example": "A station worker explained that his train had left from platform two five minutes earlier."
+      },
+      {
+        "translation": "левый",
+        "partOfSpeech": "adj",
+        "example": "my left hand"
+      },
+      {
+        "translation": "оставшийся",
+        "partOfSpeech": "adj",
+        "example": "There is no milk left."
+      }
+    ],
+    "synonyms": [
+      "departed"
+    ],
+    "related": [
+      "leave",
+      "right"
+    ]
   },
   {
     "id": "reading-two",
@@ -1237,7 +1921,37 @@
     "ipa": "",
     "translation": "брать",
     "example": "She checked his ticket and said he could take the next train without paying again.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "брать",
+        "partOfSpeech": "v",
+        "example": "She checked his ticket and said he could take the next train without paying again."
+      },
+      {
+        "translation": "занимать (о времени)",
+        "partOfSpeech": "v",
+        "example": "It takes an hour."
+      },
+      {
+        "translation": "принимать (лекарство)",
+        "partOfSpeech": "v",
+        "example": "Take this pill."
+      },
+      {
+        "translation": "сдавать (экзамен)",
+        "partOfSpeech": "v",
+        "example": "take an exam"
+      }
+    ],
+    "synonyms": [
+      "bring",
+      "carry"
+    ],
+    "related": [
+      "take off",
+      "take up"
+    ]
   },
   {
     "id": "reading-next",
@@ -1269,7 +1983,27 @@
     "ipa": "",
     "translation": "позвонил, назвал",
     "example": "Leo called his cousin and explained the delay.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "позвонил, назвал",
+        "partOfSpeech": "v",
+        "example": "Leo called his cousin and explained the delay."
+      },
+      {
+        "translation": "назвал",
+        "partOfSpeech": "v",
+        "example": "They called the baby Anna."
+      }
+    ],
+    "synonyms": [
+      "phoned",
+      "named"
+    ],
+    "related": [
+      "call",
+      "name"
+    ]
   },
   {
     "id": "reading-spent",
@@ -1277,7 +2011,26 @@
     "ipa": "",
     "translation": "провёл, потратил",
     "example": "He spent the next forty minutes reading a book near the information board.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "провёл, потратил",
+        "partOfSpeech": "v",
+        "example": "He spent the next forty minutes reading a book near the information board."
+      },
+      {
+        "translation": "потратил",
+        "partOfSpeech": "v",
+        "example": "I spent all my money."
+      }
+    ],
+    "synonyms": [
+      "used"
+    ],
+    "related": [
+      "spend",
+      "money"
+    ]
   },
   {
     "id": "reading-forty",
@@ -1309,7 +2062,26 @@
     "ipa": "",
     "translation": "хранил",
     "example": "This time, he kept his headphones in his bag.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "хранил",
+        "partOfSpeech": "v",
+        "example": "This time, he kept his headphones in his bag."
+      },
+      {
+        "translation": "продолжал",
+        "partOfSpeech": "v",
+        "example": "She kept talking."
+      }
+    ],
+    "synonyms": [
+      "held",
+      "stored"
+    ],
+    "related": [
+      "keep"
+    ]
   },
   {
     "id": "reading-bag",
@@ -1357,7 +2129,32 @@
     "ipa": "",
     "translation": "над; более",
     "example": "His cousin met him at the station, and they laughed about the mistake over lunch.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "над; более",
+        "partOfSpeech": "prep",
+        "example": "His cousin met him at the station, and they laughed about the mistake over lunch."
+      },
+      {
+        "translation": "закончено",
+        "partOfSpeech": "adv",
+        "example": "The game is over."
+      },
+      {
+        "translation": "более",
+        "partOfSpeech": "prep",
+        "example": "over 100 people"
+      }
+    ],
+    "synonyms": [
+      "above",
+      "more than"
+    ],
+    "related": [
+      "overall",
+      "under"
+    ]
   },
   {
     "id": "reading-checks",
@@ -1381,13 +2178,38 @@
     "ipa": "",
     "translation": "земля",
     "example": "There is an empty piece of land behind Nina's building.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "земля",
+        "partOfSpeech": "n",
+        "example": "There is an empty piece of land behind Nina's building."
+      },
+      {
+        "translation": "приземляться",
+        "partOfSpeech": "v",
+        "example": "The plane landed safely."
+      },
+      {
+        "translation": "страна",
+        "partOfSpeech": "n",
+        "example": "a foreign land"
+      }
+    ],
+    "synonyms": [
+      "ground",
+      "earth"
+    ],
+    "related": [
+      "landing",
+      "island"
+    ]
   },
   {
     "id": "reading-nina's",
     "word": "nina's",
     "ipa": "",
-    "translation": "принадлежащий Нина",
+    "translation": "Нины",
     "example": "There is an empty piece of land behind Nina's building.",
     "theme": "Чтение"
   },
@@ -1571,7 +2393,7 @@
     "id": "reading-building's",
     "word": "building's",
     "ipa": "",
-    "translation": "принадлежащий здание",
+    "translation": "здания",
     "example": "They met in the building's entrance hall and made a simple plan.",
     "theme": "Чтение"
   },
@@ -1613,7 +2435,26 @@
     "ipa": "",
     "translation": "чистить, чистый",
     "example": "Next Saturday, they are meeting at nine to clean the space.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "чистить, чистый",
+        "partOfSpeech": "adj",
+        "example": "Next Saturday, they are meeting at nine to clean the space."
+      },
+      {
+        "translation": "чистить, убирать",
+        "partOfSpeech": "v",
+        "example": "clean the room"
+      }
+    ],
+    "synonyms": [
+      "tidy"
+    ],
+    "related": [
+      "cleaner",
+      "dirty"
+    ]
   },
   {
     "id": "reading-space",
@@ -1685,7 +2526,28 @@
     "ipa": "",
     "translation": "будет; показатель будущего",
     "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "будет; показатель будущего",
+        "partOfSpeech": "v",
+        "example": "A local shop has agreed to give them some wooden boxes, and Nina's brother will bring tools."
+      },
+      {
+        "translation": "воля",
+        "partOfSpeech": "n",
+        "example": "free will"
+      },
+      {
+        "translation": "завещание",
+        "partOfSpeech": "n",
+        "example": "He left a will."
+      }
+    ],
+    "related": [
+      "would",
+      "shall"
+    ]
   },
   {
     "id": "reading-bring",
@@ -1813,7 +2675,26 @@
     "ipa": "",
     "translation": "мочь, уметь",
     "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "мочь, уметь",
+        "partOfSpeech": "v",
+        "example": "Each family will look after one box, but everyone can share the vegetables when they are ready."
+      },
+      {
+        "translation": "банка (консервная)",
+        "partOfSpeech": "n",
+        "example": "a can of beans"
+      }
+    ],
+    "synonyms": [
+      "be able to"
+    ],
+    "related": [
+      "could",
+      "cannot"
+    ]
   },
   {
     "id": "reading-vegetables",
@@ -1829,7 +2710,20 @@
     "ipa": "",
     "translation": "готовый",
     "example": "Each family will look after one box, but everyone can share the vegetables when they are ready.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "готовый",
+        "partOfSpeech": "adj",
+        "example": "Each family will look after one box, but everyone can share the vegetables when they are ready."
+      }
+    ],
+    "related": [
+      "already"
+    ],
+    "synonyms": [
+      "prepared"
+    ]
   },
   {
     "id": "reading-older",
@@ -1853,7 +2747,26 @@
     "ipa": "",
     "translation": "тяжёлый",
     "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "тяжёлый",
+        "partOfSpeech": "adj",
+        "example": "Some older neighbours cannot do heavy work, so they will organise tea and sandwiches for the volunteers."
+      },
+      {
+        "translation": "сильный (о дожде, движении)",
+        "partOfSpeech": "adj",
+        "example": "heavy rain"
+      }
+    ],
+    "synonyms": [
+      "weighty"
+    ],
+    "related": [
+      "weight",
+      "light"
+    ]
   },
   {
     "id": "reading-organise",
@@ -1909,7 +2822,32 @@
     "ipa": "",
     "translation": "получать, становиться",
     "example": "Nina hopes the garden will help people get to know each other.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "получать, становиться",
+        "partOfSpeech": "v",
+        "example": "Nina hopes the garden will help people get to know each other."
+      },
+      {
+        "translation": "добираться",
+        "partOfSpeech": "v",
+        "example": "get home"
+      },
+      {
+        "translation": "покупать, доставать",
+        "partOfSpeech": "v",
+        "example": "I'll get some milk."
+      }
+    ],
+    "synonyms": [
+      "receive",
+      "become"
+    ],
+    "related": [
+      "get up",
+      "get on"
+    ]
   },
   {
     "id": "reading-know",
@@ -2069,7 +3007,23 @@
     "ipa": "",
     "translation": "много",
     "example": "Sam enjoys cooking, but he used to throw away a lot of food.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "много",
+        "partOfSpeech": "n",
+        "example": "Sam enjoys cooking, but he used to throw away a lot of food."
+      },
+      {
+        "translation": "участок; лот",
+        "partOfSpeech": "n",
+        "example": "a parking lot"
+      }
+    ],
+    "related": [
+      "a lot of",
+      "lots"
+    ]
   },
   {
     "id": "reading-food",
@@ -2277,7 +3231,27 @@
     "ipa": "",
     "translation": "свободный, бесплатный",
     "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "свободный, бесплатный",
+        "partOfSpeech": "adj",
+        "example": "Now Sam plans four meals each week and leaves the other evenings free for leftovers or dinner with friends."
+      },
+      {
+        "translation": "освобождать",
+        "partOfSpeech": "v",
+        "example": "free the prisoners"
+      }
+    ],
+    "synonyms": [
+      "available",
+      "without charge"
+    ],
+    "related": [
+      "freedom",
+      "freely"
+    ]
   },
   {
     "id": "reading-leftovers",
@@ -2349,7 +3323,26 @@
     "ipa": "",
     "translation": "значить",
     "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "значить",
+        "partOfSpeech": "v",
+        "example": "This does not mean he never wastes anything, but his shopping bills are lower."
+      },
+      {
+        "translation": "скупой; злой",
+        "partOfSpeech": "adj",
+        "example": "Don't be mean."
+      }
+    ],
+    "synonyms": [
+      "signify"
+    ],
+    "related": [
+      "meaning",
+      "means"
+    ]
   },
   {
     "id": "reading-wastes",
@@ -2381,7 +3374,26 @@
     "ipa": "",
     "translation": "счёт",
     "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "счёт",
+        "partOfSpeech": "n",
+        "example": "This does not mean he never wastes anything, but his shopping bills are lower."
+      },
+      {
+        "translation": "законопроекты",
+        "partOfSpeech": "n",
+        "example": "new bills in parliament"
+      }
+    ],
+    "synonyms": [
+      "invoices"
+    ],
+    "related": [
+      "pay",
+      "receipt"
+    ]
   },
   {
     "id": "reading-lower",
@@ -2389,7 +3401,26 @@
     "ipa": "",
     "translation": "ниже",
     "example": "This does not mean he never wastes anything, but his shopping bills are lower.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "ниже",
+        "partOfSpeech": "adj",
+        "example": "This does not mean he never wastes anything, but his shopping bills are lower."
+      },
+      {
+        "translation": "снижать, опускать",
+        "partOfSpeech": "v",
+        "example": "lower the price"
+      }
+    ],
+    "synonyms": [
+      "reduce"
+    ],
+    "related": [
+      "low",
+      "higher"
+    ]
   },
   {
     "id": "reading-discovered",
@@ -2413,7 +3444,26 @@
     "ipa": "",
     "translation": "скорее",
     "example": "He has discovered that planning makes cooking easier rather than less interesting.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "скорее",
+        "partOfSpeech": "adv",
+        "example": "He has discovered that planning makes cooking easier rather than less interesting."
+      },
+      {
+        "translation": "довольно",
+        "partOfSpeech": "adv",
+        "example": "rather cold"
+      }
+    ],
+    "synonyms": [
+      "quite",
+      "instead"
+    ],
+    "related": [
+      "would rather"
+    ]
   },
   {
     "id": "reading-less",
@@ -2523,7 +3573,7 @@
     "id": "reading-been",
     "word": "been",
     "ipa": "",
-    "translation": "бывший (третья форма be)",
+    "translation": "был (третья форма be)",
     "example": "She likes her job, but recently she has been getting headaches in the afternoon.",
     "theme": "Чтение"
   },
@@ -2621,7 +3671,28 @@
     "ipa": "",
     "translation": "даже",
     "example": "However, she felt even more tired by the evening.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "даже",
+        "partOfSpeech": "adv",
+        "example": "However, she felt even more tired by the evening."
+      },
+      {
+        "translation": "ровный",
+        "partOfSpeech": "adj",
+        "example": "an even surface"
+      },
+      {
+        "translation": "чётный",
+        "partOfSpeech": "adj",
+        "example": "an even number"
+      }
+    ],
+    "related": [
+      "evenly",
+      "odd"
+    ]
   },
   {
     "id": "reading-more",
@@ -2693,7 +3764,26 @@
     "ipa": "",
     "translation": "короткий",
     "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "короткий",
+        "partOfSpeech": "adj",
+        "example": "The nurse suggested taking regular short breaks, drinking water and looking away from the screen."
+      },
+      {
+        "translation": "невысокий",
+        "partOfSpeech": "adj",
+        "example": "a short man"
+      }
+    ],
+    "synonyms": [
+      "brief"
+    ],
+    "related": [
+      "shorten",
+      "long"
+    ]
   },
   {
     "id": "reading-breaks",
@@ -2717,7 +3807,32 @@
     "ipa": "",
     "translation": "устанавливать",
     "example": "Maya decided to set a quiet reminder every hour.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "устанавливать",
+        "partOfSpeech": "v",
+        "example": "Maya decided to set a quiet reminder every hour."
+      },
+      {
+        "translation": "набор, комплект",
+        "partOfSpeech": "n",
+        "example": "a set of tools"
+      },
+      {
+        "translation": "садиться (о солнце)",
+        "partOfSpeech": "v",
+        "example": "The sun sets at eight."
+      }
+    ],
+    "synonyms": [
+      "put",
+      "place"
+    ],
+    "related": [
+      "setting",
+      "sunset"
+    ]
   },
   {
     "id": "reading-reminder",
@@ -2741,7 +3856,31 @@
     "ipa": "",
     "translation": "стоять",
     "example": "When it rings, she stands up, stretches and walks around her flat.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "стоять",
+        "partOfSpeech": "v",
+        "example": "When it rings, she stands up, stretches and walks around her flat."
+      },
+      {
+        "translation": "терпеть (can't stand)",
+        "partOfSpeech": "v",
+        "example": "I can't stand noise."
+      },
+      {
+        "translation": "стенд, киоск",
+        "partOfSpeech": "n",
+        "example": "a market stand"
+      }
+    ],
+    "synonyms": [
+      "rises"
+    ],
+    "related": [
+      "stand up",
+      "standing"
+    ]
   },
   {
     "id": "reading-stretches",
@@ -2773,7 +3912,31 @@
     "ipa": "",
     "translation": "квартира",
     "example": "When it rings, she stands up, stretches and walks around her flat.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "квартира",
+        "partOfSpeech": "n",
+        "example": "When it rings, she stands up, stretches and walks around her flat."
+      },
+      {
+        "translation": "плоский, ровный",
+        "partOfSpeech": "adj",
+        "example": "a flat roof"
+      },
+      {
+        "translation": "спущенный (о шине)",
+        "partOfSpeech": "adj",
+        "example": "a flat tyre"
+      }
+    ],
+    "synonyms": [
+      "apartment"
+    ],
+    "related": [
+      "flatmate",
+      "floor"
+    ]
   },
   {
     "id": "reading-eats",
@@ -2845,7 +4008,32 @@
     "ipa": "",
     "translation": "часть",
     "example": "She still has deadlines, but she understands that resting is part of working well.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "часть",
+        "partOfSpeech": "n",
+        "example": "She still has deadlines, but she understands that resting is part of working well."
+      },
+      {
+        "translation": "роль",
+        "partOfSpeech": "n",
+        "example": "She played the part of Juliet."
+      },
+      {
+        "translation": "расставаться",
+        "partOfSpeech": "v",
+        "example": "They parted as friends."
+      }
+    ],
+    "synonyms": [
+      "piece",
+      "section"
+    ],
+    "related": [
+      "partly",
+      "partial"
+    ]
   },
   {
     "id": "reading-well",
@@ -2853,7 +4041,37 @@
     "ipa": "",
     "translation": "хорошо",
     "example": "She still has deadlines, but she understands that resting is part of working well.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "хорошо",
+        "partOfSpeech": "adv",
+        "example": "She still has deadlines, but she understands that resting is part of working well."
+      },
+      {
+        "translation": "колодец",
+        "partOfSpeech": "n",
+        "example": "a deep well"
+      },
+      {
+        "translation": "ну",
+        "partOfSpeech": "int",
+        "example": "Well, I don't know."
+      },
+      {
+        "translation": "здоровый",
+        "partOfSpeech": "adj",
+        "example": "I don't feel well."
+      }
+    ],
+    "synonyms": [
+      "fine",
+      "good"
+    ],
+    "related": [
+      "better",
+      "best"
+    ]
   },
   {
     "id": "reading-reminds",
@@ -2901,7 +4119,26 @@
     "ipa": "",
     "translation": "тёплый",
     "example": "Oliver needed a warm jacket for a winter trip.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "тёплый",
+        "partOfSpeech": "adj",
+        "example": "Oliver needed a warm jacket for a winter trip."
+      },
+      {
+        "translation": "согревать",
+        "partOfSpeech": "v",
+        "example": "warm your hands"
+      }
+    ],
+    "synonyms": [
+      "hot"
+    ],
+    "related": [
+      "warmth",
+      "cool"
+    ]
   },
   {
     "id": "reading-jacket",
@@ -2941,7 +4178,26 @@
     "ipa": "",
     "translation": "магазин",
     "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "магазин",
+        "partOfSpeech": "n",
+        "example": "He first visited a large department store, where the cheapest jacket he liked cost more than he wanted to spend."
+      },
+      {
+        "translation": "хранить",
+        "partOfSpeech": "v",
+        "example": "Store it in a cool place."
+      }
+    ],
+    "synonyms": [
+      "shop"
+    ],
+    "related": [
+      "storage",
+      "department store"
+    ]
   },
   {
     "id": "reading-cheapest",
@@ -3005,7 +4261,29 @@
     "ipa": "",
     "translation": "рука",
     "example": "On his way home, he noticed a small second-hand shop.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "рука",
+        "partOfSpeech": "n",
+        "example": "On his way home, he noticed a small second-hand shop."
+      },
+      {
+        "translation": "передавать",
+        "partOfSpeech": "v",
+        "example": "Hand me the book."
+      },
+      {
+        "translation": "стрелка (часов)",
+        "partOfSpeech": "n",
+        "example": "the hour hand"
+      }
+    ],
+    "related": [
+      "handle",
+      "handy",
+      "handbag"
+    ]
   },
   {
     "id": "reading-walked",
@@ -3021,7 +4299,38 @@
     "ipa": "",
     "translation": "мимо, прошлое",
     "example": "He had walked past it many times without going inside.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "мимо, прошлое",
+        "partOfSpeech": "prep",
+        "example": "He had walked past it many times without going inside."
+      },
+      {
+        "translation": "прошлое",
+        "partOfSpeech": "n",
+        "example": "in the past"
+      },
+      {
+        "translation": "прошлый",
+        "partOfSpeech": "adj",
+        "example": "the past week"
+      }
+    ],
+    "synonyms": [
+      "by",
+      "beyond"
+    ],
+    "related": [
+      "passed",
+      "history"
+    ],
+    "homonyms": [
+      {
+        "word": "passed",
+        "note": "прошёл (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-times",
@@ -3085,7 +4394,26 @@
     "ipa": "",
     "translation": "тёмный",
     "example": "One dark green jacket fitted perfectly.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "тёмный",
+        "partOfSpeech": "adj",
+        "example": "One dark green jacket fitted perfectly."
+      },
+      {
+        "translation": "темнота",
+        "partOfSpeech": "n",
+        "example": "afraid of the dark"
+      }
+    ],
+    "synonyms": [
+      "dim"
+    ],
+    "related": [
+      "darkness",
+      "light"
+    ]
   },
   {
     "id": "reading-green",
@@ -3101,7 +4429,26 @@
     "ipa": "",
     "translation": "подошёл по размеру",
     "example": "One dark green jacket fitted perfectly.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "подошёл по размеру",
+        "partOfSpeech": "v",
+        "example": "One dark green jacket fitted perfectly."
+      },
+      {
+        "translation": "встроенный",
+        "partOfSpeech": "adj",
+        "example": "a fitted kitchen"
+      }
+    ],
+    "synonyms": [
+      "suited"
+    ],
+    "related": [
+      "fit",
+      "size"
+    ]
   },
   {
     "id": "reading-perfectly",
@@ -3117,7 +4464,26 @@
     "ipa": "",
     "translation": "легче по весу",
     "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "легче по весу",
+        "partOfSpeech": "adj",
+        "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket."
+      },
+      {
+        "translation": "зажигалка",
+        "partOfSpeech": "n",
+        "example": "a cigarette lighter"
+      }
+    ],
+    "synonyms": [
+      "less heavy"
+    ],
+    "related": [
+      "light",
+      "heavy"
+    ]
   },
   {
     "id": "reading-coat",
@@ -3133,7 +4499,31 @@
     "ipa": "",
     "translation": "только что, просто",
     "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "только что, просто",
+        "partOfSpeech": "adv",
+        "example": "It was lighter than his old coat but just as warm, and it cost less than half the price of the new jacket."
+      },
+      {
+        "translation": "просто",
+        "partOfSpeech": "adv",
+        "example": "It's just a game."
+      },
+      {
+        "translation": "справедливый",
+        "partOfSpeech": "adj",
+        "example": "a just decision"
+      }
+    ],
+    "synonyms": [
+      "only",
+      "recently"
+    ],
+    "related": [
+      "justice"
+    ]
   },
   {
     "id": "reading-sleeve",
@@ -3277,15 +4667,53 @@
     "ipa": "",
     "translation": "выполнять, полный",
     "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "выполнять, полный",
+        "partOfSpeech": "v",
+        "example": "She could complete grammar exercises easily, yet real conversations made her nervous."
+      },
+      {
+        "translation": "полный, целый",
+        "partOfSpeech": "adj",
+        "example": "the complete works"
+      }
+    ],
+    "synonyms": [
+      "finish"
+    ],
+    "related": [
+      "completely",
+      "incomplete"
+    ]
   },
   {
     "id": "reading-exercises",
     "word": "exercises",
     "ipa": "",
-    "translation": "физическая нагрузка",
+    "translation": "упражнения",
     "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "упражнения",
+        "partOfSpeech": "n",
+        "example": "She could complete grammar exercises easily, yet real conversations made her nervous."
+      },
+      {
+        "translation": "физические упражнения",
+        "partOfSpeech": "n",
+        "example": "Do these exercises every morning."
+      }
+    ],
+    "synonyms": [
+      "tasks"
+    ],
+    "related": [
+      "exercise",
+      "practise"
+    ]
   },
   {
     "id": "reading-easily",
@@ -3301,7 +4729,26 @@
     "ipa": "",
     "translation": "ещё, уже",
     "example": "She could complete grammar exercises easily, yet real conversations made her nervous.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "ещё, уже",
+        "partOfSpeech": "adv",
+        "example": "She could complete grammar exercises easily, yet real conversations made her nervous."
+      },
+      {
+        "translation": "однако",
+        "partOfSpeech": "conj",
+        "example": "simple yet effective"
+      }
+    ],
+    "synonyms": [
+      "still",
+      "already"
+    ],
+    "related": [
+      "not yet"
+    ]
   },
   {
     "id": "reading-real",
@@ -3443,7 +4890,7 @@
     "id": "reading-lasted",
     "word": "lasted",
     "ipa": "",
-    "translation": "последний, прошлый",
+    "translation": "длился",
     "example": "The conversation lasted less than two minutes, but Anna felt proud for the rest of the day.",
     "theme": "Чтение"
   },
@@ -3485,7 +4932,27 @@
     "ipa": "",
     "translation": "с тех пор, с",
     "example": "Since then, she has started practising short conversations aloud at home.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "с тех пор, с",
+        "partOfSpeech": "prep",
+        "example": "Since then, she has started practising short conversations aloud at home."
+      },
+      {
+        "translation": "так как",
+        "partOfSpeech": "conj",
+        "example": "Since it's late, let's go."
+      }
+    ],
+    "synonyms": [
+      "from",
+      "because"
+    ],
+    "related": [
+      "for",
+      "ago"
+    ]
   },
   {
     "id": "reading-practising",
@@ -3605,7 +5072,28 @@
     "ipa": "",
     "translation": "прочь; выключено",
     "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "прочь; выключено",
+        "partOfSpeech": "adv",
+        "example": "On Saturday morning, they set off on a walk and soon realised that nobody remembered the name of the cafe where they had planned to have lunch."
+      },
+      {
+        "translation": "выключено",
+        "partOfSpeech": "adv",
+        "example": "The TV is off."
+      },
+      {
+        "translation": "в отпуске, выходной",
+        "partOfSpeech": "adv",
+        "example": "I'm off tomorrow."
+      }
+    ],
+    "related": [
+      "turn off",
+      "take off"
+    ]
   },
   {
     "id": "reading-realised",
@@ -3757,7 +5245,31 @@
     "ipa": "",
     "translation": "назад; спина",
     "example": "He drew a simple map on the back of a receipt.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "назад; спина",
+        "partOfSpeech": "adv",
+        "example": "He drew a simple map on the back of a receipt."
+      },
+      {
+        "translation": "спина",
+        "partOfSpeech": "n",
+        "example": "My back hurts."
+      },
+      {
+        "translation": "поддерживать",
+        "partOfSpeech": "v",
+        "example": "We back your plan."
+      }
+    ],
+    "synonyms": [
+      "behind"
+    ],
+    "related": [
+      "return",
+      "backpack"
+    ]
   },
   {
     "id": "reading-path",
@@ -3859,7 +5371,7 @@
     "id": "reading-partner's",
     "word": "partner's",
     "ipa": "",
-    "translation": "принадлежащий партнёр",
+    "translation": "партнёра",
     "example": "Daniel wanted to learn enough Spanish to visit his partner's family.",
     "theme": "Чтение"
   },
@@ -3997,7 +5509,26 @@
     "ipa": "",
     "translation": "использовать",
     "example": "Instead, he chose words he could use in real conversations about food, family and travel.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "использовать",
+        "partOfSpeech": "v",
+        "example": "Instead, he chose words he could use in real conversations about food, family and travel."
+      },
+      {
+        "translation": "[juːs] польза, использование",
+        "partOfSpeech": "n",
+        "example": "It's no use."
+      }
+    ],
+    "synonyms": [
+      "apply"
+    ],
+    "related": [
+      "useful",
+      "used to"
+    ]
   },
   {
     "id": "reading-travel",
@@ -4117,7 +5648,31 @@
     "ipa": "",
     "translation": "однажды, один раз",
     "example": "A new repair club is held at the town library once a month.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "однажды, один раз",
+        "partOfSpeech": "adv",
+        "example": "A new repair club is held at the town library once a month."
+      },
+      {
+        "translation": "как только",
+        "partOfSpeech": "conj",
+        "example": "Once you finish, call me."
+      },
+      {
+        "translation": "когда-то",
+        "partOfSpeech": "adv",
+        "example": "He once lived here."
+      }
+    ],
+    "synonyms": [
+      "one time"
+    ],
+    "related": [
+      "twice",
+      "at once"
+    ]
   },
   {
     "id": "reading-visitors",
@@ -4205,7 +5760,26 @@
     "ipa": "",
     "translation": "починенный",
     "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "починенный",
+        "partOfSpeech": "adj",
+        "example": "The club does not promise that everything can be fixed, and visitors are asked not to bring large or dangerous electrical equipment."
+      },
+      {
+        "translation": "фиксированный",
+        "partOfSpeech": "adj",
+        "example": "a fixed price"
+      }
+    ],
+    "synonyms": [
+      "repaired"
+    ],
+    "related": [
+      "fix",
+      "mend"
+    ]
   },
   {
     "id": "reading-dangerous",
@@ -4259,7 +5833,7 @@
     "id": "reading-child's",
     "word": "child's",
     "ipa": "",
-    "translation": "принадлежащий ребёнок",
+    "translation": "ребёнка",
     "example": "Last month, twelve objects were repaired, including a child's favourite toy train.",
     "theme": "Чтение"
   },
@@ -4277,7 +5851,27 @@
     "ipa": "",
     "translation": "правило",
     "example": "The most important rule is that owners must stay and help.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "правило",
+        "partOfSpeech": "n",
+        "example": "The most important rule is that owners must stay and help."
+      },
+      {
+        "translation": "править",
+        "partOfSpeech": "v",
+        "example": "The king ruled for 40 years."
+      }
+    ],
+    "synonyms": [
+      "law",
+      "principle"
+    ],
+    "related": [
+      "ruler",
+      "rules"
+    ]
   },
   {
     "id": "reading-owners",
@@ -4301,7 +5895,26 @@
     "ipa": "",
     "translation": "оставаться",
     "example": "The most important rule is that owners must stay and help.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "оставаться",
+        "partOfSpeech": "v",
+        "example": "The most important rule is that owners must stay and help."
+      },
+      {
+        "translation": "пребывание",
+        "partOfSpeech": "n",
+        "example": "a short stay"
+      }
+    ],
+    "synonyms": [
+      "remain"
+    ],
+    "related": [
+      "stay up",
+      "stay in"
+    ]
   },
   {
     "id": "reading-shown",
@@ -4485,7 +6098,27 @@
     "ipa": "",
     "translation": "записывать",
     "example": "They have asked volunteers to record what they find and where they find it.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "записывать",
+        "partOfSpeech": "v",
+        "example": "They have asked volunteers to record what they find and where they find it."
+      },
+      {
+        "translation": "[ˈrekɔːd] запись; рекорд",
+        "partOfSpeech": "n",
+        "example": "a world record"
+      }
+    ],
+    "synonyms": [
+      "write down",
+      "register"
+    ],
+    "related": [
+      "recording",
+      "recorder"
+    ]
   },
   {
     "id": "reading-comes",
@@ -4557,7 +6190,31 @@
     "ipa": "",
     "translation": "вести",
     "example": "However, they believe that useful information can lead to practical changes.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "вести",
+        "partOfSpeech": "v",
+        "example": "However, they believe that useful information can lead to practical changes."
+      },
+      {
+        "translation": "[led] свинец",
+        "partOfSpeech": "n",
+        "example": "lead pipes"
+      },
+      {
+        "translation": "приводить к",
+        "partOfSpeech": "v",
+        "example": "It led to problems."
+      }
+    ],
+    "synonyms": [
+      "guide"
+    ],
+    "related": [
+      "leader",
+      "leadership"
+    ]
   },
   {
     "id": "reading-ten",
@@ -4589,7 +6246,32 @@
     "ipa": "",
     "translation": "носить",
     "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "носить",
+        "partOfSpeech": "v",
+        "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water."
+      },
+      {
+        "translation": "изнашивать(ся)",
+        "partOfSpeech": "v",
+        "example": "The carpet is worn."
+      }
+    ],
+    "synonyms": [
+      "have on"
+    ],
+    "related": [
+      "wore",
+      "worn"
+    ],
+    "homonyms": [
+      {
+        "word": "where",
+        "note": "где (произносится так же)"
+      }
+    ]
   },
   {
     "id": "reading-strong",
@@ -4597,7 +6279,26 @@
     "ipa": "",
     "translation": "сильный",
     "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "сильный",
+        "partOfSpeech": "adj",
+        "example": "Gloves and bags will be provided, but everyone should wear strong shoes and bring water."
+      },
+      {
+        "translation": "крепкий (о чае, кофе)",
+        "partOfSpeech": "adj",
+        "example": "strong coffee"
+      }
+    ],
+    "synonyms": [
+      "powerful"
+    ],
+    "related": [
+      "strength",
+      "weak"
+    ]
   },
   {
     "id": "reading-shoes",
@@ -4717,7 +6418,25 @@
     "ipa": "",
     "translation": "прямо",
     "example": "Her colleagues were friendly, but most of them went straight home after the working day.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "прямо",
+        "partOfSpeech": "adv",
+        "example": "Her colleagues were friendly, but most of them went straight home after the working day."
+      },
+      {
+        "translation": "прямой",
+        "partOfSpeech": "adj",
+        "example": "a straight line"
+      }
+    ],
+    "synonyms": [
+      "directly"
+    ],
+    "related": [
+      "straighten"
+    ]
   },
   {
     "id": "reading-alone",
@@ -4741,7 +6460,32 @@
     "ipa": "",
     "translation": "замечать; объявление",
     "example": "Then she saw a notice for a weekend walking group at the local library.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "замечать; объявление",
+        "partOfSpeech": "v",
+        "example": "Then she saw a notice for a weekend walking group at the local library."
+      },
+      {
+        "translation": "объявление",
+        "partOfSpeech": "n",
+        "example": "a notice on the wall"
+      },
+      {
+        "translation": "предупреждение",
+        "partOfSpeech": "n",
+        "example": "at short notice"
+      }
+    ],
+    "synonyms": [
+      "see",
+      "spot"
+    ],
+    "related": [
+      "noticeable",
+      "note"
+    ]
   },
   {
     "id": "reading-joining",
@@ -4821,7 +6565,26 @@
     "ipa": "",
     "translation": "сидеть",
     "example": "They stopped at a cafe where everyone could sit together.",
-    "theme": "Чтение"
+    "theme": "Чтение",
+    "meanings": [
+      {
+        "translation": "сидеть",
+        "partOfSpeech": "v",
+        "example": "They stopped at a cafe where everyone could sit together."
+      },
+      {
+        "translation": "сдавать (экзамен, брит.)",
+        "partOfSpeech": "v",
+        "example": "sit an exam"
+      }
+    ],
+    "synonyms": [
+      "be seated"
+    ],
+    "related": [
+      "seat",
+      "sit down"
+    ]
   },
   {
     "id": "reading-few",

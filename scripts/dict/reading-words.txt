@@ -1,0 +1,81 @@
+# word|pos|extra meanings|synonyms|related|homonyms — frequent and polysemous words from the reading texts first.
+to|prep|prep~до (времени, места)~from nine to five;;prep~(для сравнения) к~I prefer tea to coffee.||into,towards|two~два (произносится так же);;too~тоже, слишком (произносится так же)
+by|prep|prep~на (транспорте)~by bus;;prep~около, рядом с~by the window|near,beside|nearby|buy~покупать (произносится так же);;bye~пока (произносится так же)
+on|prep|prep~в (о днях)~on Monday;;adv~включено~The light is on.||onto,upon|
+in|prep|prep~через (время)~in two days;;prep~в (месяце, году)~in May||inside,into|inn~гостиница (произносится так же)
+for|prep|prep~за (в обмен)~I paid ten dollars for it.;;prep~ради, для~This is for you.||since,during|four~четыре (произносится так же)
+work|v|n~произведение~a work of art;;v~работать, действовать (о механизме)~The lift doesn't work.|job,labour|worker,homework|
+last|adj|v~длиться~The film lasts two hours.;;adv~в последний раз~When did you last see him?|final,previous|lasting,latest|
+try|v|v~примерять (try on)~Try on this jacket.;;n~попытка~Give it a try.|attempt|try out,trial|
+leaves|v|n~листья (мн. ч. от leaf)~autumn leaves|depart,go|leave,left|
+at|prep|prep~в (о времени)~at seven o'clock||in,on|
+gets|v|v~добираться~How do you get to work?;;v~понимать (разг.)~I don't get it.|become,receive|get up,get on|
+up|adv|adv~до конца (eat up, use up)~Eat it up.;;adj~вставший, не спящий~Are you up?||down,upstairs|
+glass|n|n~очки (glasses, мн. ч.)~reading glasses||window,cup|
+of|prep|||from,about|
+makes|v|v~заставлять~She made me laugh.;;v~зарабатывать~He makes a lot of money.|create,do|make up,maker|
+check|v|n~проверка~a security check;;n~счёт (амер.)~Can I have the check?|inspect,test|check in,check out|cheque~чек (банковский, произносится так же)
+that|pron|conj~что (союз)~I know that he is right.;;pron~который~the book that I read|which|this,those|
+might|v|n~мощь, сила~with all his might|may,could|maybe,possibly|
+way|n|n~способ~the best way to learn;;adv~намного (разг.)~way too expensive|path,method|road,route|weigh~взвешивать (произносится так же)
+still|adv|adj~неподвижный, тихий~Sit still!;;adv~тем не менее~It was hard. Still, we did it.|yet|already,stillness|
+no|det|int~нет (ответ)~No, thanks.||not,none,nobody|know~знать (произносится так же)
+race|n|n~раса~the human race;;v~мчаться~We raced to the station.|competition,contest|runner,racing|
+keep|v|v~продолжать (keep doing)~Keep going!;;v~держать (обещание)~keep a promise|hold,store|keeper,keep up|
+changes|n|v~меняет(ся)~Everything changes.;;n~сдача (change, ед. ч.)~Keep the change.|alterations|exchange,change|
+board|n|v~садиться (на поезд, самолёт)~Passengers are boarding now.;;n~правление, совет~the board of directors|panel,notice board|boarding pass,aboard|bored~скучающий (произносится так же)
+so|adv|conj~поэтому~It rained, so we stayed home.;;adv~так, настолько~so beautiful|therefore,very|such|sew~шить (произносится так же)
+while|conj|n~некоторое время~for a while;;conj~тогда как~I like tea, while she likes coffee.|whereas,when|during|
+take|v|v~занимать (о времени)~It takes an hour.;;v~принимать (лекарство)~Take this pill.;;v~сдавать (экзамен)~take an exam|bring,carry|take off,take up|
+left|v|adj~левый~my left hand;;adj~оставшийся~There is no milk left.|departed|leave,right|
+over|prep|adv~закончено~The game is over.;;prep~более~over 100 people|above,more than|overall,under|
+called|v|v~назвал~They called the baby Anna.|phoned,named|call,name|
+spent|v|v~потратил~I spent all my money.|used|spend,money|
+kept|v|v~продолжал~She kept talking.|held,stored|keep|
+land|n|v~приземляться~The plane landed safely.;;n~страна~a foreign land|ground,earth|landing,island|
+will|v|n~воля~free will;;n~завещание~He left a will.||would,shall|
+can|v|n~банка (консервная)~a can of beans|be able to|could,cannot|
+get|v|v~добираться~get home;;v~покупать, доставать~I'll get some milk.|receive,become|get up,get on|
+set|v|n~набор, комплект~a set of tools;;v~садиться (о солнце)~The sun sets at eight.|put,place|setting,sunset|
+stands|v|v~терпеть (can't stand)~I can't stand noise.;;n~стенд, киоск~a market stand|rises|stand up,standing|
+flat|n|adj~плоский, ровный~a flat roof;;adj~спущенный (о шине)~a flat tyre|apartment|flatmate,floor|
+store|n|v~хранить~Store it in a cool place.|shop|storage,department store|
+hand|n|v~передавать~Hand me the book.;;n~стрелка (часов)~the hour hand||handle,handy,handbag|
+past|prep|n~прошлое~in the past;;adj~прошлый~the past week|by,beyond|passed,history|passed~прошёл (произносится так же)
+just|adv|adv~просто~It's just a game.;;adj~справедливый~a just decision|only,recently|justice|
+complete|v|adj~полный, целый~the complete works|finish|completely,incomplete|
+exercises|n|n~физические упражнения~Do these exercises every morning.|tasks|exercise,practise|
+yet|adv|conj~однако~simple yet effective|still,already|not yet|
+mean|v|adj~скупой; злой~Don't be mean.|signify|meaning,means|
+lot|n|n~участок; лот~a parking lot||a lot of,lots|
+free|adj|v~освобождать~free the prisoners|available,without charge|freedom,freely|
+bills|n|n~законопроекты~new bills in parliament|invoices|pay,receipt|
+lower|adj|v~снижать, опускать~lower the price|reduce|low,higher|
+rather|adv|adv~довольно~rather cold|quite,instead|would rather|
+even|adv|adj~ровный~an even surface;;adj~чётный~an even number||evenly,odd|
+well|adv|n~колодец~a deep well;;int~ну~Well, I don't know.;;adj~здоровый~I don't feel well.|fine,good|better,best|
+back|adv|n~спина~My back hurts.;;v~поддерживать~We back your plan.|behind|return,backpack|
+off|adv|adv~выключено~The TV is off.;;adv~в отпуске, выходной~I'm off tomorrow.||turn off,take off|
+notice|v|n~объявление~a notice on the wall;;n~предупреждение~at short notice|see,spot|noticeable,note|
+record|v|n~[ˈrekɔːd] запись; рекорд~a world record|write down,register|recording,recorder|
+wear|v|v~изнашивать(ся)~The carpet is worn.|have on|wore,worn|where~где (произносится так же)
+lead|v|n~[led] свинец~lead pipes;;v~приводить к~It led to problems.|guide|leader,leadership|
+stay|v|n~пребывание~a short stay|remain|stay up,stay in|
+fixed|adj|adj~фиксированный~a fixed price|repaired|fix,mend|
+rule|n|v~править~The king ruled for 40 years.|law,principle|ruler,rules|
+use|v|n~[juːs] польза, использование~It's no use.|apply|useful,used to|
+once|adv|conj~как только~Once you finish, call me.;;adv~когда-то~He once lived here.|one time|twice,at once|
+since|prep|conj~так как~Since it's late, let's go.|from,because|for,ago|
+part|n|n~роль~She played the part of Juliet.;;v~расставаться~They parted as friends.|piece,section|partly,partial|
+sit|v|v~сдавать (экзамен, брит.)~sit an exam|be seated|seat,sit down|
+lighter|adj|n~зажигалка~a cigarette lighter|less heavy|light,heavy|
+fitted|v|adj~встроенный~a fitted kitchen|suited|fit,size|
+dark|adj|n~темнота~afraid of the dark|dim|darkness,light|
+heavy|adj|adj~сильный (о дожде, движении)~heavy rain|weighty|weight,light|
+clean|adj|v~чистить, убирать~clean the room|tidy|cleaner,dirty|
+strong|adj|adj~крепкий (о чае, кофе)~strong coffee|powerful|strength,weak|
+short|adj|adj~невысокий~a short man|brief|shorten,long|
+warm|adj|v~согревать~warm your hands|hot|warmth,cool|
+straight|adv|adj~прямой~a straight line|directly|straighten|
+ready|adj||prepared|already|
+

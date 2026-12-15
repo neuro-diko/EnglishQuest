@@ -2,7 +2,9 @@ import examVocabulary from './ielts/vocabulary.json';
 import readingVocabulary from './reading-words.json';
 import grammar from './grammar.json';import vocabulary from './words.json';import texts from './readings.json';import audio from './listening.json';import prompts from './writing.json';import route from './modules.json';
 import type {Topic,Word,Reading,Exercise,Module} from '../types';import bank from './placement.json';import type {PlacementQuestion} from '../lib/placement';
-export const topics=grammar as Topic[];export const words=[...vocabulary,...readingVocabulary,...examVocabulary] as Word[];export const readings=texts as Reading[];export const listening=audio as Exercise[];export const writing=prompts as Exercise[];export const modules=route as Module[];
+export const topics=grammar as Topic[];/** Legacy `translation` is kept; when a word only has meanings, translation is derived from meanings[0]. */
+export function normalizeWord(w:Partial<Word>&Pick<Word,'id'|'word'>):Word{const translation=w.translation||w.meanings?.[0]?.translation||'';return {ipa:'',example:'',theme:'',...w,translation} as Word}
+export const words=([...vocabulary,...readingVocabulary,...examVocabulary] as Partial<Word>[]).map(w=>normalizeWord(w as Word));export const readings=texts as Reading[];export const listening=audio as Exercise[];export const writing=prompts as Exercise[];export const modules=route as Module[];
 export const allExercises=[...topics.flatMap(t=>t.exercises),...listening,...readings.flatMap(r=>r.questions),...writing];
 export const themes=[...new Set(words.map(w=>w.theme))];
 /** Adaptive placement bank (A1–C1), see lib/placement.ts. */
