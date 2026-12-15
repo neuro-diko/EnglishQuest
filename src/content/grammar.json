@@ -8758,5 +8758,864 @@
         }
       ]
     }
+  },
+  {
+    "id": "future-continuous-perfect",
+    "title": "Future Continuous & Future Perfect",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "will be + V-ing | will have + V3",
+    "explanation": "Future Continuous (will be + V-ing) — процесс, который будет идти в определённый момент будущего: This time tomorrow I will be lying on a beach. At 10 am she will be flying to Paris. Им же вежливо спрашивают о чужих планах, не навязывая просьбу: Will you be using the car tonight? Future Perfect (will have + V3) — действие, которое завершится к моменту в будущем: By next June I will have finished university. С for считают срок к будущей точке: Next month she will have worked here for ten years. Главный сигнал Future Perfect — by (by Friday, by the time you arrive, by 2030). После by the time / when / before в придаточном — Present Simple, а не will.",
+    "mistakes": [
+      "Не пропускай be: will be working, не will working.",
+      "После will have — третья форма: will have finished, не will have finish.",
+      "Не ставь will после by the time / when: By the time you arrive."
+    ],
+    "examples": [
+      {
+        "en": "This time tomorrow I will be lying on a beach.",
+        "ru": "Завтра в это время я буду лежать на пляже."
+      },
+      {
+        "en": "By next June, I will have finished university.",
+        "ru": "К следующему июню я закончу университет."
+      },
+      {
+        "en": "Please don't call at eight because we will be having dinner.",
+        "ru": "Пожалуйста, не звони в восемь: мы будем ужинать."
+      },
+      {
+        "en": "By the time you arrive, the film will have started.",
+        "ru": "К тому времени, как ты приедешь, фильм уже начнётся."
+      },
+      {
+        "en": "Next month she will have worked here for ten years.",
+        "ru": "В следующем месяце будет десять лет, как она здесь работает."
+      },
+      {
+        "en": "At 10 am tomorrow, she will be flying to Paris.",
+        "ru": "Завтра в 10 утра она будет лететь в Париж."
+      },
+      {
+        "en": "By the end of the day, I will have answered 200 emails.",
+        "ru": "К концу дня я отвечу на 200 писем."
+      },
+      {
+        "en": "We will not have finished the project by Friday.",
+        "ru": "Мы не закончим проект к пятнице."
+      },
+      {
+        "en": "Will you be seeing Tom at the meeting later?",
+        "ru": "Ты будешь видеться с Томом на встрече позже?"
+      },
+      {
+        "en": "How long will you have lived here by next year?",
+        "ru": "Сколько ты уже будешь здесь жить к следующему году?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "future-continuous-perfect-0-gap",
+        "topic": "future-continuous-perfect",
+        "type": "choice",
+        "prompt": "This time tomorrow I ____ on a beach.",
+        "answer": [
+          "will be lying"
+        ],
+        "options": [
+          "will be lying",
+          "will lie"
+        ],
+        "explanation": "This time tomorrow I will be lying on a beach. — Завтра в это время я буду лежать на пляже.",
+        "why": "this time tomorrow — процесс в конкретный момент будущего → Future Continuous: will be lying.",
+        "wrongExplanations": {
+          "will lie": "will lie — простое будущее (факт/решение). this time tomorrow подчёркивает процесс в момент → will be lying."
+        }
+      },
+      {
+        "id": "future-continuous-perfect-0-translate",
+        "topic": "future-continuous-perfect",
+        "type": "translate",
+        "prompt": "Завтра в это время я буду лежать на пляже.",
+        "answer": [
+          "This time tomorrow I will be lying on a beach.",
+          "This time tomorrow I will be lying on the beach.",
+          "I will be lying on a beach this time tomorrow.",
+          "I will be lying on the beach this time tomorrow.",
+          "Tomorrow at this time I will be lying on the beach."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: This time tomorrow I will be lying on a beach.",
+        "translation": "Завтра в это время я буду лежать на пляже.",
+        "text": "",
+        "why": "this time tomorrow — процесс в конкретный момент будущего → Future Continuous: will be lying."
+      },
+      {
+        "id": "future-continuous-perfect-1-gap",
+        "topic": "future-continuous-perfect",
+        "type": "gap",
+        "prompt": "By next June, I ____ (finish) university.",
+        "answer": [
+          "will have finished"
+        ],
+        "options": [
+          "will have finished",
+          "will finish"
+        ],
+        "explanation": "By next June, I will have finished university. — К следующему июню я закончу университет.",
+        "why": "by + момент в будущем: действие завершится к нему → will have + V3: will have finished."
+      },
+      {
+        "id": "future-continuous-perfect-1-order",
+        "topic": "future-continuous-perfect",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "By next June, I will have finished university."
+        ],
+        "audio": "",
+        "options": [
+          "By",
+          "next",
+          "June,",
+          "I",
+          "will",
+          "have",
+          "finished",
+          "university."
+        ],
+        "explanation": "By next June, I will have finished university. — К следующему июню я закончу университет.",
+        "translation": "К следующему июню я закончу университет.",
+        "text": "",
+        "why": "by + момент в будущем: действие завершится к нему → will have + V3: will have finished."
+      },
+      {
+        "id": "future-continuous-perfect-2-gap",
+        "topic": "future-continuous-perfect",
+        "type": "choice",
+        "prompt": "Please don't call at eight because we ____ dinner.",
+        "answer": [
+          "will be having"
+        ],
+        "options": [
+          "will be having",
+          "will have had"
+        ],
+        "explanation": "Please don't call at eight because we will be having dinner. — Пожалуйста, не звони в восемь: мы будем ужинать.",
+        "why": "В восемь ужин будет в процессе → will be having.",
+        "wrongExplanations": {
+          "will have had": "will have had — «уже поужинаем к восьми», тогда звонить как раз можно. Причина не звонить — процесс в этот момент → will be having."
+        }
+      },
+      {
+        "id": "future-continuous-perfect-2-error",
+        "topic": "future-continuous-perfect",
+        "type": "error",
+        "prompt": "Please don't call at eight because we will having dinner.",
+        "answer": [
+          "Please don't call at eight because we will be having dinner."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Please don't call at eight because we will be having dinner. — Пожалуйста, не звони в восемь: мы будем ужинать.",
+        "translation": "Пожалуйста, не звони в восемь: мы будем ужинать.",
+        "text": "",
+        "why": "Future Continuous = will + be + V-ing: пропущено be."
+      },
+      {
+        "id": "future-continuous-perfect-3-gap",
+        "topic": "future-continuous-perfect",
+        "type": "gap",
+        "prompt": "By the time you arrive, the film ____ (start).",
+        "answer": [
+          "will have started",
+          "will already have started"
+        ],
+        "options": [
+          "will have started",
+          "will start"
+        ],
+        "explanation": "By the time you arrive, the film will have started. — К тому времени, как ты приедешь, фильм уже начнётся.",
+        "why": "Фильм начнётся раньше твоего приезда → will have started. В части by the time — Present Simple (arrive)."
+      },
+      {
+        "id": "future-continuous-perfect-3-dictation",
+        "topic": "future-continuous-perfect",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "By the time you arrive, the film will have started."
+        ],
+        "audio": "By the time you arrive, the film will have started.",
+        "options": [],
+        "explanation": "By the time you arrive, the film will have started. — К тому времени, как ты приедешь, фильм уже начнётся.",
+        "translation": "К тому времени, как ты приедешь, фильм уже начнётся.",
+        "text": "",
+        "why": "Фильм начнётся раньше твоего приезда → will have started. В части by the time — Present Simple (arrive)."
+      },
+      {
+        "id": "future-continuous-perfect-4-gap",
+        "topic": "future-continuous-perfect",
+        "type": "choice",
+        "prompt": "Next month she ____ here for ten years.",
+        "answer": [
+          "will have worked"
+        ],
+        "options": [
+          "will have worked",
+          "will work"
+        ],
+        "explanation": "Next month she will have worked here for ten years. — В следующем месяце будет десять лет, как она здесь работает.",
+        "why": "Подсчёт срока к моменту в будущем (for ten years … next month) → will have worked.",
+        "wrongExplanations": {
+          "will work": "will work — просто будущее действие. Срок «к тому моменту» → Future Perfect: will have worked."
+        }
+      },
+      {
+        "id": "future-continuous-perfect-4-speaking",
+        "topic": "future-continuous-perfect",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "Next month she will have worked here for ten years."
+        ],
+        "audio": "Next month she will have worked here for ten years.",
+        "options": [],
+        "explanation": "Next month she will have worked here for ten years. — В следующем месяце будет десять лет, как она здесь работает.",
+        "translation": "В следующем месяце будет десять лет, как она здесь работает.",
+        "text": "Next month she will have worked here for ten years.",
+        "why": "Подсчёт срока к моменту в будущем (for ten years … next month) → will have worked."
+      },
+      {
+        "id": "future-continuous-perfect-5-gap",
+        "topic": "future-continuous-perfect",
+        "type": "gap",
+        "prompt": "At 10 am tomorrow, she ____ (fly) to Paris.",
+        "answer": [
+          "will be flying"
+        ],
+        "options": [
+          "will be flying",
+          "will fly"
+        ],
+        "explanation": "At 10 am tomorrow, she will be flying to Paris. — Завтра в 10 утра она будет лететь в Париж.",
+        "why": "В 10 утра полёт будет в процессе → will be flying. will fly значило бы «в 10 вылетит»."
+      },
+      {
+        "id": "future-continuous-perfect-5-translate",
+        "topic": "future-continuous-perfect",
+        "type": "translate",
+        "prompt": "Завтра в 10 утра она будет лететь в Париж.",
+        "answer": [
+          "At 10 am tomorrow, she will be flying to Paris.",
+          "She will be flying to Paris at 10 am tomorrow.",
+          "At ten tomorrow morning she will be flying to Paris.",
+          "Tomorrow at 10 am she will be flying to Paris."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: At 10 am tomorrow, she will be flying to Paris.",
+        "translation": "Завтра в 10 утра она будет лететь в Париж.",
+        "text": "",
+        "why": "В 10 утра полёт будет в процессе → will be flying. will fly значило бы «в 10 вылетит»."
+      },
+      {
+        "id": "future-continuous-perfect-6-gap",
+        "topic": "future-continuous-perfect",
+        "type": "choice",
+        "prompt": "By the end of the day, I ____ 200 emails.",
+        "answer": [
+          "will have answered"
+        ],
+        "options": [
+          "will have answered",
+          "will be answered"
+        ],
+        "explanation": "By the end of the day, I will have answered 200 emails. — К концу дня я отвечу на 200 писем.",
+        "why": "by the end of the day — к моменту действие завершится → will have answered.",
+        "wrongExplanations": {
+          "will be answered": "will be answered — пассив («мне ответят»). Отвечаю я сам, и к концу дня закончу → will have answered."
+        }
+      },
+      {
+        "id": "future-continuous-perfect-6-order",
+        "topic": "future-continuous-perfect",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "By the end of the day, I will have answered 200 emails."
+        ],
+        "audio": "",
+        "options": [
+          "By",
+          "the",
+          "end",
+          "of",
+          "the",
+          "day,",
+          "I",
+          "will",
+          "have",
+          "answered",
+          "200",
+          "emails."
+        ],
+        "explanation": "By the end of the day, I will have answered 200 emails. — К концу дня я отвечу на 200 писем.",
+        "translation": "К концу дня я отвечу на 200 писем.",
+        "text": "",
+        "why": "by the end of the day — к моменту действие завершится → will have answered."
+      },
+      {
+        "id": "future-continuous-perfect-7-gap",
+        "topic": "future-continuous-perfect",
+        "type": "gap",
+        "prompt": "We ____ (not / finish) the project by Friday.",
+        "answer": [
+          "will not have finished"
+        ],
+        "options": [
+          "will not have finished",
+          "will not finished"
+        ],
+        "explanation": "We will not have finished the project by Friday. — Мы не закончим проект к пятнице.",
+        "why": "Отрицание Future Perfect: will not have + V3."
+      },
+      {
+        "id": "future-continuous-perfect-7-error",
+        "topic": "future-continuous-perfect",
+        "type": "error",
+        "prompt": "We will not have finish the project by Friday.",
+        "answer": [
+          "We will not have finished the project by Friday."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "We will not have finished the project by Friday. — Мы не закончим проект к пятнице.",
+        "translation": "Мы не закончим проект к пятнице.",
+        "text": "",
+        "why": "После will have нужна третья форма: finished."
+      },
+      {
+        "id": "future-continuous-perfect-8-gap",
+        "topic": "future-continuous-perfect",
+        "type": "choice",
+        "prompt": "Will you ____ Tom at the meeting later?",
+        "answer": [
+          "be seeing"
+        ],
+        "options": [
+          "be seeing",
+          "have seen"
+        ],
+        "explanation": "Will you be seeing Tom at the meeting later? — Ты будешь видеться с Томом на встрече позже?",
+        "why": "Вежливый вопрос о чужих планах → Will you be + V-ing?",
+        "wrongExplanations": {
+          "have seen": "have seen — «уже увидишь к тому моменту»: завершённость здесь не нужна. Вопрос о планах → be seeing."
+        }
+      },
+      {
+        "id": "future-continuous-perfect-8-dictation",
+        "topic": "future-continuous-perfect",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "Will you be seeing Tom at the meeting later?"
+        ],
+        "audio": "Will you be seeing Tom at the meeting later?",
+        "options": [],
+        "explanation": "Will you be seeing Tom at the meeting later? — Ты будешь видеться с Томом на встрече позже?",
+        "translation": "Ты будешь видеться с Томом на встрече позже?",
+        "text": "",
+        "why": "Вежливый вопрос о чужих планах → Will you be + V-ing?"
+      },
+      {
+        "id": "future-continuous-perfect-9-gap",
+        "topic": "future-continuous-perfect",
+        "type": "gap",
+        "prompt": "How long ____ (вспомогательный глагол) you have lived here by next year?",
+        "answer": [
+          "will"
+        ],
+        "options": [
+          "will",
+          "would"
+        ],
+        "explanation": "How long will you have lived here by next year? — Сколько ты уже будешь здесь жить к следующему году?",
+        "why": "Срок к моменту в будущем (by next year) → How long will you have + V3?"
+      },
+      {
+        "id": "future-continuous-perfect-9-speaking",
+        "topic": "future-continuous-perfect",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "How long will you have lived here by next year?"
+        ],
+        "audio": "How long will you have lived here by next year?",
+        "options": [],
+        "explanation": "How long will you have lived here by next year? — Сколько ты уже будешь здесь жить к следующему году?",
+        "translation": "Сколько ты уже будешь здесь жить к следующему году?",
+        "text": "How long will you have lived here by next year?",
+        "why": "Срок к моменту в будущем (by next year) → How long will you have + V3?"
+      }
+    ],
+    "formulaParts": {
+      "positive": "I will be working. | I will have finished.",
+      "negative": "I will not (won't) be working. | I will not have finished.",
+      "question": "Will you be working? | Will you have finished by…? / How long will you have…?"
+    },
+    "markers": [
+      "Continuous: this time tomorrow/next week, at 10 am tomorrow, all day tomorrow, when you arrive",
+      "Perfect: by + время (by Friday, by then, by 2030), by the time…, before…, for + срок к моменту в будущем"
+    ],
+    "exceptions": [
+      "В придаточном времени — Present Simple: By the time you arrive (не will arrive), the film will have started.",
+      "Глаголы состояния в Continuous не ставят: I will know (не will be knowing).",
+      "Will you be + V-ing? — вежливее, чем Will you + V? (спрашиваем о планах, а не просим).",
+      "Future Perfect Continuous (will have been + V-ing) — длительность к моменту: By May I will have been living here for a year."
+    ],
+    "compareWith": {
+      "topic": "future",
+      "title": "will vs will be + V-ing vs will have + V3",
+      "text": "will + V — факт/решение; will be + V-ing — в процессе в момент будущего; will have + V3 — уже завершится к моменту.",
+      "examples": [
+        {
+          "en": "At 8 I will have dinner.",
+          "ru": "В 8 я поужинаю (начну в 8)."
+        },
+        {
+          "en": "At 8 I will be having dinner.",
+          "ru": "В 8 я буду ужинать (в процессе)."
+        },
+        {
+          "en": "By 8 I will have had dinner.",
+          "ru": "К 8 я уже поужинаю."
+        }
+      ]
+    }
+  },
+  {
+    "id": "wish",
+    "title": "Wish / If only",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "wish + Past (сейчас) | wish + had V3 (прошлое) | wish + would V (раздражение)",
+    "explanation": "Wish и if only выражают сожаление о том, что есть или было не так. О настоящем — wish + Past Simple (с be часто were): I wish I were taller (а я невысокий). I wish I had more time. О прошлом — wish + Past Perfect: I wish I had not said that (а я сказал). Can превращается в could: She wishes she could speak French. Wish + would + V — недовольство чужим поведением или ситуацией, которую хотим изменить: I wish you would stop interrupting me. I wish it would stop raining. О себе и с глаголами состояния would не используют: I wish I knew (не would know). If only — то же, что wish, но эмоциональнее: If only I had listened!",
+    "mistakes": [
+      "Не ставь настоящее время после wish: I wish I have ✗ → I wish I had.",
+      "О прошлом — Past Perfect: I wish I had gone, не I wish I went.",
+      "Не говори I wish I would…: о себе — could или Past Simple."
+    ],
+    "examples": [
+      {
+        "en": "I wish I were taller.",
+        "ru": "Жаль, что я не выше ростом."
+      },
+      {
+        "en": "I wish I had not said that yesterday.",
+        "ru": "Жаль, что я вчера это сказал."
+      },
+      {
+        "en": "I wish it would stop raining.",
+        "ru": "Хоть бы дождь прекратился."
+      },
+      {
+        "en": "She wishes she could speak French.",
+        "ru": "Ей жаль, что она не говорит по-французски."
+      },
+      {
+        "en": "If only I had gone to the doctor earlier!",
+        "ru": "Если бы только я сходил к врачу раньше!"
+      },
+      {
+        "en": "I wish you would stop interrupting me.",
+        "ru": "Как бы я хотел, чтобы ты перестал меня перебивать."
+      },
+      {
+        "en": "I wish I had more time to relax.",
+        "ru": "Жаль, что у меня мало времени на отдых."
+      },
+      {
+        "en": "He wishes he had not sold his old car last year.",
+        "ru": "Он жалеет, что продал свою старую машину в прошлом году."
+      },
+      {
+        "en": "I wish I knew the answer, but I don't.",
+        "ru": "Хотел бы я знать ответ, но не знаю."
+      },
+      {
+        "en": "If only we had listened to her advice!",
+        "ru": "Если бы только мы прислушались к её совету!"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "wish-0-gap",
+        "topic": "wish",
+        "type": "choice",
+        "prompt": "I wish I ____ taller.",
+        "answer": [
+          "were",
+          "was"
+        ],
+        "options": [
+          "were",
+          "am"
+        ],
+        "explanation": "I wish I were taller. — Жаль, что я не выше ростом.",
+        "why": "Сожаление о настоящем → wish + Past Simple; у be нормативно were (was — разговорно, тоже верно).",
+        "wrongExplanations": {
+          "am": "am — после wish о настоящем время сдвигается назад: were/was."
+        }
+      },
+      {
+        "id": "wish-0-translate",
+        "topic": "wish",
+        "type": "translate",
+        "prompt": "Жаль, что я не выше ростом.",
+        "answer": [
+          "I wish I were taller.",
+          "I wish I was taller.",
+          "If only I were taller.",
+          "If only I was taller."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: I wish I were taller.",
+        "translation": "Жаль, что я не выше ростом.",
+        "text": "",
+        "why": "Сожаление о настоящем → wish + Past Simple; у be нормативно were (was — разговорно, тоже верно)."
+      },
+      {
+        "id": "wish-1-gap",
+        "topic": "wish",
+        "type": "gap",
+        "prompt": "I wish I ____ (not / say) that yesterday.",
+        "answer": [
+          "had not said"
+        ],
+        "options": [
+          "had not said",
+          "did not say"
+        ],
+        "explanation": "I wish I had not said that yesterday. — Жаль, что я вчера это сказал.",
+        "why": "Сожаление о прошлом (yesterday) → wish + Past Perfect: had not said."
+      },
+      {
+        "id": "wish-1-order",
+        "topic": "wish",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "I wish I had not said that yesterday."
+        ],
+        "audio": "",
+        "options": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "not",
+          "said",
+          "that",
+          "yesterday."
+        ],
+        "explanation": "I wish I had not said that yesterday. — Жаль, что я вчера это сказал.",
+        "translation": "Жаль, что я вчера это сказал.",
+        "text": "",
+        "why": "Сожаление о прошлом (yesterday) → wish + Past Perfect: had not said."
+      },
+      {
+        "id": "wish-2-gap",
+        "topic": "wish",
+        "type": "choice",
+        "prompt": "I wish it ____ raining.",
+        "answer": [
+          "would stop"
+        ],
+        "options": [
+          "would stop",
+          "stops"
+        ],
+        "explanation": "I wish it would stop raining. — Хоть бы дождь прекратился.",
+        "why": "Хотим, чтобы ситуация изменилась (раздражает) → wish + would + V: would stop.",
+        "wrongExplanations": {
+          "stops": "stops — после wish Present Simple не ставят. Желание перемены → would stop."
+        }
+      },
+      {
+        "id": "wish-2-error",
+        "topic": "wish",
+        "type": "error",
+        "prompt": "I wish it stops raining.",
+        "answer": [
+          "I wish it would stop raining."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "I wish it would stop raining. — Хоть бы дождь прекратился.",
+        "translation": "Хоть бы дождь прекратился.",
+        "text": "",
+        "why": "После wish не бывает Present Simple; желание перемены → would stop."
+      },
+      {
+        "id": "wish-3-gap",
+        "topic": "wish",
+        "type": "gap",
+        "prompt": "She wishes she ____ (can) speak French.",
+        "answer": [
+          "could"
+        ],
+        "options": [
+          "could",
+          "can"
+        ],
+        "explanation": "She wishes she could speak French. — Ей жаль, что она не говорит по-французски.",
+        "why": "Сожаление о настоящем: can сдвигается в could."
+      },
+      {
+        "id": "wish-3-dictation",
+        "topic": "wish",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "She wishes she could speak French."
+        ],
+        "audio": "She wishes she could speak French.",
+        "options": [],
+        "explanation": "She wishes she could speak French. — Ей жаль, что она не говорит по-французски.",
+        "translation": "Ей жаль, что она не говорит по-французски.",
+        "text": "",
+        "why": "Сожаление о настоящем: can сдвигается в could."
+      },
+      {
+        "id": "wish-4-gap",
+        "topic": "wish",
+        "type": "choice",
+        "prompt": "If only I ____ to the doctor earlier!",
+        "answer": [
+          "had gone"
+        ],
+        "options": [
+          "had gone",
+          "went"
+        ],
+        "explanation": "If only I had gone to the doctor earlier! — Если бы только я сходил к врачу раньше!",
+        "why": "Сожаление о прошлом (earlier) → if only + Past Perfect: had gone.",
+        "wrongExplanations": {
+          "went": "went — Past Simple после if only говорит о настоящем. Сожаление о прошлом → had gone."
+        }
+      },
+      {
+        "id": "wish-4-speaking",
+        "topic": "wish",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "If only I had gone to the doctor earlier!"
+        ],
+        "audio": "If only I had gone to the doctor earlier!",
+        "options": [],
+        "explanation": "If only I had gone to the doctor earlier! — Если бы только я сходил к врачу раньше!",
+        "translation": "Если бы только я сходил к врачу раньше!",
+        "text": "If only I had gone to the doctor earlier!",
+        "why": "Сожаление о прошлом (earlier) → if only + Past Perfect: had gone."
+      },
+      {
+        "id": "wish-5-gap",
+        "topic": "wish",
+        "type": "gap",
+        "prompt": "I wish you ____ (stop) interrupting me.",
+        "answer": [
+          "would stop"
+        ],
+        "options": [
+          "would stop",
+          "stop"
+        ],
+        "explanation": "I wish you would stop interrupting me. — Как бы я хотел, чтобы ты перестал меня перебивать.",
+        "why": "Недовольство чужим поведением → wish + would + V: would stop."
+      },
+      {
+        "id": "wish-5-translate",
+        "topic": "wish",
+        "type": "translate",
+        "prompt": "Как бы я хотел, чтобы ты перестал меня перебивать.",
+        "answer": [
+          "I wish you would stop interrupting me.",
+          "If only you would stop interrupting me."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: I wish you would stop interrupting me.",
+        "translation": "Как бы я хотел, чтобы ты перестал меня перебивать.",
+        "text": "",
+        "why": "Недовольство чужим поведением → wish + would + V: would stop."
+      },
+      {
+        "id": "wish-6-gap",
+        "topic": "wish",
+        "type": "choice",
+        "prompt": "I wish I ____ more time to relax.",
+        "answer": [
+          "had"
+        ],
+        "options": [
+          "had",
+          "have"
+        ],
+        "explanation": "I wish I had more time to relax. — Жаль, что у меня мало времени на отдых.",
+        "why": "Сожаление о настоящем → Past Simple: had.",
+        "wrongExplanations": {
+          "have": "have — после wish о настоящем время сдвигается назад: had."
+        }
+      },
+      {
+        "id": "wish-6-order",
+        "topic": "wish",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "I wish I had more time to relax."
+        ],
+        "audio": "",
+        "options": [
+          "I",
+          "wish",
+          "I",
+          "had",
+          "more",
+          "time",
+          "to",
+          "relax."
+        ],
+        "explanation": "I wish I had more time to relax. — Жаль, что у меня мало времени на отдых.",
+        "translation": "Жаль, что у меня мало времени на отдых.",
+        "text": "",
+        "why": "Сожаление о настоящем → Past Simple: had."
+      },
+      {
+        "id": "wish-7-gap",
+        "topic": "wish",
+        "type": "gap",
+        "prompt": "He wishes he ____ (not / sell) his old car last year.",
+        "answer": [
+          "had not sold"
+        ],
+        "options": [
+          "had not sold",
+          "did not sell"
+        ],
+        "explanation": "He wishes he had not sold his old car last year. — Он жалеет, что продал свою старую машину в прошлом году.",
+        "why": "Сожаление о прошлом (last year) → had not sold."
+      },
+      {
+        "id": "wish-7-error",
+        "topic": "wish",
+        "type": "error",
+        "prompt": "He wishes he did not sell his old car last year.",
+        "answer": [
+          "He wishes he had not sold his old car last year."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "He wishes he had not sold his old car last year. — Он жалеет, что продал свою старую машину в прошлом году.",
+        "translation": "Он жалеет, что продал свою старую машину в прошлом году.",
+        "text": "",
+        "why": "Сожаление о прошлом → Past Perfect: had not sold."
+      },
+      {
+        "id": "wish-8-gap",
+        "topic": "wish",
+        "type": "choice",
+        "prompt": "I wish I ____ the answer, but I don't.",
+        "answer": [
+          "knew"
+        ],
+        "options": [
+          "knew",
+          "would know"
+        ],
+        "explanation": "I wish I knew the answer, but I don't. — Хотел бы я знать ответ, но не знаю.",
+        "why": "Сожаление о настоящем, know — глагол состояния → Past Simple: knew.",
+        "wrongExplanations": {
+          "would know": "would know — wish + would не используют о себе и с глаголами состояния. → knew."
+        }
+      },
+      {
+        "id": "wish-8-dictation",
+        "topic": "wish",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "I wish I knew the answer, but I don't."
+        ],
+        "audio": "I wish I knew the answer, but I don't.",
+        "options": [],
+        "explanation": "I wish I knew the answer, but I don't. — Хотел бы я знать ответ, но не знаю.",
+        "translation": "Хотел бы я знать ответ, но не знаю.",
+        "text": "",
+        "why": "Сожаление о настоящем, know — глагол состояния → Past Simple: knew."
+      },
+      {
+        "id": "wish-9-gap",
+        "topic": "wish",
+        "type": "gap",
+        "prompt": "If only we ____ (вспомогательный глагол) listened to her advice!",
+        "answer": [
+          "had"
+        ],
+        "options": [
+          "had",
+          "have"
+        ],
+        "explanation": "If only we had listened to her advice! — Если бы только мы прислушались к её совету!",
+        "why": "Сожаление о прошлом → if only + had + V3."
+      },
+      {
+        "id": "wish-9-speaking",
+        "topic": "wish",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "If only we had listened to her advice!"
+        ],
+        "audio": "If only we had listened to her advice!",
+        "options": [],
+        "explanation": "If only we had listened to her advice! — Если бы только мы прислушались к её совету!",
+        "translation": "Если бы только мы прислушались к её совету!",
+        "text": "If only we had listened to her advice!",
+        "why": "Сожаление о прошлом → if only + had + V3."
+      }
+    ],
+    "formulaParts": {
+      "positive": "I wish I were/had… | I wish I had gone… | I wish you would stop…",
+      "negative": "I wish I did not have to… | I wish I had not said… | I wish you would not…",
+      "question": "Do you ever wish you had…? / Don't you wish you could…?"
+    },
+    "markers": [
+      "wish, if only; сейчас → Past Simple / could; прошлое (yesterday, earlier, last year) → had + V3; раздражение → would"
+    ],
+    "exceptions": [
+      "I wish I were — нормативно; I wish I was — разговорно, тоже засчитываем.",
+      "wish + would — не о себе: I wish I would ✗.",
+      "Надежда на реальное будущее — hope, а не wish: I hope you pass (не I wish you pass).",
+      "wish + to V = want (формально): I wish to speak to the manager."
+    ],
+    "compareWith": {
+      "title": "wish vs hope",
+      "text": "hope — реальная возможность (Present/will). wish — нереальное, сожаление (сдвиг времени назад).",
+      "examples": [
+        {
+          "en": "I hope you get the job.",
+          "ru": "Надеюсь, ты получишь эту работу."
+        },
+        {
+          "en": "I wish you had got the job.",
+          "ru": "Жаль, что ты не получил эту работу."
+        }
+      ]
+    }
   }
 ]
