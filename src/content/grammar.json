@@ -1894,7 +1894,7 @@
         "id": "quantity-1-gap",
         "topic": "quantity",
         "type": "gap",
-        "prompt": "There is not ____ milk left.",
+        "prompt": "There is not ____ (нисколько / мало — о количестве) milk left.",
         "answer": [
           "much",
           "any"
@@ -1960,7 +1960,7 @@
         "id": "quantity-3-gap",
         "topic": "quantity",
         "type": "gap",
-        "prompt": "Are there ____ eggs in the fridge?",
+        "prompt": "Are there ____ (вообще / много — о количестве) eggs in the fridge?",
         "answer": [
           "any",
           "many"
@@ -2019,7 +2019,7 @@
         "id": "quantity-5-gap",
         "topic": "quantity",
         "type": "gap",
-        "prompt": "Would you like ____ tea?",
+        "prompt": "Would you like ____ (немного — когда предлагаешь) tea?",
         "answer": [
           "some"
         ],
@@ -2143,7 +2143,7 @@
         "id": "quantity-9-gap",
         "topic": "quantity",
         "type": "gap",
-        "prompt": "I do not have ____ money.",
+        "prompt": "I do not have ____ (нисколько / мало — о количестве) money.",
         "answer": [
           "any",
           "much"
@@ -2258,7 +2258,7 @@
         "id": "articles-1-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "I saw ____ elephant at the zoo.",
+        "prompt": "I saw ____ (артикль) elephant at the zoo.",
         "answer": [
           "an"
         ],
@@ -2324,7 +2324,7 @@
         "id": "articles-3-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "He waited for ____ hour.",
+        "prompt": "He waited for ____ (артикль) hour.",
         "answer": [
           "an"
         ],
@@ -2382,7 +2382,7 @@
         "id": "articles-5-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "____ sun is shining.",
+        "prompt": "____ (артикль) sun is shining.",
         "answer": [
           "The"
         ],
@@ -2446,7 +2446,7 @@
         "id": "articles-7-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "____ book you gave me is great.",
+        "prompt": "____ (артикль) book you gave me is great.",
         "answer": [
           "The"
         ],
@@ -2504,7 +2504,7 @@
         "id": "articles-9-gap",
         "topic": "articles",
         "type": "gap",
-        "prompt": "Can I have ____ orange?",
+        "prompt": "Can I have ____ (артикль) orange?",
         "answer": [
           "an"
         ],
@@ -3172,7 +3172,7 @@
         "id": "perfect-7-gap",
         "topic": "perfect",
         "type": "gap",
-        "prompt": "____ she arrived yet?",
+        "prompt": "____ (вспомогательный глагол) she arrived yet?",
         "answer": [
           "Has"
         ],
@@ -3230,7 +3230,7 @@
         "id": "perfect-9-gap",
         "topic": "perfect",
         "type": "gap",
-        "prompt": "We have lived here ____ May.",
+        "prompt": "We have lived here ____ (предлог: «с» какого-то момента) May.",
         "answer": [
           "since"
         ],
@@ -3345,7 +3345,7 @@
         "id": "perfect-past-1-gap",
         "topic": "perfect-past",
         "type": "gap",
-        "prompt": "____ you ever met a famous person?",
+        "prompt": "____ (вспомогательный глагол) you ever met a famous person?",
         "answer": [
           "Have"
         ],
@@ -3833,7 +3833,7 @@
         "id": "perfect-continuous-5-gap",
         "topic": "perfect-continuous",
         "type": "gap",
-        "prompt": "They have been living abroad ____ a year.",
+        "prompt": "They have been living abroad ____ (предлог: «в течение» периода) a year.",
         "answer": [
           "for"
         ],
@@ -3957,7 +3957,7 @@
         "id": "perfect-continuous-9-gap",
         "topic": "perfect-continuous",
         "type": "gap",
-        "prompt": "How long ____ you been reading this book?",
+        "prompt": "How long ____ (вспомогательный глагол) you been reading this book?",
         "answer": [
           "have"
         ],
@@ -4136,7 +4136,7 @@
         "id": "used-to-3-gap",
         "topic": "used-to",
         "type": "gap",
-        "prompt": "We did not ____ have a car.",
+        "prompt": "We did not ____ («раньше, по привычке» — 2 слова) have a car.",
         "answer": [
           "use to"
         ],
@@ -4319,7 +4319,7 @@
         "id": "used-to-9-gap",
         "topic": "used-to",
         "type": "gap",
-        "prompt": "Did she ____ wear glasses?",
+        "prompt": "Did she ____ («раньше, по привычке» — 2 слова) wear glasses?",
         "answer": [
           "use to"
         ],
@@ -4558,7 +4558,7 @@
         "id": "first-conditional-5-gap",
         "topic": "first-conditional",
         "type": "gap",
-        "prompt": "You will be late ____ you hurry.",
+        "prompt": "You will be late ____ (союз: «если не») you hurry.",
         "answer": [
           "unless"
         ],
@@ -5520,7 +5520,7 @@
         "id": "relative-1-gap",
         "topic": "relative",
         "type": "gap",
-        "prompt": "This is the book ____ I recommended.",
+        "prompt": "This is the book ____ (относительное слово) I recommended.",
         "answer": [
           "which",
           "that"
@@ -5587,7 +5587,7 @@
         "id": "relative-3-gap",
         "topic": "relative",
         "type": "gap",
-        "prompt": "I know a man ____ speaks five languages.",
+        "prompt": "I know a man ____ (относительное слово) speaks five languages.",
         "answer": [
           "who",
           "that"
@@ -5646,7 +5646,7 @@
         "id": "relative-5-gap",
         "topic": "relative",
         "type": "gap",
-        "prompt": "A teacher is someone ____ helps people learn.",
+        "prompt": "A teacher is someone ____ (относительное слово) helps people learn.",
         "answer": [
           "who",
           "that"
@@ -5714,7 +5714,7 @@
         "id": "relative-7-gap",
         "topic": "relative",
         "type": "gap",
-        "prompt": "I like films ____ make me laugh.",
+        "prompt": "I like films ____ (относительное слово) make me laugh.",
         "answer": [
           "which",
           "that"
@@ -5773,9 +5773,10 @@
         "id": "relative-9-gap",
         "topic": "relative",
         "type": "gap",
-        "prompt": "That is the park ____ we play football.",
+        "prompt": "That is the park ____ (относительное слово) we play football.",
         "answer": [
-          "where"
+          "where",
+          "in which"
         ],
         "options": [
           "who",
