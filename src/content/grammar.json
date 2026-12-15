@@ -7892,5 +7892,871 @@
         }
       ]
     }
+  },
+  {
+    "id": "past-perfect",
+    "title": "Past Perfect",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "had + V3",
+    "explanation": "Past Perfect (had + V3) — «предпрошедшее»: действие, которое случилось раньше другого момента или события в прошлом. Сначала нужна точка отсчёта в прошлом (When we arrived…, By the time…, I realised…), а Past Perfect показывает, что было до неё: When we arrived, the film had already started (сначала начался фильм, потом мы пришли). Он же передаёт опыт или период до момента в прошлом (I had never seen snow before I moved to Canada; How long had they known each other before they got married?). Если события просто идут по порядку, достаточно Past Simple: I got up, had a shower and left. После after/before порядок уже ясен, поэтому Past Simple там тоже допустим. Форма одна для всех лиц: had + третья форма.",
+    "mistakes": [
+      "Не ставь Past Perfect без второй точки в прошлом: I had seen him yesterday ✗ → I saw him yesterday.",
+      "После had — третья форма: had gone, не had went.",
+      "Не путай с Present Perfect: точка отсчёта в прошлом (when we arrived) → had, а не has/have."
+    ],
+    "examples": [
+      {
+        "en": "When we arrived, the film had already started.",
+        "ru": "Когда мы пришли, фильм уже начался."
+      },
+      {
+        "en": "I had never seen snow before I moved to Canada.",
+        "ru": "До переезда в Канаду я никогда не видел снега."
+      },
+      {
+        "en": "By the time the police came, the thief had escaped.",
+        "ru": "К тому времени, как приехала полиция, вор уже сбежал."
+      },
+      {
+        "en": "They were very hungry because they had not eaten since morning.",
+        "ru": "Они были очень голодны, потому что не ели с утра."
+      },
+      {
+        "en": "Had you ever flown before your trip to Japan last year?",
+        "ru": "Ты когда-нибудь летал на самолёте до поездки в Японию в прошлом году?"
+      },
+      {
+        "en": "After she had finished her homework, she went to bed.",
+        "ru": "Закончив домашнее задание, она легла спать."
+      },
+      {
+        "en": "I realised that I had left my keys at home.",
+        "ru": "Я понял, что оставил ключи дома."
+      },
+      {
+        "en": "The train had left when we got to the station.",
+        "ru": "Когда мы добрались до станции, поезд уже ушёл."
+      },
+      {
+        "en": "He was nervous because he had never spoken in public before.",
+        "ru": "Он нервничал, потому что никогда раньше не выступал публично."
+      },
+      {
+        "en": "How long had they known each other before they got married?",
+        "ru": "Сколько они были знакомы до того, как поженились?"
+      }
+    ],
+    "exercises": [
+      {
+        "id": "past-perfect-0-gap",
+        "topic": "past-perfect",
+        "type": "choice",
+        "prompt": "When we arrived, the film ____.",
+        "answer": [
+          "had already started"
+        ],
+        "options": [
+          "had already started",
+          "has already started"
+        ],
+        "explanation": "When we arrived, the film had already started. — Когда мы пришли, фильм уже начался.",
+        "why": "Фильм начался раньше, чем мы пришли (оба события в прошлом) → Past Perfect: had already started.",
+        "wrongExplanations": {
+          "has already started": "has already started — Present Perfect связан с настоящим моментом, а здесь точка отсчёта в прошлом (when we arrived) → had started."
+        }
+      },
+      {
+        "id": "past-perfect-0-translate",
+        "topic": "past-perfect",
+        "type": "translate",
+        "prompt": "Когда мы пришли, фильм уже начался.",
+        "answer": [
+          "When we arrived, the film had already started.",
+          "The film had already started when we arrived.",
+          "When we came, the film had already started.",
+          "When we got there, the film had already started."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: When we arrived, the film had already started.",
+        "translation": "Когда мы пришли, фильм уже начался.",
+        "text": "",
+        "why": "Фильм начался раньше, чем мы пришли (оба события в прошлом) → Past Perfect: had already started."
+      },
+      {
+        "id": "past-perfect-1-gap",
+        "topic": "past-perfect",
+        "type": "gap",
+        "prompt": "I ____ (never / see) snow before I moved to Canada.",
+        "answer": [
+          "had never seen"
+        ],
+        "options": [
+          "had never seen",
+          "have never seen"
+        ],
+        "explanation": "I had never seen snow before I moved to Canada. — До переезда в Канаду я никогда не видел снега.",
+        "why": "Опыт до момента в прошлом (before I moved) → had never + V3: had never seen."
+      },
+      {
+        "id": "past-perfect-1-order",
+        "topic": "past-perfect",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "I had never seen snow before I moved to Canada."
+        ],
+        "audio": "",
+        "options": [
+          "I",
+          "had",
+          "never",
+          "seen",
+          "snow",
+          "before",
+          "I",
+          "moved",
+          "to",
+          "Canada."
+        ],
+        "explanation": "I had never seen snow before I moved to Canada. — До переезда в Канаду я никогда не видел снега.",
+        "translation": "До переезда в Канаду я никогда не видел снега.",
+        "text": "",
+        "why": "Опыт до момента в прошлом (before I moved) → had never + V3: had never seen."
+      },
+      {
+        "id": "past-perfect-2-gap",
+        "topic": "past-perfect",
+        "type": "choice",
+        "prompt": "By the time the police came, the thief ____.",
+        "answer": [
+          "had escaped"
+        ],
+        "options": [
+          "had escaped",
+          "escaped"
+        ],
+        "explanation": "By the time the police came, the thief had escaped. — К тому времени, как приехала полиция, вор уже сбежал.",
+        "why": "By the time + прошлое событие: то, что случилось раньше, — в Past Perfect: had escaped.",
+        "wrongExplanations": {
+          "escaped": "escaped — Past Simple не показывает, что побег был раньше приезда полиции. После by the time + прошлое нужен Past Perfect: had escaped."
+        }
+      },
+      {
+        "id": "past-perfect-2-error",
+        "topic": "past-perfect",
+        "type": "error",
+        "prompt": "By the time the police came, the thief has escaped.",
+        "answer": [
+          "By the time the police came, the thief had escaped."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "By the time the police came, the thief had escaped. — К тому времени, как приехала полиция, вор уже сбежал.",
+        "translation": "К тому времени, как приехала полиция, вор уже сбежал.",
+        "text": "",
+        "why": "Точка отсчёта в прошлом (the police came) → не has escaped, а had escaped."
+      },
+      {
+        "id": "past-perfect-3-gap",
+        "topic": "past-perfect",
+        "type": "gap",
+        "prompt": "They were very hungry because they ____ (not / eat) since morning.",
+        "answer": [
+          "had not eaten"
+        ],
+        "options": [
+          "had not eaten",
+          "did not eat"
+        ],
+        "explanation": "They were very hungry because they had not eaten since morning. — Они были очень голодны, потому что не ели с утра.",
+        "why": "Период «с утра до того момента в прошлом» (since morning … were hungry) → had not eaten. Past Simple не сочетается с since."
+      },
+      {
+        "id": "past-perfect-3-dictation",
+        "topic": "past-perfect",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "They were very hungry because they had not eaten since morning."
+        ],
+        "audio": "They were very hungry because they had not eaten since morning.",
+        "options": [],
+        "explanation": "They were very hungry because they had not eaten since morning. — Они были очень голодны, потому что не ели с утра.",
+        "translation": "Они были очень голодны, потому что не ели с утра.",
+        "text": "",
+        "why": "Период «с утра до того момента в прошлом» (since morning … were hungry) → had not eaten. Past Simple не сочетается с since."
+      },
+      {
+        "id": "past-perfect-4-gap",
+        "topic": "past-perfect",
+        "type": "choice",
+        "prompt": "____ you ever flown before your trip to Japan last year?",
+        "answer": [
+          "Had"
+        ],
+        "options": [
+          "Had",
+          "Have"
+        ],
+        "explanation": "Had you ever flown before your trip to Japan last year? — Ты когда-нибудь летал на самолёте до поездки в Японию в прошлом году?",
+        "why": "Опыт до момента в прошлом (before your trip … last year) → Had you ever + V3?",
+        "wrongExplanations": {
+          "Have": "Have — Present Perfect спрашивает об опыте до сегодняшнего дня. Здесь граница — прошлогодняя поездка → Had."
+        }
+      },
+      {
+        "id": "past-perfect-4-speaking",
+        "topic": "past-perfect",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "Had you ever flown before your trip to Japan last year?"
+        ],
+        "audio": "Had you ever flown before your trip to Japan last year?",
+        "options": [],
+        "explanation": "Had you ever flown before your trip to Japan last year? — Ты когда-нибудь летал на самолёте до поездки в Японию в прошлом году?",
+        "translation": "Ты когда-нибудь летал на самолёте до поездки в Японию в прошлом году?",
+        "text": "Had you ever flown before your trip to Japan last year?",
+        "why": "Опыт до момента в прошлом (before your trip … last year) → Had you ever + V3?"
+      },
+      {
+        "id": "past-perfect-5-gap",
+        "topic": "past-perfect",
+        "type": "gap",
+        "prompt": "After she ____ (finish) her homework, she went to bed.",
+        "answer": [
+          "had finished",
+          "finished"
+        ],
+        "options": [
+          "had finished",
+          "has finished"
+        ],
+        "explanation": "After she had finished her homework, she went to bed. — Закончив домашнее задание, она легла спать.",
+        "why": "Сначала закончила, потом легла → had finished. После after порядок и так ясен, поэтому finished тоже засчитывается."
+      },
+      {
+        "id": "past-perfect-5-translate",
+        "topic": "past-perfect",
+        "type": "translate",
+        "prompt": "Закончив домашнее задание, она легла спать.",
+        "answer": [
+          "After she had finished her homework, she went to bed.",
+          "After she finished her homework, she went to bed.",
+          "She went to bed after she had finished her homework.",
+          "She went to bed after she finished her homework.",
+          "When she had finished her homework, she went to bed."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: After she had finished her homework, she went to bed.",
+        "translation": "Закончив домашнее задание, она легла спать.",
+        "text": "",
+        "why": "Сначала закончила, потом легла → had finished. После after порядок и так ясен, поэтому finished тоже засчитывается."
+      },
+      {
+        "id": "past-perfect-6-gap",
+        "topic": "past-perfect",
+        "type": "choice",
+        "prompt": "I realised that I ____ my keys at home.",
+        "answer": [
+          "had left"
+        ],
+        "options": [
+          "had left",
+          "have left"
+        ],
+        "explanation": "I realised that I had left my keys at home. — Я понял, что оставил ключи дома.",
+        "why": "Сначала оставил ключи, потом понял (realised — прошлое) → had left.",
+        "wrongExplanations": {
+          "have left": "have left — Present Perfect не сочетается с прошедшей точкой отсчёта I realised; нужно «сдвинуть назад» → had left."
+        }
+      },
+      {
+        "id": "past-perfect-6-order",
+        "topic": "past-perfect",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "I realised that I had left my keys at home."
+        ],
+        "audio": "",
+        "options": [
+          "I",
+          "realised",
+          "that",
+          "I",
+          "had",
+          "left",
+          "my",
+          "keys",
+          "at",
+          "home."
+        ],
+        "explanation": "I realised that I had left my keys at home. — Я понял, что оставил ключи дома.",
+        "translation": "Я понял, что оставил ключи дома.",
+        "text": "",
+        "why": "Сначала оставил ключи, потом понял (realised — прошлое) → had left."
+      },
+      {
+        "id": "past-perfect-7-gap",
+        "topic": "past-perfect",
+        "type": "gap",
+        "prompt": "The train ____ (leave) when we got to the station.",
+        "answer": [
+          "had left",
+          "had already left"
+        ],
+        "options": [
+          "had left",
+          "has left"
+        ],
+        "explanation": "The train had left when we got to the station. — Когда мы добрались до станции, поезд уже ушёл.",
+        "why": "Поезд ушёл до того, как мы пришли → had left. Past Simple left значил бы, что он ушёл в момент нашего прихода."
+      },
+      {
+        "id": "past-perfect-7-error",
+        "topic": "past-perfect",
+        "type": "error",
+        "prompt": "The train has left when we got to the station.",
+        "answer": [
+          "The train had left when we got to the station."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "The train had left when we got to the station. — Когда мы добрались до станции, поезд уже ушёл.",
+        "translation": "Когда мы добрались до станции, поезд уже ушёл.",
+        "text": "",
+        "why": "Точка отсчёта в прошлом (when we got to the station) → had left, а не has left."
+      },
+      {
+        "id": "past-perfect-8-gap",
+        "topic": "past-perfect",
+        "type": "choice",
+        "prompt": "He was nervous because he ____ in public before.",
+        "answer": [
+          "had never spoken"
+        ],
+        "options": [
+          "had never spoken",
+          "never spoke"
+        ],
+        "explanation": "He was nervous because he had never spoken in public before. — Он нервничал, потому что никогда раньше не выступал публично.",
+        "why": "«Ни разу до того момента в прошлом» → had never spoken.",
+        "wrongExplanations": {
+          "never spoke": "never spoke — Past Simple не передаёт «ни разу до того момента»; опыт до точки в прошлом (was nervous … before) → had never spoken."
+        }
+      },
+      {
+        "id": "past-perfect-8-dictation",
+        "topic": "past-perfect",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "He was nervous because he had never spoken in public before."
+        ],
+        "audio": "He was nervous because he had never spoken in public before.",
+        "options": [],
+        "explanation": "He was nervous because he had never spoken in public before. — Он нервничал, потому что никогда раньше не выступал публично.",
+        "translation": "Он нервничал, потому что никогда раньше не выступал публично.",
+        "text": "",
+        "why": "«Ни разу до того момента в прошлом» → had never spoken."
+      },
+      {
+        "id": "past-perfect-9-gap",
+        "topic": "past-perfect",
+        "type": "gap",
+        "prompt": "How long ____ (вспомогательный глагол) they known each other before they got married?",
+        "answer": [
+          "had"
+        ],
+        "options": [
+          "had",
+          "have"
+        ],
+        "explanation": "How long had they known each other before they got married? — Сколько они были знакомы до того, как поженились?",
+        "why": "Период до момента в прошлом (before they got married) → Past Perfect: How long had they known…?"
+      },
+      {
+        "id": "past-perfect-9-speaking",
+        "topic": "past-perfect",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "How long had they known each other before they got married?"
+        ],
+        "audio": "How long had they known each other before they got married?",
+        "options": [],
+        "explanation": "How long had they known each other before they got married? — Сколько они были знакомы до того, как поженились?",
+        "translation": "Сколько они были знакомы до того, как поженились?",
+        "text": "How long had they known each other before they got married?",
+        "why": "Период до момента в прошлом (before they got married) → Past Perfect: How long had they known…?"
+      }
+    ],
+    "formulaParts": {
+      "positive": "I/she/they had finished.",
+      "negative": "I had not (hadn't) finished.",
+      "question": "Had you finished? / How long had you known…?"
+    },
+    "markers": [
+      "by the time, by then, before, after, already, just, never … before, when (+ Past Simple), until, as soon as, it was the first time"
+    ],
+    "exceptions": [
+      "Цепочка событий по порядку — Past Simple: She opened the door and went in.",
+      "after/before уже показывают порядок: After she finished / had finished — оба верны.",
+      "В косвенной речи Past Simple и Present Perfect сдвигаются в Past Perfect: He said he had seen it.",
+      "had had — нормальная форма (had + V3 от have): I had had breakfast."
+    ],
+    "compareWith": {
+      "topic": "past",
+      "title": "Past Perfect vs Past Simple",
+      "text": "Past Simple — события в порядке их следования. Past Perfect — «отматываем назад» к тому, что случилось раньше другого прошлого события.",
+      "examples": [
+        {
+          "en": "When I arrived, she left.",
+          "ru": "Когда я пришёл, она ушла (сначала пришёл я)."
+        },
+        {
+          "en": "When I arrived, she had left.",
+          "ru": "Когда я пришёл, она уже ушла (ушла раньше)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "third-conditional",
+    "title": "Third & mixed conditionals",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "If + had V3, would have V3 | mixed: If + had V3, would V (now)",
+    "explanation": "Третий тип условных — воображаемое прошлое: то, чего не было, и его воображаемый результат в прошлом. If I had known about the party, I would have come (я не знал и не пришёл). В части с if — Past Perfect (had + V3), в главной — would have + V3 (или could have / might have + V3). Смешанный тип соединяет разные времена: нереальное прошлое → результат сейчас (If I had taken that job, I would be living in London now) или нереальное настоящее (постоянное качество) → результат в прошлом (If I were more confident, I would have asked her out). Would никогда не ставят в часть с if. Разговорные сокращения: I'd have come, If I'd known.",
+    "mistakes": [
+      "Не ставь would в часть с if: If I would have known ✗.",
+      "После would have — третья форма: would have gone, не would have went.",
+      "Для результата «сейчас» нужен смешанный тип: …I would be (not would have been) rich now."
+    ],
+    "examples": [
+      {
+        "en": "If I had known about the party, I would have come.",
+        "ru": "Если бы я знал о вечеринке, я бы пришёл."
+      },
+      {
+        "en": "If she had studied harder, she would have passed the exam.",
+        "ru": "Если бы она занималась усерднее, она бы сдала экзамен."
+      },
+      {
+        "en": "We would have missed the flight if we had not taken a taxi.",
+        "ru": "Мы бы опоздали на рейс, если бы не взяли такси."
+      },
+      {
+        "en": "If it had not rained, we would have gone to the beach.",
+        "ru": "Если бы тогда не пошёл дождь, мы бы сходили на пляж."
+      },
+      {
+        "en": "If I had taken that job, I would be living in London now.",
+        "ru": "Если бы я тогда согласился на ту работу, я бы сейчас жил в Лондоне."
+      },
+      {
+        "en": "If I were more confident, I would have asked her out.",
+        "ru": "Будь я увереннее, я бы пригласил её на свидание."
+      },
+      {
+        "en": "She would not have had the accident if she had been more careful.",
+        "ru": "Она бы не попала в аварию, если бы была внимательнее."
+      },
+      {
+        "en": "What would you have done if you had lost your passport?",
+        "ru": "Что бы ты сделал, если бы потерял паспорт?"
+      },
+      {
+        "en": "If you had listened to me, you would not be in this mess now.",
+        "ru": "Если бы ты тогда меня послушал, ты бы сейчас не оказался в этой ситуации."
+      },
+      {
+        "en": "If I had seen you, I would have said hello.",
+        "ru": "Если бы я тебя увидел, я бы поздоровался."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "third-conditional-0-gap",
+        "topic": "third-conditional",
+        "type": "choice",
+        "prompt": "If I had known about the party, I ____.",
+        "answer": [
+          "would have come"
+        ],
+        "options": [
+          "would have come",
+          "would come"
+        ],
+        "explanation": "If I had known about the party, I would have come. — Если бы я знал о вечеринке, я бы пришёл.",
+        "why": "Условие и результат в прошлом (не знал → не пришёл) → третий тип: would have come.",
+        "wrongExplanations": {
+          "would come": "would come — второй тип (нереальное настоящее/будущее). Вечеринка уже прошла → would have come."
+        }
+      },
+      {
+        "id": "third-conditional-0-translate",
+        "topic": "third-conditional",
+        "type": "translate",
+        "prompt": "Если бы я знал о вечеринке, я бы пришёл.",
+        "answer": [
+          "If I had known about the party, I would have come.",
+          "I would have come if I had known about the party.",
+          "If I had known about the party, I would have gone."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: If I had known about the party, I would have come.",
+        "translation": "Если бы я знал о вечеринке, я бы пришёл.",
+        "text": "",
+        "why": "Условие и результат в прошлом (не знал → не пришёл) → третий тип: would have come."
+      },
+      {
+        "id": "third-conditional-1-gap",
+        "topic": "third-conditional",
+        "type": "gap",
+        "prompt": "If she ____ (study) harder, she would have passed the exam.",
+        "answer": [
+          "had studied"
+        ],
+        "options": [
+          "had studied",
+          "would have studied"
+        ],
+        "explanation": "If she had studied harder, she would have passed the exam. — Если бы она занималась усерднее, она бы сдала экзамен.",
+        "why": "Нереальное прошлое: в части с if — Past Perfect: had studied (would в if не ставят)."
+      },
+      {
+        "id": "third-conditional-1-order",
+        "topic": "third-conditional",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "If she had studied harder, she would have passed the exam."
+        ],
+        "audio": "",
+        "options": [
+          "If",
+          "she",
+          "had",
+          "studied",
+          "harder,",
+          "she",
+          "would",
+          "have",
+          "passed",
+          "the",
+          "exam."
+        ],
+        "explanation": "If she had studied harder, she would have passed the exam. — Если бы она занималась усерднее, она бы сдала экзамен.",
+        "translation": "Если бы она занималась усерднее, она бы сдала экзамен.",
+        "text": "",
+        "why": "Нереальное прошлое: в части с if — Past Perfect: had studied (would в if не ставят)."
+      },
+      {
+        "id": "third-conditional-2-gap",
+        "topic": "third-conditional",
+        "type": "choice",
+        "prompt": "We would have missed the flight if we ____ a taxi.",
+        "answer": [
+          "had not taken"
+        ],
+        "options": [
+          "had not taken",
+          "did not take"
+        ],
+        "explanation": "We would have missed the flight if we had not taken a taxi. — Мы бы опоздали на рейс, если бы не взяли такси.",
+        "why": "Главная часть would have missed → третий тип, в if — had not taken.",
+        "wrongExplanations": {
+          "did not take": "did not take — Past Simple в if даёт второй тип (настоящее). С would have missed нужен Past Perfect: had not taken."
+        }
+      },
+      {
+        "id": "third-conditional-2-error",
+        "topic": "third-conditional",
+        "type": "error",
+        "prompt": "We would have missed the flight if we would not have taken a taxi.",
+        "answer": [
+          "We would have missed the flight if we had not taken a taxi."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "We would have missed the flight if we had not taken a taxi. — Мы бы опоздали на рейс, если бы не взяли такси.",
+        "translation": "Мы бы опоздали на рейс, если бы не взяли такси.",
+        "text": "",
+        "why": "В части с if would не ставят: if we had not taken."
+      },
+      {
+        "id": "third-conditional-3-gap",
+        "topic": "third-conditional",
+        "type": "gap",
+        "prompt": "If it ____ (not / rain), we would have gone to the beach.",
+        "answer": [
+          "had not rained"
+        ],
+        "options": [
+          "had not rained",
+          "did not rain"
+        ],
+        "explanation": "If it had not rained, we would have gone to the beach. — Если бы тогда не пошёл дождь, мы бы сходили на пляж.",
+        "why": "Дождь был, на пляж не пошли (прошлое) → if + had not rained."
+      },
+      {
+        "id": "third-conditional-3-dictation",
+        "topic": "third-conditional",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "If it had not rained, we would have gone to the beach."
+        ],
+        "audio": "If it had not rained, we would have gone to the beach.",
+        "options": [],
+        "explanation": "If it had not rained, we would have gone to the beach. — Если бы тогда не пошёл дождь, мы бы сходили на пляж.",
+        "translation": "Если бы тогда не пошёл дождь, мы бы сходили на пляж.",
+        "text": "",
+        "why": "Дождь был, на пляж не пошли (прошлое) → if + had not rained."
+      },
+      {
+        "id": "third-conditional-4-gap",
+        "topic": "third-conditional",
+        "type": "choice",
+        "prompt": "If I had taken that job, I ____ in London now.",
+        "answer": [
+          "would be living"
+        ],
+        "options": [
+          "would be living",
+          "would have lived"
+        ],
+        "explanation": "If I had taken that job, I would be living in London now. — Если бы я тогда согласился на ту работу, я бы сейчас жил в Лондоне.",
+        "why": "Смешанный тип: нереальное прошлое (had taken) → результат сейчас (now) → would be living (would live тоже возможно).",
+        "wrongExplanations": {
+          "would have lived": "would have lived — результат в прошлом. Но now показывает результат в настоящем → would be living."
+        }
+      },
+      {
+        "id": "third-conditional-4-speaking",
+        "topic": "third-conditional",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "If I had taken that job, I would be living in London now."
+        ],
+        "audio": "If I had taken that job, I would be living in London now.",
+        "options": [],
+        "explanation": "If I had taken that job, I would be living in London now. — Если бы я тогда согласился на ту работу, я бы сейчас жил в Лондоне.",
+        "translation": "Если бы я тогда согласился на ту работу, я бы сейчас жил в Лондоне.",
+        "text": "If I had taken that job, I would be living in London now.",
+        "why": "Смешанный тип: нереальное прошлое (had taken) → результат сейчас (now) → would be living (would live тоже возможно)."
+      },
+      {
+        "id": "third-conditional-5-gap",
+        "topic": "third-conditional",
+        "type": "gap",
+        "prompt": "If I ____ (be) more confident, I would have asked her out.",
+        "answer": [
+          "were",
+          "was",
+          "had been"
+        ],
+        "options": [
+          "were",
+          "would be"
+        ],
+        "explanation": "If I were more confident, I would have asked her out. — Будь я увереннее, я бы пригласил её на свидание.",
+        "why": "Смешанный тип: постоянное качество (неуверенный и сейчас) → were; результат в прошлом → would have asked. had been тоже верно, если речь только о той ситуации."
+      },
+      {
+        "id": "third-conditional-5-translate",
+        "topic": "third-conditional",
+        "type": "translate",
+        "prompt": "Будь я увереннее, я бы пригласил её на свидание.",
+        "answer": [
+          "If I were more confident, I would have asked her out.",
+          "If I was more confident, I would have asked her out.",
+          "If I had been more confident, I would have asked her out.",
+          "If I were more confident, I would have asked her on a date."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: If I were more confident, I would have asked her out.",
+        "translation": "Будь я увереннее, я бы пригласил её на свидание.",
+        "text": "",
+        "why": "Смешанный тип: постоянное качество (неуверенный и сейчас) → were; результат в прошлом → would have asked. had been тоже верно, если речь только о той ситуации."
+      },
+      {
+        "id": "third-conditional-6-gap",
+        "topic": "third-conditional",
+        "type": "choice",
+        "prompt": "She ____ the accident if she had been more careful.",
+        "answer": [
+          "would not have had"
+        ],
+        "options": [
+          "would not have had",
+          "will not have"
+        ],
+        "explanation": "She would not have had the accident if she had been more careful. — Она бы не попала в аварию, если бы была внимательнее.",
+        "why": "Нереальное прошлое → would not have + V3: would not have had.",
+        "wrongExplanations": {
+          "will not have": "will not have — will для реального будущего (первый тип). Авария уже случилась → would not have had."
+        }
+      },
+      {
+        "id": "third-conditional-6-order",
+        "topic": "third-conditional",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "She would not have had the accident if she had been more careful."
+        ],
+        "audio": "",
+        "options": [
+          "She",
+          "would",
+          "not",
+          "have",
+          "had",
+          "the",
+          "accident",
+          "if",
+          "she",
+          "had",
+          "been",
+          "more",
+          "careful."
+        ],
+        "explanation": "She would not have had the accident if she had been more careful. — Она бы не попала в аварию, если бы была внимательнее.",
+        "translation": "Она бы не попала в аварию, если бы была внимательнее.",
+        "text": "",
+        "why": "Нереальное прошлое → would not have + V3: would not have had."
+      },
+      {
+        "id": "third-conditional-7-gap",
+        "topic": "third-conditional",
+        "type": "gap",
+        "prompt": "What ____ (вспомогательный глагол) you have done if you had lost your passport?",
+        "answer": [
+          "would"
+        ],
+        "options": [
+          "would",
+          "will"
+        ],
+        "explanation": "What would you have done if you had lost your passport? — Что бы ты сделал, если бы потерял паспорт?",
+        "why": "Вопрос в третьем типе: What would you have + V3 … if + had V3?"
+      },
+      {
+        "id": "third-conditional-7-error",
+        "topic": "third-conditional",
+        "type": "error",
+        "prompt": "What will you have done if you had lost your passport?",
+        "answer": [
+          "What would you have done if you had lost your passport?"
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "What would you have done if you had lost your passport? — Что бы ты сделал, если бы потерял паспорт?",
+        "translation": "Что бы ты сделал, если бы потерял паспорт?",
+        "text": "",
+        "why": "В третьем типе — would have, не will have."
+      },
+      {
+        "id": "third-conditional-8-gap",
+        "topic": "third-conditional",
+        "type": "choice",
+        "prompt": "If you had listened to me, you ____ in this mess now.",
+        "answer": [
+          "would not be"
+        ],
+        "options": [
+          "would not be",
+          "would not have been"
+        ],
+        "explanation": "If you had listened to me, you would not be in this mess now. — Если бы ты тогда меня послушал, ты бы сейчас не оказался в этой ситуации.",
+        "why": "Смешанный тип: прошлое (had listened) → результат сейчас (now) → would not be.",
+        "wrongExplanations": {
+          "would not have been": "would not have been — результат в прошлом; now требует результата в настоящем → would not be."
+        }
+      },
+      {
+        "id": "third-conditional-8-dictation",
+        "topic": "third-conditional",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "If you had listened to me, you would not be in this mess now."
+        ],
+        "audio": "If you had listened to me, you would not be in this mess now.",
+        "options": [],
+        "explanation": "If you had listened to me, you would not be in this mess now. — Если бы ты тогда меня послушал, ты бы сейчас не оказался в этой ситуации.",
+        "translation": "Если бы ты тогда меня послушал, ты бы сейчас не оказался в этой ситуации.",
+        "text": "",
+        "why": "Смешанный тип: прошлое (had listened) → результат сейчас (now) → would not be."
+      },
+      {
+        "id": "third-conditional-9-gap",
+        "topic": "third-conditional",
+        "type": "gap",
+        "prompt": "If I had seen you, I ____ (say) hello.",
+        "answer": [
+          "would have said"
+        ],
+        "options": [
+          "would have said",
+          "would say"
+        ],
+        "explanation": "If I had seen you, I would have said hello. — Если бы я тебя увидел, я бы поздоровался.",
+        "why": "Третий тип: if + had seen → would have said."
+      },
+      {
+        "id": "third-conditional-9-speaking",
+        "topic": "third-conditional",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "If I had seen you, I would have said hello."
+        ],
+        "audio": "If I had seen you, I would have said hello.",
+        "options": [],
+        "explanation": "If I had seen you, I would have said hello. — Если бы я тебя увидел, я бы поздоровался.",
+        "translation": "Если бы я тебя увидел, я бы поздоровался.",
+        "text": "If I had seen you, I would have said hello.",
+        "why": "Третий тип: if + had seen → would have said."
+      }
+    ],
+    "formulaParts": {
+      "positive": "If I had known, I would have helped. | If I had taken the job, I would be rich now.",
+      "negative": "If it had not rained, we would have gone. / I would not have gone if…",
+      "question": "What would you have done if…? / Would you have come if I had asked?"
+    },
+    "markers": [
+      "if + had V3, would/could/might have V3; now / today в главной части → смешанный тип; but I didn't / but it did — реальность была противоположной"
+    ],
+    "exceptions": [
+      "would не ставят после if: If I had known (не If I would have known).",
+      "I'd = I had (в части с if) или I would (в главной): If I'd known, I'd have come.",
+      "could have / might have — «смог бы / возможно бы»: We might have won.",
+      "Инверсия без if: Had I known, I would have helped (см. тему «Inversion»)."
+    ],
+    "compareWith": {
+      "topic": "second-conditional",
+      "title": "Second vs Third conditional",
+      "text": "Second — нереально сейчас (if + Past, would + V). Third — нереально в прошлом (if + had V3, would have V3).",
+      "examples": [
+        {
+          "en": "If I had money, I would buy it.",
+          "ru": "Если бы у меня были деньги, я бы купил (сейчас денег нет)."
+        },
+        {
+          "en": "If I had had money, I would have bought it.",
+          "ru": "Если бы тогда были деньги, я бы купил (но не было)."
+        }
+      ]
+    }
   }
 ]
