@@ -8326,7 +8326,7 @@
     }
   },
   {
-    "id": "third-conditional",
+    "id": "third-mixed-conditionals",
     "title": "Third & mixed conditionals",
     "level": "B2",
     "description": "20 упражнений · 10 минут",
@@ -8381,8 +8381,8 @@
     ],
     "exercises": [
       {
-        "id": "third-conditional-0-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-0-gap",
+        "topic": "third-mixed-conditionals",
         "type": "choice",
         "prompt": "If I had known about the party, I ____.",
         "answer": [
@@ -8399,8 +8399,8 @@
         }
       },
       {
-        "id": "third-conditional-0-translate",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-0-translate",
+        "topic": "third-mixed-conditionals",
         "type": "translate",
         "prompt": "Если бы я знал о вечеринке, я бы пришёл.",
         "answer": [
@@ -8416,8 +8416,8 @@
         "why": "Условие и результат в прошлом (не знал → не пришёл) → третий тип: would have come."
       },
       {
-        "id": "third-conditional-1-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-1-gap",
+        "topic": "third-mixed-conditionals",
         "type": "gap",
         "prompt": "If she ____ (study) harder, she would have passed the exam.",
         "answer": [
@@ -8431,8 +8431,8 @@
         "why": "Нереальное прошлое: в части с if — Past Perfect: had studied (would в if не ставят)."
       },
       {
-        "id": "third-conditional-1-order",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-1-order",
+        "topic": "third-mixed-conditionals",
         "type": "order",
         "prompt": "Собери предложение",
         "answer": [
@@ -8458,8 +8458,8 @@
         "why": "Нереальное прошлое: в части с if — Past Perfect: had studied (would в if не ставят)."
       },
       {
-        "id": "third-conditional-2-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-2-gap",
+        "topic": "third-mixed-conditionals",
         "type": "choice",
         "prompt": "We would have missed the flight if we ____ a taxi.",
         "answer": [
@@ -8476,8 +8476,8 @@
         }
       },
       {
-        "id": "third-conditional-2-error",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-2-error",
+        "topic": "third-mixed-conditionals",
         "type": "error",
         "prompt": "We would have missed the flight if we would not have taken a taxi.",
         "answer": [
@@ -8491,8 +8491,8 @@
         "why": "В части с if would не ставят: if we had not taken."
       },
       {
-        "id": "third-conditional-3-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-3-gap",
+        "topic": "third-mixed-conditionals",
         "type": "gap",
         "prompt": "If it ____ (not / rain), we would have gone to the beach.",
         "answer": [
@@ -8506,8 +8506,8 @@
         "why": "Дождь был, на пляж не пошли (прошлое) → if + had not rained."
       },
       {
-        "id": "third-conditional-3-dictation",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-3-dictation",
+        "topic": "third-mixed-conditionals",
         "type": "dictation",
         "prompt": "Прослушай и запиши",
         "answer": [
@@ -8521,8 +8521,8 @@
         "why": "Дождь был, на пляж не пошли (прошлое) → if + had not rained."
       },
       {
-        "id": "third-conditional-4-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-4-gap",
+        "topic": "third-mixed-conditionals",
         "type": "choice",
         "prompt": "If I had taken that job, I ____ in London now.",
         "answer": [
@@ -8539,8 +8539,8 @@
         }
       },
       {
-        "id": "third-conditional-4-speaking",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-4-speaking",
+        "topic": "third-mixed-conditionals",
         "type": "speaking",
         "prompt": "Прочитай фразу вслух",
         "answer": [
@@ -8554,8 +8554,8 @@
         "why": "Смешанный тип: нереальное прошлое (had taken) → результат сейчас (now) → would be living (would live тоже возможно)."
       },
       {
-        "id": "third-conditional-5-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-5-gap",
+        "topic": "third-mixed-conditionals",
         "type": "gap",
         "prompt": "If I ____ (be) more confident, I would have asked her out.",
         "answer": [
@@ -8571,8 +8571,8 @@
         "why": "Смешанный тип: постоянное качество (неуверенный и сейчас) → were; результат в прошлом → would have asked. had been тоже верно, если речь только о той ситуации."
       },
       {
-        "id": "third-conditional-5-translate",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-5-translate",
+        "topic": "third-mixed-conditionals",
         "type": "translate",
         "prompt": "Будь я увереннее, я бы пригласил её на свидание.",
         "answer": [
@@ -8589,8 +8589,8 @@
         "why": "Смешанный тип: постоянное качество (неуверенный и сейчас) → were; результат в прошлом → would have asked. had been тоже верно, если речь только о той ситуации."
       },
       {
-        "id": "third-conditional-6-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-6-gap",
+        "topic": "third-mixed-conditionals",
         "type": "choice",
         "prompt": "She ____ the accident if she had been more careful.",
         "answer": [
@@ -8607,8 +8607,8 @@
         }
       },
       {
-        "id": "third-conditional-6-order",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-6-order",
+        "topic": "third-mixed-conditionals",
         "type": "order",
         "prompt": "Собери предложение",
         "answer": [
@@ -8636,8 +8636,8 @@
         "why": "Нереальное прошлое → would not have + V3: would not have had."
       },
       {
-        "id": "third-conditional-7-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-7-gap",
+        "topic": "third-mixed-conditionals",
         "type": "gap",
         "prompt": "What ____ (вспомогательный глагол) you have done if you had lost your passport?",
         "answer": [
@@ -8651,8 +8651,8 @@
         "why": "Вопрос в третьем типе: What would you have + V3 … if + had V3?"
       },
       {
-        "id": "third-conditional-7-error",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-7-error",
+        "topic": "third-mixed-conditionals",
         "type": "error",
         "prompt": "What will you have done if you had lost your passport?",
         "answer": [
@@ -8666,8 +8666,8 @@
         "why": "В третьем типе — would have, не will have."
       },
       {
-        "id": "third-conditional-8-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-8-gap",
+        "topic": "third-mixed-conditionals",
         "type": "choice",
         "prompt": "If you had listened to me, you ____ in this mess now.",
         "answer": [
@@ -8684,8 +8684,8 @@
         }
       },
       {
-        "id": "third-conditional-8-dictation",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-8-dictation",
+        "topic": "third-mixed-conditionals",
         "type": "dictation",
         "prompt": "Прослушай и запиши",
         "answer": [
@@ -8699,8 +8699,8 @@
         "why": "Смешанный тип: прошлое (had listened) → результат сейчас (now) → would not be."
       },
       {
-        "id": "third-conditional-9-gap",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-9-gap",
+        "topic": "third-mixed-conditionals",
         "type": "gap",
         "prompt": "If I had seen you, I ____ (say) hello.",
         "answer": [
@@ -8714,8 +8714,8 @@
         "why": "Третий тип: if + had seen → would have said."
       },
       {
-        "id": "third-conditional-9-speaking",
-        "topic": "third-conditional",
+        "id": "third-mixed-conditionals-9-speaking",
+        "topic": "third-mixed-conditionals",
         "type": "speaking",
         "prompt": "Прочитай фразу вслух",
         "answer": [
@@ -8760,7 +8760,7 @@
     }
   },
   {
-    "id": "future-continuous-perfect",
+    "id": "future-perfect-continuous",
     "title": "Future Continuous & Future Perfect",
     "level": "B2",
     "description": "20 упражнений · 10 минут",
@@ -8815,8 +8815,8 @@
     ],
     "exercises": [
       {
-        "id": "future-continuous-perfect-0-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-0-gap",
+        "topic": "future-perfect-continuous",
         "type": "choice",
         "prompt": "This time tomorrow I ____ on a beach.",
         "answer": [
@@ -8833,8 +8833,8 @@
         }
       },
       {
-        "id": "future-continuous-perfect-0-translate",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-0-translate",
+        "topic": "future-perfect-continuous",
         "type": "translate",
         "prompt": "Завтра в это время я буду лежать на пляже.",
         "answer": [
@@ -8852,8 +8852,8 @@
         "why": "this time tomorrow — процесс в конкретный момент будущего → Future Continuous: will be lying."
       },
       {
-        "id": "future-continuous-perfect-1-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-1-gap",
+        "topic": "future-perfect-continuous",
         "type": "gap",
         "prompt": "By next June, I ____ (finish) university.",
         "answer": [
@@ -8867,8 +8867,8 @@
         "why": "by + момент в будущем: действие завершится к нему → will have + V3: will have finished."
       },
       {
-        "id": "future-continuous-perfect-1-order",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-1-order",
+        "topic": "future-perfect-continuous",
         "type": "order",
         "prompt": "Собери предложение",
         "answer": [
@@ -8891,8 +8891,8 @@
         "why": "by + момент в будущем: действие завершится к нему → will have + V3: will have finished."
       },
       {
-        "id": "future-continuous-perfect-2-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-2-gap",
+        "topic": "future-perfect-continuous",
         "type": "choice",
         "prompt": "Please don't call at eight because we ____ dinner.",
         "answer": [
@@ -8909,8 +8909,8 @@
         }
       },
       {
-        "id": "future-continuous-perfect-2-error",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-2-error",
+        "topic": "future-perfect-continuous",
         "type": "error",
         "prompt": "Please don't call at eight because we will having dinner.",
         "answer": [
@@ -8924,8 +8924,8 @@
         "why": "Future Continuous = will + be + V-ing: пропущено be."
       },
       {
-        "id": "future-continuous-perfect-3-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-3-gap",
+        "topic": "future-perfect-continuous",
         "type": "gap",
         "prompt": "By the time you arrive, the film ____ (start).",
         "answer": [
@@ -8940,8 +8940,8 @@
         "why": "Фильм начнётся раньше твоего приезда → will have started. В части by the time — Present Simple (arrive)."
       },
       {
-        "id": "future-continuous-perfect-3-dictation",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-3-dictation",
+        "topic": "future-perfect-continuous",
         "type": "dictation",
         "prompt": "Прослушай и запиши",
         "answer": [
@@ -8955,8 +8955,8 @@
         "why": "Фильм начнётся раньше твоего приезда → will have started. В части by the time — Present Simple (arrive)."
       },
       {
-        "id": "future-continuous-perfect-4-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-4-gap",
+        "topic": "future-perfect-continuous",
         "type": "choice",
         "prompt": "Next month she ____ here for ten years.",
         "answer": [
@@ -8973,8 +8973,8 @@
         }
       },
       {
-        "id": "future-continuous-perfect-4-speaking",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-4-speaking",
+        "topic": "future-perfect-continuous",
         "type": "speaking",
         "prompt": "Прочитай фразу вслух",
         "answer": [
@@ -8988,8 +8988,8 @@
         "why": "Подсчёт срока к моменту в будущем (for ten years … next month) → will have worked."
       },
       {
-        "id": "future-continuous-perfect-5-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-5-gap",
+        "topic": "future-perfect-continuous",
         "type": "gap",
         "prompt": "At 10 am tomorrow, she ____ (fly) to Paris.",
         "answer": [
@@ -9003,8 +9003,8 @@
         "why": "В 10 утра полёт будет в процессе → will be flying. will fly значило бы «в 10 вылетит»."
       },
       {
-        "id": "future-continuous-perfect-5-translate",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-5-translate",
+        "topic": "future-perfect-continuous",
         "type": "translate",
         "prompt": "Завтра в 10 утра она будет лететь в Париж.",
         "answer": [
@@ -9021,8 +9021,8 @@
         "why": "В 10 утра полёт будет в процессе → will be flying. will fly значило бы «в 10 вылетит»."
       },
       {
-        "id": "future-continuous-perfect-6-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-6-gap",
+        "topic": "future-perfect-continuous",
         "type": "choice",
         "prompt": "By the end of the day, I ____ 200 emails.",
         "answer": [
@@ -9039,8 +9039,8 @@
         }
       },
       {
-        "id": "future-continuous-perfect-6-order",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-6-order",
+        "topic": "future-perfect-continuous",
         "type": "order",
         "prompt": "Собери предложение",
         "answer": [
@@ -9067,8 +9067,8 @@
         "why": "by the end of the day — к моменту действие завершится → will have answered."
       },
       {
-        "id": "future-continuous-perfect-7-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-7-gap",
+        "topic": "future-perfect-continuous",
         "type": "gap",
         "prompt": "We ____ (not / finish) the project by Friday.",
         "answer": [
@@ -9082,8 +9082,8 @@
         "why": "Отрицание Future Perfect: will not have + V3."
       },
       {
-        "id": "future-continuous-perfect-7-error",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-7-error",
+        "topic": "future-perfect-continuous",
         "type": "error",
         "prompt": "We will not have finish the project by Friday.",
         "answer": [
@@ -9097,8 +9097,8 @@
         "why": "После will have нужна третья форма: finished."
       },
       {
-        "id": "future-continuous-perfect-8-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-8-gap",
+        "topic": "future-perfect-continuous",
         "type": "choice",
         "prompt": "Will you ____ Tom at the meeting later?",
         "answer": [
@@ -9115,8 +9115,8 @@
         }
       },
       {
-        "id": "future-continuous-perfect-8-dictation",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-8-dictation",
+        "topic": "future-perfect-continuous",
         "type": "dictation",
         "prompt": "Прослушай и запиши",
         "answer": [
@@ -9130,8 +9130,8 @@
         "why": "Вежливый вопрос о чужих планах → Will you be + V-ing?"
       },
       {
-        "id": "future-continuous-perfect-9-gap",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-9-gap",
+        "topic": "future-perfect-continuous",
         "type": "gap",
         "prompt": "How long ____ (вспомогательный глагол) you have lived here by next year?",
         "answer": [
@@ -9145,8 +9145,8 @@
         "why": "Срок к моменту в будущем (by next year) → How long will you have + V3?"
       },
       {
-        "id": "future-continuous-perfect-9-speaking",
-        "topic": "future-continuous-perfect",
+        "id": "future-perfect-continuous-9-speaking",
+        "topic": "future-perfect-continuous",
         "type": "speaking",
         "prompt": "Прочитай фразу вслух",
         "answer": [
@@ -9614,6 +9614,1298 @@
         {
           "en": "I wish you had got the job.",
           "ru": "Жаль, что ты не получил эту работу."
+        }
+      ]
+    }
+  },
+  {
+    "id": "passive-advanced",
+    "title": "Advanced passive",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "be (любое время) + V3 | modal + be + V3 | have/get + object + V3 | It is said that… / He is said to…",
+    "explanation": "Пассив строится во всех временах одинаково: нужная форма be + V3. Continuous — is/was being repaired, Perfect — has/had been sent, будущее — will be built, модальные — must/can/should be finished. Have/get something done — услугу делает кто-то другой для нас: I had my hair cut (меня подстригли), I need to get my phone repaired. Безличный пассив с глаголами мнения (say, believe, think, expect, know) — нейтральный, «газетный» стиль: It is believed that the painting is a fake = The painting is believed to be a fake. После be said/believed — to + V (или to have + V3 о прошлом): He is said to be rich; He is said to have made a fortune.",
+    "mistakes": [
+      "Не пропускай be после модального: must be finished, не must finished.",
+      "В Continuous нужно being: is being repaired, не is repairing (актив).",
+      "have + объект + V3: had my hair cut, не had cut my hair (сам себя подстриг)."
+    ],
+    "examples": [
+      {
+        "en": "The bridge is being repaired at the moment.",
+        "ru": "Мост сейчас ремонтируют."
+      },
+      {
+        "en": "The documents have already been sent.",
+        "ru": "Документы уже отправлены."
+      },
+      {
+        "en": "This work must be finished by Friday.",
+        "ru": "Эту работу нужно закончить к пятнице."
+      },
+      {
+        "en": "I had my hair cut yesterday.",
+        "ru": "Вчера я подстригся (в парикмахерской)."
+      },
+      {
+        "en": "He is said to be very rich.",
+        "ru": "Говорят, что он очень богат."
+      },
+      {
+        "en": "It is believed that the painting is a fake.",
+        "ru": "Считается, что картина — подделка."
+      },
+      {
+        "en": "The new hospital will be built next year.",
+        "ru": "Новую больницу построят в следующем году."
+      },
+      {
+        "en": "The suspect was being questioned by the police when I arrived.",
+        "ru": "Когда я пришёл, подозреваемого допрашивала полиция."
+      },
+      {
+        "en": "I need to get my phone repaired.",
+        "ru": "Мне нужно отдать телефон в ремонт."
+      },
+      {
+        "en": "The results have not been published yet.",
+        "ru": "Результаты ещё не опубликованы."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "passive-advanced-0-gap",
+        "topic": "passive-advanced",
+        "type": "choice",
+        "prompt": "The bridge ____ at the moment.",
+        "answer": [
+          "is being repaired"
+        ],
+        "options": [
+          "is being repaired",
+          "is repairing"
+        ],
+        "explanation": "The bridge is being repaired at the moment. — Мост сейчас ремонтируют.",
+        "why": "Процесс сейчас + мост — объект действия → пассив Present Continuous: is being repaired.",
+        "wrongExplanations": {
+          "is repairing": "is repairing — актив: «мост ремонтирует (что-то)». Мост ремонтируют → is being repaired."
+        }
+      },
+      {
+        "id": "passive-advanced-0-translate",
+        "topic": "passive-advanced",
+        "type": "translate",
+        "prompt": "Мост сейчас ремонтируют.",
+        "answer": [
+          "The bridge is being repaired at the moment.",
+          "The bridge is being repaired now.",
+          "The bridge is being repaired right now.",
+          "They are repairing the bridge now.",
+          "They are repairing the bridge at the moment."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: The bridge is being repaired at the moment.",
+        "translation": "Мост сейчас ремонтируют.",
+        "text": "",
+        "why": "Процесс сейчас + мост — объект действия → пассив Present Continuous: is being repaired."
+      },
+      {
+        "id": "passive-advanced-1-gap",
+        "topic": "passive-advanced",
+        "type": "gap",
+        "prompt": "The documents have already ____ (send).",
+        "answer": [
+          "been sent"
+        ],
+        "options": [
+          "been sent",
+          "sent"
+        ],
+        "explanation": "The documents have already been sent. — Документы уже отправлены.",
+        "why": "Пассив Present Perfect: have been + V3 → been sent. «have already sent» значило бы «документы отправили (что-то)»."
+      },
+      {
+        "id": "passive-advanced-1-order",
+        "topic": "passive-advanced",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "The documents have already been sent."
+        ],
+        "audio": "",
+        "options": [
+          "The",
+          "documents",
+          "have",
+          "already",
+          "been",
+          "sent."
+        ],
+        "explanation": "The documents have already been sent. — Документы уже отправлены.",
+        "translation": "Документы уже отправлены.",
+        "text": "",
+        "why": "Пассив Present Perfect: have been + V3 → been sent. «have already sent» значило бы «документы отправили (что-то)»."
+      },
+      {
+        "id": "passive-advanced-2-gap",
+        "topic": "passive-advanced",
+        "type": "choice",
+        "prompt": "This work must ____ by Friday.",
+        "answer": [
+          "be finished"
+        ],
+        "options": [
+          "be finished",
+          "finished"
+        ],
+        "explanation": "This work must be finished by Friday. — Эту работу нужно закончить к пятнице.",
+        "why": "Модальный пассив: must + be + V3.",
+        "wrongExplanations": {
+          "finished": "finished — после must нужен глагол в начальной форме; в пассиве это be + V3: be finished."
+        }
+      },
+      {
+        "id": "passive-advanced-2-error",
+        "topic": "passive-advanced",
+        "type": "error",
+        "prompt": "This work must finished by Friday.",
+        "answer": [
+          "This work must be finished by Friday."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "This work must be finished by Friday. — Эту работу нужно закончить к пятнице.",
+        "translation": "Эту работу нужно закончить к пятнице.",
+        "text": "",
+        "why": "После must в пассиве нужно be: must be finished."
+      },
+      {
+        "id": "passive-advanced-3-gap",
+        "topic": "passive-advanced",
+        "type": "gap",
+        "prompt": "I ____ (have / my hair / cut) yesterday.",
+        "answer": [
+          "had my hair cut",
+          "got my hair cut"
+        ],
+        "options": [
+          "had my hair cut",
+          "cut my hair"
+        ],
+        "explanation": "I had my hair cut yesterday. — Вчера я подстригся (в парикмахерской).",
+        "why": "Услугу сделал кто-то другой → have + объект + V3: had my hair cut. «I cut my hair» — подстриг сам себя."
+      },
+      {
+        "id": "passive-advanced-3-dictation",
+        "topic": "passive-advanced",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "I had my hair cut yesterday."
+        ],
+        "audio": "I had my hair cut yesterday.",
+        "options": [],
+        "explanation": "I had my hair cut yesterday. — Вчера я подстригся (в парикмахерской).",
+        "translation": "Вчера я подстригся (в парикмахерской).",
+        "text": "",
+        "why": "Услугу сделал кто-то другой → have + объект + V3: had my hair cut. «I cut my hair» — подстриг сам себя."
+      },
+      {
+        "id": "passive-advanced-4-gap",
+        "topic": "passive-advanced",
+        "type": "choice",
+        "prompt": "He is said ____ very rich.",
+        "answer": [
+          "to be"
+        ],
+        "options": [
+          "to be",
+          "being"
+        ],
+        "explanation": "He is said to be very rich. — Говорят, что он очень богат.",
+        "why": "Безличный пассив: be said + to + V: is said to be.",
+        "wrongExplanations": {
+          "being": "being — после be said нужен инфинитив: to be."
+        }
+      },
+      {
+        "id": "passive-advanced-4-speaking",
+        "topic": "passive-advanced",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "He is said to be very rich."
+        ],
+        "audio": "He is said to be very rich.",
+        "options": [],
+        "explanation": "He is said to be very rich. — Говорят, что он очень богат.",
+        "translation": "Говорят, что он очень богат.",
+        "text": "He is said to be very rich.",
+        "why": "Безличный пассив: be said + to + V: is said to be."
+      },
+      {
+        "id": "passive-advanced-5-gap",
+        "topic": "passive-advanced",
+        "type": "gap",
+        "prompt": "It ____ (believe) that the painting is a fake.",
+        "answer": [
+          "is believed"
+        ],
+        "options": [
+          "is believed",
+          "believes"
+        ],
+        "explanation": "It is believed that the painting is a fake. — Считается, что картина — подделка.",
+        "why": "«Считается, что…» → It is believed that… (пассив глагола мнения)."
+      },
+      {
+        "id": "passive-advanced-5-translate",
+        "topic": "passive-advanced",
+        "type": "translate",
+        "prompt": "Считается, что картина — подделка.",
+        "answer": [
+          "It is believed that the painting is a fake.",
+          "The painting is believed to be a fake.",
+          "It is thought that the painting is a fake.",
+          "People believe that the painting is a fake.",
+          "It is believed the painting is a fake."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: It is believed that the painting is a fake.",
+        "translation": "Считается, что картина — подделка.",
+        "text": "",
+        "why": "«Считается, что…» → It is believed that… (пассив глагола мнения)."
+      },
+      {
+        "id": "passive-advanced-6-gap",
+        "topic": "passive-advanced",
+        "type": "choice",
+        "prompt": "The new hospital ____ next year.",
+        "answer": [
+          "will be built"
+        ],
+        "options": [
+          "will be built",
+          "will build"
+        ],
+        "explanation": "The new hospital will be built next year. — Новую больницу построят в следующем году.",
+        "why": "Больница — объект действия, будущее → will be + V3: will be built.",
+        "wrongExplanations": {
+          "will build": "will build — актив: «больница построит (что-то)». Больницу строят → will be built."
+        }
+      },
+      {
+        "id": "passive-advanced-6-order",
+        "topic": "passive-advanced",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "The new hospital will be built next year."
+        ],
+        "audio": "",
+        "options": [
+          "The",
+          "new",
+          "hospital",
+          "will",
+          "be",
+          "built",
+          "next",
+          "year."
+        ],
+        "explanation": "The new hospital will be built next year. — Новую больницу построят в следующем году.",
+        "translation": "Новую больницу построят в следующем году.",
+        "text": "",
+        "why": "Больница — объект действия, будущее → will be + V3: will be built."
+      },
+      {
+        "id": "passive-advanced-7-gap",
+        "topic": "passive-advanced",
+        "type": "gap",
+        "prompt": "The suspect ____ (question) by the police when I arrived.",
+        "answer": [
+          "was being questioned"
+        ],
+        "options": [
+          "was being questioned",
+          "was questioning"
+        ],
+        "explanation": "The suspect was being questioned by the police when I arrived. — Когда я пришёл, подозреваемого допрашивала полиция.",
+        "why": "Процесс в момент прошлого + пассив → was being + V3: was being questioned."
+      },
+      {
+        "id": "passive-advanced-7-error",
+        "topic": "passive-advanced",
+        "type": "error",
+        "prompt": "The suspect was being question by the police when I arrived.",
+        "answer": [
+          "The suspect was being questioned by the police when I arrived."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "The suspect was being questioned by the police when I arrived. — Когда я пришёл, подозреваемого допрашивала полиция.",
+        "translation": "Когда я пришёл, подозреваемого допрашивала полиция.",
+        "text": "",
+        "why": "После being нужна третья форма: questioned."
+      },
+      {
+        "id": "passive-advanced-8-gap",
+        "topic": "passive-advanced",
+        "type": "choice",
+        "prompt": "I need to get my phone ____.",
+        "answer": [
+          "repaired"
+        ],
+        "options": [
+          "repaired",
+          "repair"
+        ],
+        "explanation": "I need to get my phone repaired. — Мне нужно отдать телефон в ремонт.",
+        "why": "get + объект + V3 — услугу делает кто-то другой: get my phone repaired.",
+        "wrongExplanations": {
+          "repair": "repair — после get my phone нужна третья форма (V3): repaired."
+        }
+      },
+      {
+        "id": "passive-advanced-8-dictation",
+        "topic": "passive-advanced",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "I need to get my phone repaired."
+        ],
+        "audio": "I need to get my phone repaired.",
+        "options": [],
+        "explanation": "I need to get my phone repaired. — Мне нужно отдать телефон в ремонт.",
+        "translation": "Мне нужно отдать телефон в ремонт.",
+        "text": "",
+        "why": "get + объект + V3 — услугу делает кто-то другой: get my phone repaired."
+      },
+      {
+        "id": "passive-advanced-9-gap",
+        "topic": "passive-advanced",
+        "type": "gap",
+        "prompt": "The results have not ____ (publish) yet.",
+        "answer": [
+          "been published"
+        ],
+        "options": [
+          "been published",
+          "published"
+        ],
+        "explanation": "The results have not been published yet. — Результаты ещё не опубликованы.",
+        "why": "Пассив Present Perfect в отрицании: have not been + V3."
+      },
+      {
+        "id": "passive-advanced-9-speaking",
+        "topic": "passive-advanced",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "The results have not been published yet."
+        ],
+        "audio": "The results have not been published yet.",
+        "options": [],
+        "explanation": "The results have not been published yet. — Результаты ещё не опубликованы.",
+        "translation": "Результаты ещё не опубликованы.",
+        "text": "The results have not been published yet.",
+        "why": "Пассив Present Perfect в отрицании: have not been + V3."
+      }
+    ],
+    "formulaParts": {
+      "positive": "It is being repaired. / It has been sent. / It must be finished. / I had my hair cut. / He is said to be rich.",
+      "negative": "It has not been published yet. / It must not be opened.",
+      "question": "Has it been sent? / Is it being repaired? / Where did you get your phone repaired?"
+    },
+    "markers": [
+      "being + V3 (процесс), been + V3 (Perfect), modal + be + V3, have/get + объект + V3, It is said/believed/thought/expected that…"
+    ],
+    "exceptions": [
+      "have something done ≠ have done something: I had my car washed (мне помыли) / I have washed my car (я сам).",
+      "get something done — разговорнее, чем have.",
+      "Нельзя ставить в пассив глаголы без дополнения: The accident happened (не was happened).",
+      "He is said to have left (to have + V3) — о действии раньше момента речи."
+    ],
+    "compareWith": {
+      "topic": "passive",
+      "title": "Базовый vs продвинутый пассив",
+      "text": "Базовый: is/was + V3. Продвинутый: те же правила для Continuous, Perfect, модальных и конструкции have something done.",
+      "examples": [
+        {
+          "en": "The bridge was repaired.",
+          "ru": "Мост отремонтировали."
+        },
+        {
+          "en": "The bridge is being repaired.",
+          "ru": "Мост сейчас ремонтируют."
+        },
+        {
+          "en": "The bridge has been repaired.",
+          "ru": "Мост уже отремонтирован."
+        }
+      ]
+    }
+  },
+  {
+    "id": "modals-deduction",
+    "title": "Modals of deduction",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "must / might / may / could / can't + V (сейчас) | + have V3 (прошлое)",
+    "explanation": "Модальные глаголы вывода показывают, насколько мы уверены в догадке. Must — «наверняка, должно быть» (почти уверены, что да): She must be tired. Can't / couldn't — «не может быть» (почти уверены, что нет): That can't be Tom. Might / may / could — «возможно» (50/50): He might be at the gym. О настоящем — модальный + V (или be + V-ing), о прошлом — модальный + have + V3: It must have rained; He can't have seen us; I might have left them at work. Противоположность must в выводах — can't, а не mustn't (mustn't — это запрет).",
+    "mistakes": [
+      "Не используй mustn't для вывода: It can't be true, не It mustn't be true.",
+      "О прошлом нужно have + V3: must have rained, не must rained.",
+      "После модального глагола — без to: might be, не might to be."
+    ],
+    "examples": [
+      {
+        "en": "She has been working all day. She must be tired.",
+        "ru": "Она весь день работала. Она, должно быть, устала."
+      },
+      {
+        "en": "That can't be Tom because he is in Paris this week.",
+        "ru": "Это не может быть Том: он на этой неделе в Париже."
+      },
+      {
+        "en": "I'm not sure where he is. He might be at the gym.",
+        "ru": "Не знаю, где он. Может быть, он в спортзале."
+      },
+      {
+        "en": "The streets are wet. It must have rained last night.",
+        "ru": "Улицы мокрые. Наверное, ночью шёл дождь."
+      },
+      {
+        "en": "He can't have seen us — he didn't say hello.",
+        "ru": "Он не мог нас видеть — он не поздоровался."
+      },
+      {
+        "en": "I can't find my keys. I might have left them at work.",
+        "ru": "Не могу найти ключи. Возможно, я оставил их на работе."
+      },
+      {
+        "en": "You can't be hungry already — you've just had lunch!",
+        "ru": "Не может быть, что ты уже голоден — ты только что пообедал!"
+      },
+      {
+        "en": "She must have forgotten about the meeting — she's never late.",
+        "ru": "Она, должно быть, забыла о встрече — она никогда не опаздывает."
+      },
+      {
+        "en": "Someone is at the door. It could be the postman.",
+        "ru": "Кто-то у двери. Может, это почтальон."
+      },
+      {
+        "en": "They are an hour late. They might have got lost.",
+        "ru": "Они опаздывают на час. Возможно, они заблудились."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "modals-deduction-0-gap",
+        "topic": "modals-deduction",
+        "type": "choice",
+        "prompt": "She has been working all day. She ____ be tired.",
+        "answer": [
+          "must"
+        ],
+        "options": [
+          "must",
+          "can't"
+        ],
+        "explanation": "She has been working all day. She must be tired. — Она весь день работала. Она, должно быть, устала.",
+        "why": "Логичный вывод, мы почти уверены → must.",
+        "wrongExplanations": {
+          "can't": "can't — уверенность, что это невозможно. После целого дня работы вывод обратный: она наверняка устала → must."
+        }
+      },
+      {
+        "id": "modals-deduction-0-translate",
+        "topic": "modals-deduction",
+        "type": "translate",
+        "prompt": "Она весь день работала. Она, должно быть, устала.",
+        "answer": [
+          "She has been working all day. She must be tired.",
+          "She has worked all day. She must be tired.",
+          "She worked all day. She must be tired.",
+          "She has been working all day, so she must be tired."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: She has been working all day. She must be tired.",
+        "translation": "Она весь день работала. Она, должно быть, устала.",
+        "text": "",
+        "why": "Логичный вывод, мы почти уверены → must."
+      },
+      {
+        "id": "modals-deduction-1-gap",
+        "topic": "modals-deduction",
+        "type": "gap",
+        "prompt": "That ____ (невозможно — модальный глагол) be Tom because he is in Paris this week.",
+        "answer": [
+          "cannot",
+          "could not"
+        ],
+        "options": [
+          "cannot",
+          "mustn't"
+        ],
+        "explanation": "That can't be Tom because he is in Paris this week. — Это не может быть Том: он на этой неделе в Париже.",
+        "why": "Уверены, что нет → can't (couldn't тоже верно). mustn't — запрет, не вывод."
+      },
+      {
+        "id": "modals-deduction-1-order",
+        "topic": "modals-deduction",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "That can't be Tom because he is in Paris this week."
+        ],
+        "audio": "",
+        "options": [
+          "That",
+          "can't",
+          "be",
+          "Tom",
+          "because",
+          "he",
+          "is",
+          "in",
+          "Paris",
+          "this",
+          "week."
+        ],
+        "explanation": "That can't be Tom because he is in Paris this week. — Это не может быть Том: он на этой неделе в Париже.",
+        "translation": "Это не может быть Том: он на этой неделе в Париже.",
+        "text": "",
+        "why": "Уверены, что нет → can't (couldn't тоже верно). mustn't — запрет, не вывод."
+      },
+      {
+        "id": "modals-deduction-2-gap",
+        "topic": "modals-deduction",
+        "type": "choice",
+        "prompt": "I'm not sure where he is. He ____ be at the gym.",
+        "answer": [
+          "might"
+        ],
+        "options": [
+          "might",
+          "must"
+        ],
+        "explanation": "I'm not sure where he is. He might be at the gym. — Не знаю, где он. Может быть, он в спортзале.",
+        "why": "Не уверены (I'm not sure) → только предположение: might (may/could тоже возможны).",
+        "wrongExplanations": {
+          "must": "must — уверенность («наверняка»), а говорящий не уверен → might."
+        }
+      },
+      {
+        "id": "modals-deduction-2-error",
+        "topic": "modals-deduction",
+        "type": "error",
+        "prompt": "He might is at the gym.",
+        "answer": [
+          "He might be at the gym."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "He might be at the gym. — Может быть, он в спортзале.",
+        "translation": "Может быть, он в спортзале.",
+        "text": "",
+        "why": "После модального might — начальная форма: be."
+      },
+      {
+        "id": "modals-deduction-3-gap",
+        "topic": "modals-deduction",
+        "type": "gap",
+        "prompt": "The streets are wet. It ____ (наверняка) have rained last night.",
+        "answer": [
+          "must"
+        ],
+        "options": [
+          "must",
+          "can't"
+        ],
+        "explanation": "The streets are wet. It must have rained last night. — Улицы мокрые. Наверное, ночью шёл дождь.",
+        "why": "Есть доказательство (мокрые улицы) → уверенный вывод о прошлом: must have + V3."
+      },
+      {
+        "id": "modals-deduction-3-dictation",
+        "topic": "modals-deduction",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "The streets are wet. It must have rained last night."
+        ],
+        "audio": "The streets are wet. It must have rained last night.",
+        "options": [],
+        "explanation": "The streets are wet. It must have rained last night. — Улицы мокрые. Наверное, ночью шёл дождь.",
+        "translation": "Улицы мокрые. Наверное, ночью шёл дождь.",
+        "text": "",
+        "why": "Есть доказательство (мокрые улицы) → уверенный вывод о прошлом: must have + V3."
+      },
+      {
+        "id": "modals-deduction-4-gap",
+        "topic": "modals-deduction",
+        "type": "choice",
+        "prompt": "He ____ have seen us — he didn't say hello.",
+        "answer": [
+          "can't"
+        ],
+        "options": [
+          "can't",
+          "must"
+        ],
+        "explanation": "He can't have seen us — he didn't say hello. — Он не мог нас видеть — он не поздоровался.",
+        "why": "Уверены, что нет (не поздоровался) → can't have seen (couldn't have seen тоже верно).",
+        "wrongExplanations": {
+          "must": "must have seen — «наверняка видел», но он не поздоровался — вывод обратный → can't have seen."
+        }
+      },
+      {
+        "id": "modals-deduction-4-speaking",
+        "topic": "modals-deduction",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "He can't have seen us — he didn't say hello."
+        ],
+        "audio": "He can't have seen us — he didn't say hello.",
+        "options": [],
+        "explanation": "He can't have seen us — he didn't say hello. — Он не мог нас видеть — он не поздоровался.",
+        "translation": "Он не мог нас видеть — он не поздоровался.",
+        "text": "He can't have seen us — he didn't say hello.",
+        "why": "Уверены, что нет (не поздоровался) → can't have seen (couldn't have seen тоже верно)."
+      },
+      {
+        "id": "modals-deduction-5-gap",
+        "topic": "modals-deduction",
+        "type": "gap",
+        "prompt": "I can't find my keys. I ____ (возможно) have left them at work.",
+        "answer": [
+          "might",
+          "may",
+          "could"
+        ],
+        "options": [
+          "might",
+          "must to"
+        ],
+        "explanation": "I can't find my keys. I might have left them at work. — Не могу найти ключи. Возможно, я оставил их на работе.",
+        "why": "Предположение о прошлом → might/may/could + have + V3."
+      },
+      {
+        "id": "modals-deduction-5-translate",
+        "topic": "modals-deduction",
+        "type": "translate",
+        "prompt": "Не могу найти ключи. Возможно, я оставил их на работе.",
+        "answer": [
+          "I can't find my keys. I might have left them at work.",
+          "I can't find my keys. I may have left them at work.",
+          "I can't find my keys. I could have left them at work.",
+          "I can't find my keys. Maybe I left them at work.",
+          "I cannot find my keys. I might have left them at work."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: I can't find my keys. I might have left them at work.",
+        "translation": "Не могу найти ключи. Возможно, я оставил их на работе.",
+        "text": "",
+        "why": "Предположение о прошлом → might/may/could + have + V3."
+      },
+      {
+        "id": "modals-deduction-6-gap",
+        "topic": "modals-deduction",
+        "type": "choice",
+        "prompt": "You ____ be hungry already — you've just had lunch!",
+        "answer": [
+          "can't"
+        ],
+        "options": [
+          "can't",
+          "mustn't"
+        ],
+        "explanation": "You can't be hungry already — you've just had lunch! — Не может быть, что ты уже голоден — ты только что пообедал!",
+        "why": "Уверенный вывод «нет» → can't.",
+        "wrongExplanations": {
+          "mustn't": "mustn't — запрет («нельзя быть голодным»), а не вывод. «Не может быть» → can't."
+        }
+      },
+      {
+        "id": "modals-deduction-6-order",
+        "topic": "modals-deduction",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "You can't be hungry already."
+        ],
+        "audio": "",
+        "options": [
+          "You",
+          "can't",
+          "be",
+          "hungry",
+          "already."
+        ],
+        "explanation": "You can't be hungry already. — Не может быть, что ты уже голоден.",
+        "translation": "Не может быть, что ты уже голоден.",
+        "text": "",
+        "why": "Уверенный вывод «нет» → can't."
+      },
+      {
+        "id": "modals-deduction-7-gap",
+        "topic": "modals-deduction",
+        "type": "gap",
+        "prompt": "She ____ (наверняка) have forgotten about the meeting — she's never late.",
+        "answer": [
+          "must"
+        ],
+        "options": [
+          "must",
+          "can't"
+        ],
+        "explanation": "She must have forgotten about the meeting — she's never late. — Она, должно быть, забыла о встрече — она никогда не опаздывает.",
+        "why": "Уверенный вывод о прошлом → must have + V3."
+      },
+      {
+        "id": "modals-deduction-7-error",
+        "topic": "modals-deduction",
+        "type": "error",
+        "prompt": "She must have forget about the meeting.",
+        "answer": [
+          "She must have forgotten about the meeting."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "She must have forgotten about the meeting. — Она, должно быть, забыла о встрече.",
+        "translation": "Она, должно быть, забыла о встрече.",
+        "text": "",
+        "why": "После must have — третья форма: forgotten."
+      },
+      {
+        "id": "modals-deduction-8-gap",
+        "topic": "modals-deduction",
+        "type": "choice",
+        "prompt": "Someone is at the door. It ____ be the postman.",
+        "answer": [
+          "could"
+        ],
+        "options": [
+          "could",
+          "can"
+        ],
+        "explanation": "Someone is at the door. It could be the postman. — Кто-то у двери. Может, это почтальон.",
+        "why": "Догадка о конкретной ситуации → could (might/may тоже).",
+        "wrongExplanations": {
+          "can": "can — общая возможность («так бывает»); для догадки о конкретном случае → could / might / may."
+        }
+      },
+      {
+        "id": "modals-deduction-8-dictation",
+        "topic": "modals-deduction",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "Someone is at the door. It could be the postman."
+        ],
+        "audio": "Someone is at the door. It could be the postman.",
+        "options": [],
+        "explanation": "Someone is at the door. It could be the postman. — Кто-то у двери. Может, это почтальон.",
+        "translation": "Кто-то у двери. Может, это почтальон.",
+        "text": "",
+        "why": "Догадка о конкретной ситуации → could (might/may тоже)."
+      },
+      {
+        "id": "modals-deduction-9-gap",
+        "topic": "modals-deduction",
+        "type": "gap",
+        "prompt": "They are an hour late. They ____ (возможно) have got lost.",
+        "answer": [
+          "might",
+          "may",
+          "could"
+        ],
+        "options": [
+          "might",
+          "can"
+        ],
+        "explanation": "They are an hour late. They might have got lost. — Они опаздывают на час. Возможно, они заблудились.",
+        "why": "Предположение о прошлом → might/may/could + have + V3."
+      },
+      {
+        "id": "modals-deduction-9-speaking",
+        "topic": "modals-deduction",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "They might have got lost."
+        ],
+        "audio": "They might have got lost.",
+        "options": [],
+        "explanation": "They might have got lost. — Возможно, они заблудились.",
+        "translation": "Возможно, они заблудились.",
+        "text": "They might have got lost.",
+        "why": "Предположение о прошлом → might/may/could + have + V3."
+      }
+    ],
+    "formulaParts": {
+      "positive": "She must be tired. / It might be true. / He must have forgotten.",
+      "negative": "It can't be true. / He can't (couldn't) have seen us. / She might not know.",
+      "question": "Could it be true? / Can it be true? / Where could he have gone?"
+    },
+    "markers": [
+      "уверен «да» → must; уверен «нет» → can't / couldn't; не уверен → might / may / could; прошлое → + have V3"
+    ],
+    "exceptions": [
+      "mustn't — запрет, для вывода «не может быть» не используется: It can't be him.",
+      "can в утверждении — общая возможность (It can be cold here in winter), а не догадка о конкретном случае.",
+      "might not / may not = «возможно, нет»; could not = «не может быть».",
+      "В американском английском must not иногда используют как вывод (He must not know) — в британских тестах выбирай can't."
+    ],
+    "compareWith": {
+      "topic": "modals",
+      "title": "Обязанность vs вывод",
+      "text": "must/mustn't в теме «Modals» — обязанность и запрет. Здесь must/can't — степень уверенности.",
+      "examples": [
+        {
+          "en": "You must wear a helmet.",
+          "ru": "Ты обязан носить шлем (правило)."
+        },
+        {
+          "en": "He must be at home — the lights are on.",
+          "ru": "Он, должно быть, дома — свет горит (вывод)."
+        }
+      ]
+    }
+  },
+  {
+    "id": "inversion",
+    "title": "Inversion basics",
+    "level": "B2",
+    "description": "20 упражнений · 10 минут",
+    "formula": "Negative adverb + auxiliary + subject + V | Had/Should/Were + subject … (без if)",
+    "explanation": "Инверсия — обратный порядок слов (вспомогательный глагол перед подлежащим, как в вопросе) после отрицательных и ограничительных наречий в начале предложения. Это эмфатичный, книжный стиль. Never have I seen…; Rarely does he eat meat; Not only does she sing, but she also…; Little did he know…; Only later did I realise…; Under no circumstances should you… Если вспомогательного глагола нет, добавляем do/does/did (Rarely does he…). С hardly/scarcely используют when, с no sooner — than, обычно с Past Perfect: Hardly had we arrived when…; No sooner had she left than… В условных можно убрать if: Had I known… = If I had known…; Should you need help… = If you need help…; Were I you… = If I were you…",
+    "mistakes": [
+      "Не забывай вспомогательный глагол: Rarely does he eat, не Rarely he eats.",
+      "После no sooner — than, не when.",
+      "После вспомогательного — начальная форма: Little did he know, не Little did he knew."
+    ],
+    "examples": [
+      {
+        "en": "Never have I seen such a beautiful place.",
+        "ru": "Никогда я не видел такого красивого места."
+      },
+      {
+        "en": "Not only does she sing, but she also plays the guitar.",
+        "ru": "Она не только поёт, но и играет на гитаре."
+      },
+      {
+        "en": "Hardly had we arrived when it started to rain.",
+        "ru": "Едва мы приехали, как начался дождь."
+      },
+      {
+        "en": "Rarely does he eat meat.",
+        "ru": "Он редко ест мясо."
+      },
+      {
+        "en": "Had I known, I would have helped you.",
+        "ru": "Если бы я знал, я бы тебе помог."
+      },
+      {
+        "en": "Only later did I realise my mistake.",
+        "ru": "Только позже я понял свою ошибку."
+      },
+      {
+        "en": "No sooner had she left than the phone rang.",
+        "ru": "Не успела она уйти, как зазвонил телефон."
+      },
+      {
+        "en": "Under no circumstances should you open this door.",
+        "ru": "Ни в коем случае не открывай эту дверь."
+      },
+      {
+        "en": "Little did he know that he was being watched.",
+        "ru": "Он и не подозревал, что за ним следят."
+      },
+      {
+        "en": "Should you need any help, call me.",
+        "ru": "Если вдруг понадобится помощь, звони мне."
+      }
+    ],
+    "exercises": [
+      {
+        "id": "inversion-0-gap",
+        "topic": "inversion",
+        "type": "choice",
+        "prompt": "Never ____ such a beautiful place.",
+        "answer": [
+          "have I seen"
+        ],
+        "options": [
+          "have I seen",
+          "I have seen"
+        ],
+        "explanation": "Never have I seen such a beautiful place. — Никогда я не видел такого красивого места.",
+        "why": "Never в начале → инверсия: have + I + seen.",
+        "wrongExplanations": {
+          "I have seen": "I have seen — обычный порядок. После never в начале предложения нужна инверсия: have I seen."
+        }
+      },
+      {
+        "id": "inversion-0-translate",
+        "topic": "inversion",
+        "type": "translate",
+        "prompt": "Никогда я не видел такого красивого места.",
+        "answer": [
+          "Never have I seen such a beautiful place.",
+          "I have never seen such a beautiful place.",
+          "Never have I seen a place this beautiful."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: Never have I seen such a beautiful place.",
+        "translation": "Никогда я не видел такого красивого места.",
+        "text": "",
+        "why": "Never в начале → инверсия: have + I + seen."
+      },
+      {
+        "id": "inversion-1-gap",
+        "topic": "inversion",
+        "type": "gap",
+        "prompt": "Not only ____ (вспомогательный глагол) she sing, but she also plays the guitar.",
+        "answer": [
+          "does"
+        ],
+        "options": [
+          "does",
+          "is"
+        ],
+        "explanation": "Not only does she sing, but she also plays the guitar. — Она не только поёт, но и играет на гитаре.",
+        "why": "Not only в начале → инверсия; в Present Simple без вспомогательного добавляем does: does she sing."
+      },
+      {
+        "id": "inversion-1-order",
+        "topic": "inversion",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "Not only does she sing, but she also plays the guitar."
+        ],
+        "audio": "",
+        "options": [
+          "Not",
+          "only",
+          "does",
+          "she",
+          "sing,",
+          "but",
+          "she",
+          "also",
+          "plays",
+          "the",
+          "guitar."
+        ],
+        "explanation": "Not only does she sing, but she also plays the guitar. — Она не только поёт, но и играет на гитаре.",
+        "translation": "Она не только поёт, но и играет на гитаре.",
+        "text": "",
+        "why": "Not only в начале → инверсия; в Present Simple без вспомогательного добавляем does: does she sing."
+      },
+      {
+        "id": "inversion-2-gap",
+        "topic": "inversion",
+        "type": "choice",
+        "prompt": "Hardly ____ arrived when it started to rain.",
+        "answer": [
+          "had we"
+        ],
+        "options": [
+          "had we",
+          "we had"
+        ],
+        "explanation": "Hardly had we arrived when it started to rain. — Едва мы приехали, как начался дождь.",
+        "why": "Hardly в начале → инверсия had + we; hardly … when.",
+        "wrongExplanations": {
+          "we had": "we had — обычный порядок; после hardly в начале нужна инверсия: had we."
+        }
+      },
+      {
+        "id": "inversion-2-error",
+        "topic": "inversion",
+        "type": "error",
+        "prompt": "Hardly we had arrived when it started to rain.",
+        "answer": [
+          "Hardly had we arrived when it started to rain."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Hardly had we arrived when it started to rain. — Едва мы приехали, как начался дождь.",
+        "translation": "Едва мы приехали, как начался дождь.",
+        "text": "",
+        "why": "После Hardly в начале — инверсия: Hardly had we arrived."
+      },
+      {
+        "id": "inversion-3-gap",
+        "topic": "inversion",
+        "type": "gap",
+        "prompt": "Rarely ____ (вспомогательный глагол) he eat meat.",
+        "answer": [
+          "does"
+        ],
+        "options": [
+          "does",
+          "is"
+        ],
+        "explanation": "Rarely does he eat meat. — Он редко ест мясо.",
+        "why": "Rarely в начале → инверсия; Present Simple, he → does he eat."
+      },
+      {
+        "id": "inversion-3-dictation",
+        "topic": "inversion",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "Rarely does he eat meat."
+        ],
+        "audio": "Rarely does he eat meat.",
+        "options": [],
+        "explanation": "Rarely does he eat meat. — Он редко ест мясо.",
+        "translation": "Он редко ест мясо.",
+        "text": "",
+        "why": "Rarely в начале → инверсия; Present Simple, he → does he eat."
+      },
+      {
+        "id": "inversion-4-gap",
+        "topic": "inversion",
+        "type": "choice",
+        "prompt": "____ I known, I would have helped you.",
+        "answer": [
+          "Had"
+        ],
+        "options": [
+          "Had",
+          "If"
+        ],
+        "explanation": "Had I known, I would have helped you. — Если бы я знал, я бы тебе помог.",
+        "why": "Условие без if: Had + I + V3 = If I had known.",
+        "wrongExplanations": {
+          "If": "If — тогда нужен полный вариант If I had known. Без if на первое место выходит had: Had I known."
+        }
+      },
+      {
+        "id": "inversion-4-speaking",
+        "topic": "inversion",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "Had I known, I would have helped you."
+        ],
+        "audio": "Had I known, I would have helped you.",
+        "options": [],
+        "explanation": "Had I known, I would have helped you. — Если бы я знал, я бы тебе помог.",
+        "translation": "Если бы я знал, я бы тебе помог.",
+        "text": "Had I known, I would have helped you.",
+        "why": "Условие без if: Had + I + V3 = If I had known."
+      },
+      {
+        "id": "inversion-5-gap",
+        "topic": "inversion",
+        "type": "gap",
+        "prompt": "Only later ____ (вспомогательный глагол) I realise my mistake.",
+        "answer": [
+          "did"
+        ],
+        "options": [
+          "did",
+          "had"
+        ],
+        "explanation": "Only later did I realise my mistake. — Только позже я понял свою ошибку.",
+        "why": "Only later в начале → инверсия; Past Simple → did I realise."
+      },
+      {
+        "id": "inversion-5-translate",
+        "topic": "inversion",
+        "type": "translate",
+        "prompt": "Только позже я понял свою ошибку.",
+        "answer": [
+          "Only later did I realise my mistake.",
+          "Only later did I realize my mistake.",
+          "I only realised my mistake later.",
+          "I realised my mistake only later.",
+          "I only realized my mistake later.",
+          "I realized my mistake only later."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Перевод: Only later did I realise my mistake.",
+        "translation": "Только позже я понял свою ошибку.",
+        "text": "",
+        "why": "Only later в начале → инверсия; Past Simple → did I realise."
+      },
+      {
+        "id": "inversion-6-gap",
+        "topic": "inversion",
+        "type": "choice",
+        "prompt": "No sooner had she left ____ the phone rang.",
+        "answer": [
+          "than"
+        ],
+        "options": [
+          "than",
+          "when"
+        ],
+        "explanation": "No sooner had she left than the phone rang. — Не успела она уйти, как зазвонил телефон.",
+        "why": "Устойчивая пара: no sooner … than.",
+        "wrongExplanations": {
+          "when": "when сочетается с hardly/scarcely. После no sooner — только than."
+        }
+      },
+      {
+        "id": "inversion-6-order",
+        "topic": "inversion",
+        "type": "order",
+        "prompt": "Собери предложение",
+        "answer": [
+          "No sooner had she left than the phone rang."
+        ],
+        "audio": "",
+        "options": [
+          "No",
+          "sooner",
+          "had",
+          "she",
+          "left",
+          "than",
+          "the",
+          "phone",
+          "rang."
+        ],
+        "explanation": "No sooner had she left than the phone rang. — Не успела она уйти, как зазвонил телефон.",
+        "translation": "Не успела она уйти, как зазвонил телефон.",
+        "text": "",
+        "why": "Устойчивая пара: no sooner … than."
+      },
+      {
+        "id": "inversion-7-gap",
+        "topic": "inversion",
+        "type": "gap",
+        "prompt": "Under no circumstances ____ (вспомогательный глагол) you open this door.",
+        "answer": [
+          "should",
+          "must",
+          "can"
+        ],
+        "options": [
+          "should",
+          "do"
+        ],
+        "explanation": "Under no circumstances should you open this door. — Ни в коем случае не открывай эту дверь.",
+        "why": "Under no circumstances → инверсия с модальным: should you open (must/can тоже возможны)."
+      },
+      {
+        "id": "inversion-7-error",
+        "topic": "inversion",
+        "type": "error",
+        "prompt": "Under no circumstances you should open this door.",
+        "answer": [
+          "Under no circumstances should you open this door."
+        ],
+        "audio": "",
+        "options": [],
+        "explanation": "Under no circumstances should you open this door. — Ни в коем случае не открывай эту дверь.",
+        "translation": "Ни в коем случае не открывай эту дверь.",
+        "text": "",
+        "why": "После Under no circumstances в начале — инверсия: should you open."
+      },
+      {
+        "id": "inversion-8-gap",
+        "topic": "inversion",
+        "type": "choice",
+        "prompt": "Little ____ that he was being watched.",
+        "answer": [
+          "did he know"
+        ],
+        "options": [
+          "did he know",
+          "he knew"
+        ],
+        "explanation": "Little did he know that he was being watched. — Он и не подозревал, что за ним следят.",
+        "why": "Little в начале → инверсия did + he + know (начальная форма).",
+        "wrongExplanations": {
+          "he knew": "he knew — обычный порядок; после Little в начале нужна инверсия: did he know."
+        }
+      },
+      {
+        "id": "inversion-8-dictation",
+        "topic": "inversion",
+        "type": "dictation",
+        "prompt": "Прослушай и запиши",
+        "answer": [
+          "Little did he know that he was being watched."
+        ],
+        "audio": "Little did he know that he was being watched.",
+        "options": [],
+        "explanation": "Little did he know that he was being watched. — Он и не подозревал, что за ним следят.",
+        "translation": "Он и не подозревал, что за ним следят.",
+        "text": "",
+        "why": "Little в начале → инверсия did + he + know (начальная форма)."
+      },
+      {
+        "id": "inversion-9-gap",
+        "topic": "inversion",
+        "type": "gap",
+        "prompt": "____ (вспомогательный глагол вместо if) you need any help, call me.",
+        "answer": [
+          "Should"
+        ],
+        "options": [
+          "Should",
+          "Would"
+        ],
+        "explanation": "Should you need any help, call me. — Если вдруг понадобится помощь, звони мне.",
+        "why": "Should + подлежащее = If + подлежащее (формально, «если вдруг»)."
+      },
+      {
+        "id": "inversion-9-speaking",
+        "topic": "inversion",
+        "type": "speaking",
+        "prompt": "Прочитай фразу вслух",
+        "answer": [
+          "Should you need any help, call me."
+        ],
+        "audio": "Should you need any help, call me.",
+        "options": [],
+        "explanation": "Should you need any help, call me. — Если вдруг понадобится помощь, звони мне.",
+        "translation": "Если вдруг понадобится помощь, звони мне.",
+        "text": "Should you need any help, call me.",
+        "why": "Should + подлежащее = If + подлежащее (формально, «если вдруг»)."
+      }
+    ],
+    "formulaParts": {
+      "positive": "Never have I seen… / Rarely does he… / Had I known, I would…",
+      "negative": "Not only does she…, but she also… / Under no circumstances should you…",
+      "question": "(инверсия — уже «вопросительный» порядок, но предложение утвердительное)"
+    },
+    "markers": [
+      "never, rarely, seldom, hardly … when, no sooner … than, not only … but also, little, only then/later/when, under no circumstances, at no time; Had/Should/Were вместо if"
+    ],
+    "exceptions": [
+      "Без инверсии, если наречие не в начале: I have never seen… / He rarely eats meat.",
+      "Only + подлежащее — без инверсии: Only John knew (инверсия после only + обстоятельство: Only later did I…).",
+      "no sooner — только than; hardly/scarcely — when (before).",
+      "Had I known — только без if: If had I known ✗."
+    ],
+    "compareWith": {
+      "title": "Обычный порядок vs инверсия",
+      "text": "Смысл тот же, инверсия добавляет эмфазу и формальность.",
+      "examples": [
+        {
+          "en": "I have never seen such a place.",
+          "ru": "Я никогда не видел такого места."
+        },
+        {
+          "en": "Never have I seen such a place.",
+          "ru": "Никогда ещё я не видел такого места!"
         }
       ]
     }

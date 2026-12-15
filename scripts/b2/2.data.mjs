@@ -1,5 +1,5 @@
 export const topics=[
-{id:'future-continuous-perfect',title:'Future Continuous & Future Perfect',formula:'will be + V-ing | will have + V3',
+{id:'future-perfect-continuous',title:'Future Continuous & Future Perfect',formula:'will be + V-ing | will have + V3',
  explanation:'Future Continuous (will be + V-ing) — процесс, который будет идти в определённый момент будущего: This time tomorrow I will be lying on a beach. At 10 am she will be flying to Paris. Им же вежливо спрашивают о чужих планах, не навязывая просьбу: Will you be using the car tonight? Future Perfect (will have + V3) — действие, которое завершится к моменту в будущем: By next June I will have finished university. С for считают срок к будущей точке: Next month she will have worked here for ten years. Главный сигнал Future Perfect — by (by Friday, by the time you arrive, by 2030). После by the time / when / before в придаточном — Present Simple, а не will.',
  parts:{positive:'I will be working. | I will have finished.',negative:'I will not (won\'t) be working. | I will not have finished.',question:'Will you be working? | Will you have finished by…? / How long will you have…?'},
  markers:['Continuous: this time tomorrow/next week, at 10 am tomorrow, all day tomorrow, when you arrive','Perfect: by + время (by Friday, by then, by 2030), by the time…, before…, for + срок к моменту в будущем'],
