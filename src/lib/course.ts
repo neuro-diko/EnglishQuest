@@ -36,3 +36,9 @@ export function buildRoute(p:Pick<PlacementOutcome,'level'|'breakdown'>|null,les
 export function startModule(route:RouteTopic[],list:Module[]=modules){const todo=new Set(route.filter(r=>r.status!=='mastered').map(r=>r.id));const i=list.findIndex(m=>m.topics.some(t=>todo.has(t)));return i>=0?i:Math.max(0,list.length-1)}
 /** Modules whose level matches the learner's level (± the next step) — highlighted on the home screen. */
 export function modulesForLevel(level:string,list:Module[]=modules){const r=levelRank(level);return list.filter(m=>{const k=levelRank(m.level);return k>=r-1&&k<=r+2})}
+export type RouteFilter='todo'|TopicStatus|'all';
+/** Home-screen filter: «todo» = review first, then learn (CEFR order kept inside each group). */
+export function filterRoute(route:RouteTopic[],f:RouteFilter):RouteTopic[]{if(f==='all')return route;if(f==='todo')return [...route.filter(r=>r.status==='review'),...route.filter(r=>r.status==='learn')];return route.filter(r=>r.status===f)}
+export function routeCounts(route:RouteTopic[]){return {mastered:route.filter(r=>r.status==='mastered').length,review:route.filter(r=>r.status==='review').length,learn:route.filter(r=>r.status==='learn').length}}
+/** Next CEFR steps after the learner's level, e.g. "A2" → ["A2","B1","B2"]; C1 → ["C1"]. */
+export function levelPath(level:string,steps=2):string[]{const base=['A1','A2','B1','B2','C1'];const clean=level.replace(/[^ABC12]/g,'').slice(0,2);const i=Math.max(0,base.indexOf(clean));return base.slice(i,i+1+steps)}
