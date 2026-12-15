@@ -5,7 +5,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "I/you/we/they + V; he/she/it + V-s | am/is/are + V-ing",
-    "explanation": "Present Simple — привычки и факты; Present Continuous — действие сейчас или временная ситуация. Маркеры usually, every day относятся к привычкам; now, at the moment — к текущему действию. В вопросах Simple нужен do/does, а в Continuous — am/is/are.",
+    "explanation": "Present Simple — то, что верно всегда или регулярно: привычки, расписания, факты, постоянные состояния (I live in Almaty. Water boils at 100°C). Present Continuous — то, что происходит прямо сейчас или временно, «в этот период» (I am reading a great book this week), а также изменения и тенденции (Prices are rising). В Simple у he/she/it глагол получает -s/-es, а вопрос и отрицание строятся через do/does. В Continuous главную работу делает am/is/are, а к глаголу добавляется -ing. Глаголы состояния (know, like, want, believe, need) обычно не ставят в Continuous.",
     "mistakes": [
       "Не говори I am work: выбери I work или I am working.",
       "После does используй глагол без -s."
@@ -357,7 +357,37 @@
         "translation": "На этой неделе я живу у друзей.",
         "text": "I am staying with friends this week."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I work. / She works. | I am working. / She is working.",
+      "negative": "I do not work. / She does not work. | I am not working. / She is not working.",
+      "question": "Do you work? / Does she work? | Are you working? / Is she working?"
+    },
+    "markers": [
+      "Simple: always, usually, often, sometimes, rarely, never, every day/week, on Mondays, once a week",
+      "Continuous: now, right now, at the moment, today, this week, these days, Look! Listen!"
+    ],
+    "exceptions": [
+      "Глаголы состояния (know, like, love, want, need, believe, understand, own) обычно в Simple: I know, не I am knowing.",
+      "Think/have/see меняют смысл: I think (= считаю) / I am thinking (= обдумываю); I have a car / I am having lunch.",
+      "Always + Continuous — раздражающая привычка: He is always losing his keys!",
+      "Расписания и программы — Simple даже про будущее: The train leaves at 6."
+    ],
+    "compareWith": {
+      "topic": "future",
+      "title": "Present Continuous для будущего",
+      "text": "Continuous с указанием времени в будущем — уже договорённость, а не «сейчас»: I am meeting Anna tomorrow. Без маркера будущего — действие в данный момент.",
+      "examples": [
+        {
+          "en": "I am meeting Anna now.",
+          "ru": "Я сейчас встречаюсь с Анной."
+        },
+        {
+          "en": "I am meeting Anna tomorrow.",
+          "ru": "Завтра я встречаюсь с Анной (договорились)."
+        }
+      ]
+    }
   },
   {
     "id": "past",
@@ -365,7 +395,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "V-ed / V2 | did not + V | Did + subject + V?",
-    "explanation": "Past Simple описывает завершённые события в прошлом. У правильных глаголов добавь -ed, у неправильных используй вторую форму. В отрицаниях и вопросах did берёт на себя прошедшее время, поэтому основной глагол возвращается в начальную форму.",
+    "explanation": "Past Simple — законченное действие или состояние в законченный момент прошлого: yesterday, in 2019, two days ago, when I was a child. Это главное время для рассказа о событиях по порядку: I got up, had breakfast and left. Правильные глаголы получают -ed (worked, stopped, studied), неправильные берут вторую форму из таблицы (go → went, see → saw). В вопросах и отрицаниях прошедшее время «переходит» на did, поэтому основной глагол возвращается в начальную форму: Did you go? I did not go. Глагол be не использует did: I was, they were, Were you…? I was not.",
     "mistakes": [
       "Неверно: Did you went? Верно: Did you go?",
       "Не смешивай was и обычный глагол: I went, не I was went."
@@ -715,7 +745,36 @@
         "translation": "Полёт был очень долгим.",
         "text": "The flight was very long."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I worked. / She went.",
+      "negative": "I did not work. / She did not go. (was/were not)",
+      "question": "Did you work? / Did she go? (Was/Were…?)"
+    },
+    "markers": [
+      "yesterday, last night/week/year, ago (two days ago), in 2019, when I was…, then, after that, at 5 o'clock yesterday"
+    ],
+    "exceptions": [
+      "Неправильные глаголы учат списком: go–went, buy–bought, think–thought, put–put.",
+      "Орфография -ed: stop → stopped, study → studied, like → liked.",
+      "be не берёт did: Were you at home? (не Did you be).",
+      "Вопрос к подлежащему без did: Who called you?"
+    ],
+    "compareWith": {
+      "topic": "perfect-past",
+      "title": "Past Simple vs Present Perfect",
+      "text": "Есть законченное время (yesterday, in 2019, ago) или вопрос When…? → Past Simple. Важен результат/опыт сейчас, время не названо → Present Perfect.",
+      "examples": [
+        {
+          "en": "I lost my keys yesterday.",
+          "ru": "Вчера я потерял ключи."
+        },
+        {
+          "en": "I have lost my keys.",
+          "ru": "Я потерял ключи (и сейчас их нет)."
+        }
+      ]
+    }
   },
   {
     "id": "past-continuous",
@@ -723,7 +782,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "was/were + V-ing",
-    "explanation": "Past Continuous показывает процесс в определённый момент прошлого. Его часто прерывает короткое событие в Past Simple. While подчёркивает процесс, when часто вводит событие.",
+    "explanation": "Past Continuous показывает процесс, который шёл в определённый момент прошлого: At 8 pm I was having dinner. Чаще всего он создаёт «фон», который прерывает короткое событие в Past Simple: I was having dinner when the phone rang. Два параллельных длительных процесса — оба в Continuous: While I was cooking, he was watching TV. Форма: was (I/he/she/it) или were (you/we/they) + V-ing. Глаголы состояния (know, want, like) в Continuous обычно не ставят.",
     "mistakes": [
       "Не забывай was/were перед -ing.",
       "Для короткого завершённого события выбирай Past Simple."
@@ -1077,7 +1136,35 @@
         "translation": "Телефон зазвонил, пока я шёл.",
         "text": "My phone rang while I was walking."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I/he was working. / We/they were working.",
+      "negative": "I was not working. / They were not working.",
+      "question": "Was she working? / Were they working?"
+    },
+    "markers": [
+      "at 7 pm yesterday, at that moment, all day/evening yesterday, while…, when (+ Past Simple событие)"
+    ],
+    "exceptions": [
+      "Глаголы состояния — Past Simple: I knew him, не I was knowing.",
+      "when обычно вводит короткое событие (when the phone rang), while — длительный процесс (while I was cooking).",
+      "Последовательность событий — Past Simple: When he arrived, we started dinner (сначала пришёл, потом начали)."
+    ],
+    "compareWith": {
+      "topic": "past",
+      "title": "Past Continuous vs Past Simple",
+      "text": "Continuous — процесс, «фон», незавершённость в момент. Simple — законченное короткое действие или цепочка событий.",
+      "examples": [
+        {
+          "en": "I was reading when she called.",
+          "ru": "Я читал (процесс), когда она позвонила (событие)."
+        },
+        {
+          "en": "I read the book and went to bed.",
+          "ru": "Я прочитал книгу и лёг спать (цепочка)."
+        }
+      ]
+    }
   },
   {
     "id": "future",
@@ -1085,7 +1172,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "will + V | am/is/are going to + V | am/is/are + V-ing",
-    "explanation": "Will подходит для спонтанного решения, обещания и прогноза-мнения. Going to — намерение или прогноз по видимым признакам. Present Continuous — уже согласованная договорённость с временем и участниками.",
+    "explanation": "В английском нет одного «будущего времени» — форму выбирают по смыслу. Will + V — решение в момент речи (I will help you), обещание, предложение, прогноз-мнение (I think it will rain). Be going to + V — заранее принятое намерение (I am going to learn Spanish) или прогноз по тому, что видно сейчас (Look at the clouds — it is going to rain). Present Continuous — договорённость с временем и участниками (I am seeing the dentist on Monday). Present Simple — расписания и программы (The film starts at 7).",
     "mistakes": [
       "После will не ставь to.",
       "Для расписания транспорта можно использовать Present Simple."
@@ -1442,7 +1529,35 @@
         "translation": "Мы собираемся копить на машину.",
         "text": "We are going to save for a car."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I will go. | I am going to go. | I am going (tomorrow).",
+      "negative": "I will not (won't) go. | I am not going to go.",
+      "question": "Will you go? | Are you going to go? | Are you going tomorrow?"
+    },
+    "markers": [
+      "tomorrow, next week/year, soon, in two days, tonight, I think…, probably, I'm sure…, Look!"
+    ],
+    "exceptions": [
+      "После will и going to — глагол без to: will go, going to go.",
+      "После when/if/as soon as о будущем — Present Simple: when I arrive (не when I will arrive).",
+      "Shall I/we…? — предложение помощи: Shall I open the window?"
+    ],
+    "compareWith": {
+      "topic": "first-conditional",
+      "title": "will в первом условном",
+      "text": "В главной части условного — will, но в части с if/when — Present Simple, хотя речь о будущем.",
+      "examples": [
+        {
+          "en": "I will call you when I arrive.",
+          "ru": "Позвоню, когда приеду."
+        },
+        {
+          "en": "It is going to rain — look at the sky.",
+          "ru": "Сейчас пойдёт дождь — посмотри на небо."
+        }
+      ]
+    }
   },
   {
     "id": "comparatives",
@@ -1450,7 +1565,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "adjective-er + than | the + adjective-est | more / the most",
-    "explanation": "Для коротких прилагательных используй -er и the -est. Для длинных — more и the most. После сравнения ставь than. Исключения: good → better → best; bad → worse → worst.",
+    "explanation": "Сравнительная степень сравнивает два предмета (bigger than), превосходная выделяет один из группы (the biggest in the class). Короткие прилагательные (1 слог и 2 слога на -y) получают -er / -est: cheap → cheaper → the cheapest, happy → happier → the happiest. Длинные (2+ слога) — more / the most: more expensive, the most expensive. После сравнительной — than, перед превосходной обычно the. Равенство — as … as: as tall as; неравенство — not as … as.",
     "mistakes": [
       "Не говори more cheaper: достаточно cheaper.",
       "Перед превосходной степенью обычно нужен the."
@@ -1805,7 +1920,35 @@
         "translation": "Это был худший день поездки.",
         "text": "It was the worst day of the trip."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "She is taller than me. / He is the tallest. / It is more expensive.",
+      "negative": "It is not as cheap as… / It is not the best.",
+      "question": "Is it cheaper than…? / Which is the most interesting?"
+    },
+    "markers": [
+      "than, the … in/of, as … as, much/far/a bit + сравнительная (much bigger), ever (the best film I have ever seen)"
+    ],
+    "exceptions": [
+      "good → better → the best; bad → worse → the worst; far → further/farther → the furthest; little → less → the least; many/much → more → the most.",
+      "Удвоение согласной: big → bigger, hot → hottest.",
+      "Нельзя сочетать оба способа: more cheaper ✗.",
+      "Двусложные на -er/-ow/-le часто допускают оба: cleverer / more clever."
+    ],
+    "compareWith": {
+      "title": "as … as vs than",
+      "text": "as … as — равенство (форма прилагательного не меняется), than — после сравнительной степени.",
+      "examples": [
+        {
+          "en": "Tom is as tall as Ben.",
+          "ru": "Том такой же высокий, как Бен."
+        },
+        {
+          "en": "Tom is taller than Ben.",
+          "ru": "Том выше Бена."
+        }
+      ]
+    }
   },
   {
     "id": "quantity",
@@ -1813,7 +1956,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "many + plural | much + uncountable | a lot of + оба типа",
-    "explanation": "Исчисляемые существительные можно посчитать: an apple, two apples. Неисчисляемые обозначают массу или понятие: water, advice. Many — с исчисляемыми, much — с неисчисляемыми. Some обычно в утверждениях, any — в вопросах и отрицаниях; some также в предложениях и просьбах.",
+    "explanation": "Исчисляемые существительные можно посчитать: one apple, two apples. Неисчисляемые — масса, вещество или понятие: water, money, advice, information; у них нет множественного числа и с ними не ставят a/an. Many / a few / few — с исчисляемыми во множественном числе; much / a little / little — с неисчисляемыми; a lot of, some, any — с обоими. Some обычно в утверждениях, а также в предложениях и просьбах (Would you like some tea?); any — в вопросах «есть ли вообще» и в отрицаниях. A few / a little — «немного, достаточно», few / little — «мало, недостаточно».",
     "mistakes": [
       "Advice, information и furniture не имеют обычной формы множественного числа.",
       "Говори a piece of advice, не an advice."
@@ -2169,7 +2312,36 @@
         "translation": "У меня нет денег.",
         "text": "I do not have any money."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "There are some eggs. / There is a lot of milk.",
+      "negative": "There are not any eggs. / There is not much milk.",
+      "question": "Are there any eggs? / How much milk is there? / How many eggs?"
+    },
+    "markers": [
+      "How many…? (исчисляемые), How much…? (неисчисляемые), a lot of, lots of, plenty of, a few, a little"
+    ],
+    "exceptions": [
+      "advice, information, news, furniture, luggage, homework — неисчисляемые: a piece of advice.",
+      "Some в вопросах-просьбах и предложениях: Can I have some water?",
+      "Any в утверждении = «любой»: Take any book.",
+      "Much в утверждениях звучит формально; в речи — a lot of."
+    ],
+    "compareWith": {
+      "topic": "articles",
+      "title": "a/an и неисчисляемые",
+      "text": "a/an — только с одним исчисляемым предметом. С неисчисляемыми — some, a piece of, или без артикля.",
+      "examples": [
+        {
+          "en": "I need some advice.",
+          "ru": "Мне нужен совет."
+        },
+        {
+          "en": "She gave me a piece of advice.",
+          "ru": "Она дала мне один совет."
+        }
+      ]
+    }
   },
   {
     "id": "articles",
@@ -2177,7 +2349,7 @@
     "level": "A2",
     "description": "20 упражнений · 8 минут",
     "formula": "a/an + singular countable | the + конкретный предмет | ∅ + обобщение",
-    "explanation": "A/an вводит один неизвестный предмет. The указывает на известный, уже упомянутый или единственный в ситуации предмет. Выбор a/an зависит от звука: an hour, a university. Во множественном числе и с неисчисляемыми при обобщении артикль не нужен.",
+    "explanation": "A/an — один любой предмет, который упоминаем впервые или называем «какой-то из многих»: I saw a dog. She is a doctor. The — конкретный предмет, понятный собеседнику: уже упомянутый (The dog was black), единственный в ситуации (Close the door) или в мире (the sun, the Internet), уточнённый (the book you gave me), а также с превосходной степенью (the best). Без артикля (∅) — множественное число и неисчисляемые в общем смысле: Cats like milk. A или an выбирают по первому звуку, а не по букве: an hour, a university.",
     "mistakes": [
       "Не ставь a перед множественным числом.",
       "Профессия в единственном числе требует a/an: She is a doctor."
@@ -2529,7 +2701,36 @@
         "translation": "Можно мне апельсин?",
         "text": "Can I have an orange?"
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "a cat, an egg, the cat (that one), ∅ cats in general",
+      "negative": "not a… / no + существительное: There is no milk.",
+      "question": "Is there a…? / Where is the…?"
+    },
+    "markers": [
+      "впервые → a/an; уже упомянуто, единственное, уточнено → the; обобщение во мн. ч. → ∅"
+    ],
+    "exceptions": [
+      "an hour, an honest man (h не читается); a university, a European (звук [j]).",
+      "Без артикля: at home, to school/work (как учреждение), by bus, have breakfast, in bed, названия большинства стран и городов.",
+      "С the: the UK, the USA, the Netherlands, реки, моря, океаны, горные цепи, the + фамилия во мн. ч. (the Smiths).",
+      "Профессии — с a/an: He is an engineer."
+    ],
+    "compareWith": {
+      "topic": "quantity",
+      "title": "a vs some",
+      "text": "a/an — один исчисляемый предмет; some — неопределённое количество (мн. ч. или неисчисляемое).",
+      "examples": [
+        {
+          "en": "I bought an apple.",
+          "ru": "Я купил яблоко."
+        },
+        {
+          "en": "I bought some apples.",
+          "ru": "Я купил несколько яблок."
+        }
+      ]
+    }
   },
   {
     "id": "modals",
@@ -2537,7 +2738,7 @@
     "level": "A2+",
     "description": "20 упражнений · 8 минут",
     "formula": "modal + V без to | have to + V",
-    "explanation": "Can — умение и возможность; could — умение в прошлом или вежливая просьба. Must — сильная обязанность, have to — необходимость по обстоятельствам. Should — совет. Must not означает запрет, do not have to — отсутствие необходимости.",
+    "explanation": "Модальные глаголы выражают отношение: умение, возможность, обязанность, совет, запрет. После can, could, must, should, may, might — глагол без to, и они не меняются по лицам (He can, не He cans). Can — умение и возможность сейчас, could — умение в прошлом и вежливая просьба. Must — сильная обязанность «по мнению говорящего», have to — обязанность по правилам и обстоятельствам. Should — совет. Must not (mustn't) — запрет, а do not have to — «не обязательно».",
     "mistakes": [
       "He can swim, не He cans swim.",
       "Must not и do not have to имеют разные значения."
@@ -2893,7 +3094,35 @@
         "translation": "Тебе не следует есть столько сахара.",
         "text": "You should not eat so much sugar."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I can swim. / You must go. / She has to work. / You should rest.",
+      "negative": "I cannot swim. / You must not go (запрещено). / She does not have to work (не обязана). / You should not…",
+      "question": "Can you swim? / Must I go? / Does she have to work? / Should I…?"
+    },
+    "markers": [
+      "умение — can/could; совет — should; правило — have to/must; запрет — mustn't/can't; нет необходимости — don't have to"
+    ],
+    "exceptions": [
+      "Must не имеет прошедшего: для прошлого — had to.",
+      "Will be able to — умение в будущем (can не ставят с will).",
+      "Was able to — сумел в конкретной ситуации: I was able to fix it.",
+      "Have to спрягается: She has to, Did you have to…?"
+    ],
+    "compareWith": {
+      "title": "mustn't vs don't have to",
+      "text": "mustn't — нельзя (запрет). don't have to — можно, но не обязательно.",
+      "examples": [
+        {
+          "en": "You mustn't park here.",
+          "ru": "Здесь парковаться нельзя."
+        },
+        {
+          "en": "You don't have to come.",
+          "ru": "Можешь не приходить."
+        }
+      ]
+    }
   },
   {
     "id": "perfect",
@@ -2901,7 +3130,7 @@
     "level": "A2+",
     "description": "20 упражнений · 8 минут",
     "formula": "have/has + past participle (V3)",
-    "explanation": "Present Perfect связывает прошлое с настоящим: опыт без точного времени, недавний результат или незавершённый период. Ever — когда-либо, never — никогда, just — только что, already — уже, yet — ещё/уже в вопросах и отрицаниях.",
+    "explanation": "Present Perfect (have/has + V3) связывает прошлое с настоящим. Используется: 1) опыт «когда-либо в жизни» без даты — I have been to London; 2) результат, важный сейчас — I have lost my keys (их нет); 3) недавние новости — She has just left; 4) ситуация, которая началась в прошлом и длится до сих пор — We have lived here for five years / since 2020. Время события не называют: как только появляется законченная дата (yesterday, in 2019), нужен Past Simple.",
     "mistakes": [
       "Не используй yesterday с Present Perfect.",
       "Been to — побывал и вернулся; gone to — ушёл и ещё не вернулся."
@@ -3255,7 +3484,36 @@
         "translation": "Мы живём здесь с мая.",
         "text": "We have lived here since May."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I have finished. / She has finished.",
+      "negative": "I have not (haven't) finished. / She has not (hasn't) finished.",
+      "question": "Have you finished? / Has she finished?"
+    },
+    "markers": [
+      "ever, never, just, already, yet, so far, recently, lately, before, for (период), since (точка), this week/month/year (ещё не кончились), How long…?"
+    ],
+    "exceptions": [
+      "been to — побывал и вернулся; gone to — уехал и ещё там.",
+      "yet — в вопросах и отрицаниях в конце; already — в утверждениях в середине.",
+      "this morning — Perfect, если утро ещё не кончилось, иначе Past Simple.",
+      "Не сочетается с yesterday, ago, last week, in 2019, When…?"
+    ],
+    "compareWith": {
+      "topic": "perfect-past",
+      "title": "Present Perfect vs Past Simple",
+      "text": "Нет законченного времени + важно сейчас → Perfect. Есть законченное время → Past Simple.",
+      "examples": [
+        {
+          "en": "I have seen this film.",
+          "ru": "Я смотрел этот фильм (опыт)."
+        },
+        {
+          "en": "I saw this film last week.",
+          "ru": "Я посмотрел этот фильм на прошлой неделе."
+        }
+      ]
+    }
   },
   {
     "id": "perfect-past",
@@ -3263,7 +3521,7 @@
     "level": "A2+",
     "description": "20 упражнений · 8 минут",
     "formula": "finished time → V2 | experience/result → have/has + V3",
-    "explanation": "Если указан завершённый момент прошлого — yesterday, in 2020, last week — используй Past Simple. Если важен опыт или результат сейчас без завершённого времени — Present Perfect. Уточняющий вопрос When...? обычно требует Past Simple.",
+    "explanation": "Главный вопрос — названо ли законченное время. Если да (yesterday, last week, in 2020, two years ago, when I was a child) или спрашиваем When…? / What time…? — Past Simple. Если время не названо и важен опыт или результат сейчас — Present Perfect. Типичный диалог: вопрос об опыте в Perfect, а подробности — в Past Simple: Have you ever been to Paris? — Yes, I went there in 2019. It was amazing. Незаконченный период (today, this week) допускает Perfect, законченный (yesterday, last week) — только Past Simple.",
     "mistakes": [
       "I saw him yesterday, не I have seen him yesterday.",
       "После вопроса об опыте детали рассказывай в Past Simple."
@@ -3618,7 +3876,36 @@
         "translation": "Она уже забронировала билеты.",
         "text": "She has already booked the tickets."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I have visited Rome. | I visited Rome in 2019.",
+      "negative": "I have not visited Rome. | I did not visit Rome last year.",
+      "question": "Have you (ever) visited Rome? | When did you visit Rome?"
+    },
+    "markers": [
+      "Present Perfect: ever, never, just, already, yet, so far, for, since, this week",
+      "Past Simple: yesterday, ago, last…, in 2020, when…, What time…?"
+    ],
+    "exceptions": [
+      "When…? почти всегда с Past Simple: When did you arrive? (не When have you arrived).",
+      "О людях, которых уже нет, или о закрытых периодах — Past Simple: Shakespeare wrote 37 plays.",
+      "В американском английском just/already/yet часто с Past Simple: Did you eat yet? — в тестах выбирай Perfect."
+    ],
+    "compareWith": {
+      "topic": "perfect",
+      "title": "Опыт → детали",
+      "text": "Начинаем Perfect (опыт), продолжаем Past Simple (подробности конкретного раза).",
+      "examples": [
+        {
+          "en": "Have you ever tried sushi?",
+          "ru": "Ты когда-нибудь пробовал суши?"
+        },
+        {
+          "en": "Yes, I tried it last summer.",
+          "ru": "Да, пробовал прошлым летом."
+        }
+      ]
+    }
   },
   {
     "id": "perfect-continuous",
@@ -3626,7 +3913,7 @@
     "level": "B1",
     "description": "20 упражнений · 8 минут",
     "formula": "have/has been + V-ing",
-    "explanation": "Это действие началось раньше и продолжается сейчас либо только что закончилось с видимым результатом. Важны процесс и длительность. For — сколько времени; since — с какого момента. Глаголы состояния know, believe обычно требуют Present Perfect Simple.",
+    "explanation": "Present Perfect Continuous (have/has been + V-ing) подчёркивает процесс и его длительность: действие началось в прошлом и продолжается сейчас (I have been learning English for two years) или только что закончилось и видны следы (I am tired — I have been running). Вопрос о длительности — How long have you been…? С for называем период (for an hour), с since — точку начала (since Monday). Если важен результат или количество (I have written three letters), нужен Present Perfect Simple.",
     "mistakes": [
       "Не пропускай been.",
       "С know используй have known, а не have been knowing."
@@ -3982,7 +4269,35 @@
         "translation": "Как долго ты читаешь эту книгу?",
         "text": "How long have you been reading this book?"
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I have been working. / She has been working.",
+      "negative": "I have not been working. / She has not been working.",
+      "question": "Have you been working? / How long has she been working?"
+    },
+    "markers": [
+      "for, since, How long…?, all day, all morning, lately, recently"
+    ],
+    "exceptions": [
+      "Глаголы состояния (know, be, have = иметь, like, believe) — Perfect Simple: I have known him for years.",
+      "Количество и результат — Perfect Simple: I have read 50 pages.",
+      "live/work часто равнозначны в обеих формах: I have lived / have been living here for 5 years."
+    ],
+    "compareWith": {
+      "topic": "perfect",
+      "title": "Continuous vs Simple",
+      "text": "Continuous — сколько длится процесс. Simple — что/сколько сделано.",
+      "examples": [
+        {
+          "en": "I have been writing emails all morning.",
+          "ru": "Всё утро пишу письма (процесс)."
+        },
+        {
+          "en": "I have written ten emails.",
+          "ru": "Я написал десять писем (результат)."
+        }
+      ]
+    }
   },
   {
     "id": "used-to",
@@ -3990,7 +4305,7 @@
     "level": "B1",
     "description": "20 упражнений · 8 минут",
     "formula": "used to + V | did not use to + V",
-    "explanation": "Used to описывает привычки и состояния в прошлом, которые теперь изменились. После did используется use to без -d. Не путай с be used to + -ing: это значит «быть привыкшим к».",
+    "explanation": "Used to + V описывает повторяющиеся действия и состояния в прошлом, которых сейчас уже нет: I used to play football (а теперь не играю). She used to have long hair. Форма одна для всех лиц. В вопросах и отрицаниях — did, а used теряет -d: Did you use to…? I did not use to… Для одного конкретного события used to не подходит — там Past Simple. Не путай с be used to + V-ing / существительное — «быть привыкшим к»: I am used to getting up early.",
     "mistakes": [
       "Did you use to, не Did you used to.",
       "Used to не используют для привычек в настоящем."
@@ -4344,7 +4659,34 @@
         "translation": "Она раньше носила очки?",
         "text": "Did she use to wear glasses?"
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I used to live in Astana.",
+      "negative": "I did not use to (didn't use to) like coffee. / I never used to…",
+      "question": "Did you use to live there?"
+    },
+    "markers": [
+      "when I was a child, as a kid, in the past, before, (not) any more / any longer — в контрасте с настоящим"
+    ],
+    "exceptions": [
+      "Once/конкретное событие — Past Simple: I went to Paris in 2015 (не used to go).",
+      "would + V тоже описывает повторяющиеся действия в прошлом, но не состояния: We would play outside (✓), I would have a dog (✗ в значении «был»).",
+      "be used to + V-ing ≠ used to + V."
+    ],
+    "compareWith": {
+      "title": "used to vs be used to",
+      "text": "used to + V — «раньше (а теперь нет)». be/get used to + V-ing — «привык(нуть) к».",
+      "examples": [
+        {
+          "en": "I used to work at night.",
+          "ru": "Раньше я работал по ночам."
+        },
+        {
+          "en": "I am used to working at night.",
+          "ru": "Я привык работать по ночам."
+        }
+      ]
+    }
   },
   {
     "id": "first-conditional",
@@ -4352,7 +4694,7 @@
     "level": "B1",
     "description": "20 упражнений · 8 минут",
     "formula": "If + Present Simple, will + V",
-    "explanation": "Первый тип условных предложений — реальная возможность в будущем. В части с if используй Present Simple, в результате — will + глагол. Порядок частей можно менять. Unless означает if not.",
+    "explanation": "Первый тип условных — реальная возможность в будущем: If it rains, we will stay at home. В части с if — Present Simple (хотя речь о будущем), в главной части — will + V (или can/may/might/should, повелительное наклонение). Части можно менять местами; если if стоит первым, ставим запятую. Unless = if not: Unless you hurry, you will be late. Так же ведут себя when, as soon as, before, after, until: When I arrive, I will call you.",
     "mistakes": [
       "После if не ставь will в обычном условии.",
       "Если if стоит первым, разделяй части запятой."
@@ -4709,7 +5051,35 @@
         "translation": "Если нагреть лёд, он тает: общий факт, нулевой тип.",
         "text": "If you heat ice, it melts."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "If you study, you will pass.",
+      "negative": "If you do not study, you will not pass. / Unless you study, …",
+      "question": "What will you do if it rains? / Will you come if I invite you?"
+    },
+    "markers": [
+      "if, unless, when, as soon as, before, after, until, provided that"
+    ],
+    "exceptions": [
+      "if + will — только в вежливых просьбах: If you will wait a moment, … (редко).",
+      "Zero conditional (if + Present, Present) — для законов и фактов: If you heat ice, it melts.",
+      "when (точно случится) vs if (может случиться)."
+    ],
+    "compareWith": {
+      "topic": "second-conditional",
+      "title": "First vs Second conditional",
+      "text": "First — реально, вероятно (Present → will). Second — воображаемо, маловероятно (Past → would).",
+      "examples": [
+        {
+          "en": "If I have time, I will help you.",
+          "ru": "Если будет время, помогу (вероятно)."
+        },
+        {
+          "en": "If I had time, I would help you.",
+          "ru": "Если бы у меня было время, я бы помог (но его нет)."
+        }
+      ]
+    }
   },
   {
     "id": "second-conditional",
@@ -4717,7 +5087,7 @@
     "level": "B1",
     "description": "20 упражнений · 8 минут",
     "formula": "If + Past Simple, would + V",
-    "explanation": "Второй тип описывает воображаемую или маловероятную ситуацию сейчас и в будущем. Past Simple здесь показывает нереальность, а не прошедшее время. В советах принято If I were you.",
+    "explanation": "Второй тип условных — воображаемая или маловероятная ситуация в настоящем или будущем: If I had a million dollars, I would travel the world. В части с if — Past Simple (это «нереальность», а не прошлое), в главной — would + V (или could/might). С be часто используют were для всех лиц, особенно в совете: If I were you, I would… В разговорной речи допустимо If I was…, но в тестах выбирай were.",
     "mistakes": [
       "Не ставь would после if.",
       "После would нужен глагол без to."
@@ -5074,7 +5444,35 @@
         "translation": "Если бы я умел летать, я посетил бы все страны.",
         "text": "If I could fly, I would visit every country."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "If I knew, I would tell you.",
+      "negative": "If I did not have to work, I would not stay. / I would not do that if I were you.",
+      "question": "What would you do if you won? / Would you go if they asked you?"
+    },
+    "markers": [
+      "if I were you, imagine, suppose, what would you do if…?"
+    ],
+    "exceptions": [
+      "would не ставят после if: If I knew (не If I would know).",
+      "were для всех лиц: If she were here…",
+      "could = would be able to: If I had a car, I could drive you."
+    ],
+    "compareWith": {
+      "topic": "first-conditional",
+      "title": "Second vs First",
+      "text": "Выбор зависит от того, насколько ситуация реальна для говорящего.",
+      "examples": [
+        {
+          "en": "If I win the lottery, I will buy a house.",
+          "ru": "(Я верю, что выиграю.)"
+        },
+        {
+          "en": "If I won the lottery, I would buy a house.",
+          "ru": "(Это просто мечта.)"
+        }
+      ]
+    }
   },
   {
     "id": "passive",
@@ -5082,7 +5480,7 @@
     "level": "B1+",
     "description": "20 упражнений · 8 минут",
     "formula": "am/is/are + V3 | was/were + V3",
-    "explanation": "Пассив ставит в центр объект действия. Время показывает be: am/is/are для настоящего, was/were для прошлого. Основной глагол всегда в третьей форме. Исполнитель с by нужен только когда он важен.",
+    "explanation": "Пассив ставит в центр объект действия или результат, когда исполнитель неизвестен, неважен или очевиден: The bridge was built in 1900. Форма: be в нужном времени + V3 (третья форма). Время показывает только be: is made (Present Simple), was made (Past Simple), is being made, has been made, will be made. Исполнителя добавляем через by, только когда он важен: The book was written by Tolstoy. Пассив возможен только у переходных глаголов (с дополнением): happen, arrive в пассиве не бывают.",
     "mistakes": [
       "Не забывай be: It was built, не It built.",
       "Made — третья форма make, а не maked."
@@ -5431,7 +5829,34 @@
         "translation": "Магазин закрыт по воскресеньям.",
         "text": "The shop is closed on Sundays."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "It is made in China. / It was built in 1900.",
+      "negative": "It is not made here. / It was not built in 1900.",
+      "question": "Where is it made? / When was it built?"
+    },
+    "markers": [
+      "by…, in + год, every year, already, when…? — маркеры времени те же, что и в активе"
+    ],
+    "exceptions": [
+      "happen, arrive, die, appear — без пассива: It happened (не It was happened).",
+      "Неправильные V3: made, written, built, taken, sold.",
+      "Вопрос: Be + подлежащее + V3: Was it sent?"
+    ],
+    "compareWith": {
+      "title": "Актив vs пассив",
+      "text": "Актив — кто делает; пассив — что происходит с объектом.",
+      "examples": [
+        {
+          "en": "Workers built the bridge in 1900.",
+          "ru": "Рабочие построили мост в 1900 году."
+        },
+        {
+          "en": "The bridge was built in 1900.",
+          "ru": "Мост был построен в 1900 году."
+        }
+      ]
+    }
   },
   {
     "id": "relative",
@@ -5439,7 +5864,7 @@
     "level": "B1+",
     "description": "20 упражнений · 8 минут",
     "formula": "person + who/that | thing + which/that | place + where",
-    "explanation": "Определительные придаточные уточняют, о ком или о чём идёт речь. Who — люди; which — вещи; that — люди или вещи в ограничительных придаточных; where — место. Если местоимение является подлежащим, его нельзя опустить.",
+    "explanation": "Определительное придаточное уточняет, о ком или о чём речь: the man who lives next door. Who — для людей, which — для предметов и животных, that — для людей и предметов в ограничительных придаточных, where — для мест (= in/at which), whose — «чей». Если относительное слово — подлежащее придаточного, его нельзя опустить (the man who lives…); если дополнение — можно (the book (that) I bought). В неограничительных придаточных (с запятыми, добавочная информация) that не используют: My brother, who lives in Almaty, is a doctor.",
     "mistakes": [
       "Не добавляй лишнее he: the man who lives here.",
       "Where заменяет in/at which, а не любой which."
@@ -5799,7 +6224,35 @@
         "translation": "Это парк, где мы играем в футбол.",
         "text": "That is the park where we play football."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "The woman who called is my aunt. / The book (that) I read was great.",
+      "negative": "This is not the café where we met.",
+      "question": "Is this the man who helped you? / Where is the book (that) I lent you?"
+    },
+    "markers": [
+      "who — люди; which — вещи; that — оба (без запятых); where — место; whose — принадлежность; when — время"
+    ],
+    "exceptions": [
+      "После запятой — только who/which, не that.",
+      "Не повторяй местоимение: the man who lives here (не who he lives).",
+      "where = in/at which: the city where I was born = the city in which I was born.",
+      "Предлог можно поставить в конец: the house (that) I live in."
+    ],
+    "compareWith": {
+      "title": "Ограничительное vs неограничительное",
+      "text": "Без запятых — нужное уточнение (that возможен). С запятыми — добавочная информация (only who/which).",
+      "examples": [
+        {
+          "en": "The students who passed got a prize.",
+          "ru": "Приз получили те студенты, которые сдали."
+        },
+        {
+          "en": "The students, who passed, got a prize.",
+          "ru": "Студенты (все они сдали) получили приз."
+        }
+      ]
+    }
   },
   {
     "id": "gerund",
@@ -5807,7 +6260,7 @@
     "level": "B1+",
     "description": "20 упражнений · 8 минут",
     "formula": "enjoy/avoid/finish + V-ing | want/decide/hope + to V",
-    "explanation": "После enjoy, avoid, finish ставь -ing. После want, decide, hope, plan — to + глагол. После предлогов обычно нужен -ing. Like/love часто допускают оба варианта. У stop и remember смена формы меняет смысл.",
+    "explanation": "Форму второго глагола определяет первый. -ing (герундий) после enjoy, avoid, finish, mind, keep, suggest, practise, give up и после всех предлогов (interested in learning, good at swimming, before leaving). To + V (инфинитив) после want, decide, hope, plan, agree, refuse, promise, would like, learn, а также для цели (I came to help). Like, love, hate, start, begin допускают оба варианта почти без разницы. Stop, remember, forget, try меняют смысл: stop smoking — бросить курить, stop to smoke — остановиться, чтобы покурить.",
     "mistakes": [
       "I enjoy swimming, не I enjoy to swim.",
       "После look forward to ставь -ing: здесь to — предлог."
@@ -6158,7 +6611,36 @@
         "translation": "С нетерпением жду встречи с вами.",
         "text": "I look forward to meeting you."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "I enjoy reading. / I want to read.",
+      "negative": "I avoid not… / I decided not to go. (not перед формой)",
+      "question": "Do you enjoy reading? / Do you want to read?"
+    },
+    "markers": [
+      "+ -ing: enjoy, avoid, finish, mind, keep, suggest, give up, look forward to, предлоги",
+      "+ to V: want, decide, hope, plan, agree, refuse, promise, would like"
+    ],
+    "exceptions": [
+      "look forward to, be used to, object to — здесь to предлог → -ing: I look forward to seeing you.",
+      "remember doing (помню, что сделал) vs remember to do (не забыть сделать).",
+      "make/let + V без to: She made me laugh.",
+      "would like + to V, но like + -ing/to V."
+    ],
+    "compareWith": {
+      "title": "stop doing vs stop to do",
+      "text": "-ing — само действие прекращается; to V — остановились ради другого действия.",
+      "examples": [
+        {
+          "en": "He stopped smoking.",
+          "ru": "Он бросил курить."
+        },
+        {
+          "en": "He stopped to smoke.",
+          "ru": "Он остановился, чтобы покурить."
+        }
+      ]
+    }
   },
   {
     "id": "reported",
@@ -6166,7 +6648,7 @@
     "level": "B1+",
     "description": "20 упражнений · 8 минут",
     "formula": "said (that) + clause | told + person + clause",
-    "explanation": "В косвенной речи после said/told в прошедшем время обычно сдвигается назад: present → past; will → would; can → could; present perfect → past perfect. Местоимения и слова времени меняются по ситуации. Told требует адресата, said — нет.",
+    "explanation": "Косвенная речь передаёт чужие слова. Если глагол сообщения в прошедшем (said, told, asked), время обычно «сдвигается назад»: Present Simple → Past Simple, Present Continuous → Past Continuous, Past Simple / Present Perfect → Past Perfect, will → would, can → could. Меняются местоимения и указатели: now → then, today → that day, tomorrow → the next day, here → there. Said — без адресата (He said that…), told — с адресатом (He told me that…). В косвенных вопросах — прямой порядок слов и if/whether для общих вопросов: She asked where I lived. He asked if I was ready.",
     "mistakes": [
       "He told me, не He said me.",
       "В косвенном вопросе прямой порядок слов: asked where I lived."
@@ -6518,7 +7000,35 @@
         "translation": "Он спросил, люблю ли я кофе.",
         "text": "He asked if I liked coffee."
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "She said (that) she was tired. / He told me (that) he would come.",
+      "negative": "She said she did not know.",
+      "question": "He asked where I lived. / She asked if I liked coffee."
+    },
+    "markers": [
+      "said, told + кого-то, asked, explained; then, that day, the day before, the next day, there"
+    ],
+    "exceptions": [
+      "Факты и то, что всё ещё верно, можно не сдвигать: He said the Earth is round.",
+      "Если глагол сообщения в настоящем (says), время не сдвигается.",
+      "could, would, should, might не меняются.",
+      "Просьбы/приказы: told/asked me to + V: She told me to wait."
+    ],
+    "compareWith": {
+      "title": "say vs tell",
+      "text": "say something (to someone); tell someone something.",
+      "examples": [
+        {
+          "en": "He said that he was busy.",
+          "ru": "Он сказал, что занят."
+        },
+        {
+          "en": "He told me that he was busy.",
+          "ru": "Он сказал мне, что занят."
+        }
+      ]
+    }
   },
   {
     "id": "phrasal",
@@ -6526,7 +7036,7 @@
     "level": "B1+",
     "description": "20 упражнений · 8 минут",
     "formula": "verb + particle | turn it on | look after someone",
-    "explanation": "Фразовый глагол — глагол с частицей, которая часто меняет смысл. Learn together: turn on — включить, give up — бросить, look after — заботиться. У разделяемых глаголов местоимение ставится внутрь: turn it off. Look after не разделяется.",
+    "explanation": "Фразовый глагол — глагол + частица (on, off, up, down, out, after…), часто с новым значением: give up — бросить, look after — заботиться, find out — выяснить, run out of — закончиться. Разделяемые (turn on, put off, pick up): существительное можно ставить до или после частицы (turn on the light / turn the light on), а местоимение — только между глаголом и частицей (turn it on). Неразделяемые (look after, get on with, run out of) никогда не разделяются. Значение учи целиком, по частицам переводить нельзя.",
     "mistakes": [
       "Turn it off, не Turn off it.",
       "Не переводи каждую частицу отдельно: look up — найти информацию."
@@ -6879,6 +7389,33 @@
         "translation": "Можешь забрать меня в шесть?",
         "text": "Can you pick me up at six?"
       }
-    ]
+    ],
+    "formulaParts": {
+      "positive": "Turn the light off. / Turn it off. / She looks after her brother.",
+      "negative": "Don't give up. / I did not find out.",
+      "question": "Did you turn it off? / Who looks after the kids?"
+    },
+    "markers": [
+      "частицы: up (завершение/рост), off (отключение/отмена), on (продолжение/включение), out (наружу/до конца)"
+    ],
+    "exceptions": [
+      "Местоимение — внутрь: pick it up (не pick up it).",
+      "Неразделяемые: look after, look for, get on with, run out of, come across.",
+      "Одно и то же сочетание может иметь несколько значений: take off — снять / взлететь."
+    ],
+    "compareWith": {
+      "title": "Разделяемые vs неразделяемые",
+      "text": "turn off → turn it off; look after → look after it.",
+      "examples": [
+        {
+          "en": "Please turn it off.",
+          "ru": "Выключи, пожалуйста."
+        },
+        {
+          "en": "She looks after them.",
+          "ru": "Она присматривает за ними."
+        }
+      ]
+    }
   }
 ]

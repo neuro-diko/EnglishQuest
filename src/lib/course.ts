@@ -42,3 +42,5 @@ export function filterRoute(route:RouteTopic[],f:RouteFilter):RouteTopic[]{if(f=
 export function routeCounts(route:RouteTopic[]){return {mastered:route.filter(r=>r.status==='mastered').length,review:route.filter(r=>r.status==='review').length,learn:route.filter(r=>r.status==='learn').length}}
 /** Next CEFR steps after the learner's level, e.g. "A2" → ["A2","B1","B2"]; C1 → ["C1"]. */
 export function levelPath(level:string,steps=2):string[]{const base=['A1','A2','B1','B2','C1'];const clean=level.replace(/[^ABC12]/g,'').slice(0,2);const i=Math.max(0,base.indexOf(clean));return base.slice(i,i+1+steps)}
+/** Rule panel is a learning aid: on in lessons/daily/module/practice/mistakes, never in the placement test. */
+export function rulesVisible(mode:string){return !['placement','diagnostic','diagnostic-plus'].includes(mode)}
