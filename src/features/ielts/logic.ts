@@ -1,9 +1,9 @@
-import {normalize,localDate} from '../../lib/game';import type {Attempt,ExamProfile,ExamQuestion,ExamSkill} from './types';
+import {normalize,localDate} from '../../lib/game';import {listeningBand,readingBand} from './score';import type {Attempt,ExamProfile,ExamQuestion,ExamSkill} from './types';
 export const countWords=(text:string)=>text.trim()?text.trim().split(/\s+/).length:0;
 export function questionCorrect(q:ExamQuestion,given:string){return (!q.maxWords||countWords(given)<=q.maxWords)&&q.answer.some(a=>normalize(a)===normalize(given))}
 export function remaining(deadline:number|null,now=Date.now()){return deadline===null?null:Math.max(0,Math.ceil((deadline-now)/1000))}
-// Approximate training conversion; official thresholds vary between test versions.
-export function approximateBand(score:number,total:number,skill:'Listening'|'Reading',variant:string){if(total!==40)return null;const thresholds=skill==='Reading'&&variant==='general'?[[0,0],[1,1],[2,1.5],[3,2],[4,2.5],[6,3],[9,3.5],[15,4],[19,4.5],[23,5],[27,5.5],[30,6],[32,6.5],[34,7],[36,7.5],[37,8],[39,8.5],[40,9]]:[[0,0],[1,1],[2,1.5],[3,2],[4,2.5],[6,3],[8,3.5],[10,4],[13,4.5],[16,5],[20,5.5],[23,6],[27,6.5],[30,7],[33,7.5],[35,8],[37,8.5],[39,9]];return thresholds.filter(([n])=>score>=n).at(-1)?.[1]??0}
+// Approximate training conversion; the tables live in bandTables.ts (official thresholds vary between test versions).
+export function approximateBand(score:number,total:number,skill:'Listening'|'Reading',variant:string){if(total!==40)return null;return (skill==='Listening'?listeningBand(score):readingBand(score,variant==='general'?'general':'academic'))??0}
 export function writingBand(criteria:{band:number|null}[],text:string,minWords:number){if(countWords(text)<minWords||criteria.length!==4||criteria.some(c=>c.band===null))return null;return Math.round(criteria.reduce((s,c)=>s+c.band!,0)/4*2)/2}
 export function writingCombined(task1:number|null,task2:number|null){return task1===null||task2===null?null:Math.round((task1+2*task2)/3*2)/2}
 export function dailyPlan(profile:ExamProfile|null,attempts:Attempt[],day=localDate()):{skill:ExamSkill;minutes:number;title:string;mode:'practice'|'exam'}[]{

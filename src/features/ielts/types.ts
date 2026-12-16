@@ -10,3 +10,5 @@ export interface ExamProfile{variant:Variant;target:number;date:string;minutes:n
 export interface Attempt{id:string;contentId:string;variant:Variant;skill:ExamSkill;mode:'practice'|'exam';started:number;deadline:number|null;submitted:number|null;answers:Record<string,string>;text:string;status:'draft'|'submitted';correct:number|null;total:number|null;band:number|null;feedback:TutorReply|null;rewarded:boolean}
 export interface TutorTurn{role:'ai'|'user';text:string;feedback?:TutorReply}
 export interface TutorThread{id:string;at:number;mode:string;turns:TutorTurn[]}
+/** One saved calculator result. Raw scores are kept for Listening/Reading; bands are stored so later table edits do not rewrite history. */
+export interface CalcEntry{id:string;at:number;variant:Variant;listeningRaw:number|null;readingRaw:number|null;bands:{listening:number|null;reading:number|null;writing:number|null;speaking:number|null};overall:number|null;target:number|null}
