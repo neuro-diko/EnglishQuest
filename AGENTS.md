@@ -1,5 +1,7 @@
 # EnglishQuest
 
+База знаний проекта — Obsidian vault в `vault/`. Начинать с `vault/00 Главная.md`.
+
 ## Стек
 Vite, React 19, TypeScript strict, Tailwind 4 + обычные CSS-токены, React Router (HashRouter), Zustand persist, Recharts, Framer Motion, Vitest. Бэкенда и регистрации нет.
 
