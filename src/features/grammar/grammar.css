@@ -1,0 +1,74 @@
+/* Sentence-part colours: work on light and dark backgrounds (underline + tint, not colour alone). */
+:root{--role-s:#275bfb;--role-a:#b0661d;--role-v:#8a4fd8;--role-o:#2f8a5a}
+:root[data-theme=dark]{--role-s:#8fb0ff;--role-a:#f0b56e;--role-v:#c8a6ff;--role-o:#8fd8ae}
+.role-s,.role-a,.role-v,.role-o{font-weight:800;border-bottom:3px solid;padding-bottom:1px}
+.role-s{color:var(--role-s)}.role-a{color:var(--role-a);border-bottom-style:dotted}.role-v{color:var(--role-v);border-bottom-style:double}.role-o{color:var(--role-o);border-bottom-style:dashed}
+.role-legend{display:flex;flex-wrap:wrap;gap:8px 16px;list-style:none;padding:0;margin:6px 0 14px;font-size:11px;color:var(--muted)}
+.role-legend li{display:flex;align-items:center;gap:6px}
+.role-legend i{width:18px;height:0;border-bottom:3px solid}
+.role-legend i.role-a{border-bottom-style:dotted}.role-legend i.role-v{border-bottom-style:double;border-bottom-width:4px}.role-legend i.role-o{border-bottom-style:dashed}
+.theory-tabs{margin-top:0}
+p.small-note,span.small-note,.small-note{font-size:11px!important;line-height:1.5}
+
+/* Tense timeline */
+.tense-timeline{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:20px;align-items:start}
+.tt-axis{display:grid;grid-template-columns:96px repeat(3,1fr);gap:8px;margin:10px 0 8px;font-size:11px;font-weight:700;color:var(--muted);position:relative}
+.tt-axis span{text-align:center}.tt-axis span:first-child{grid-column:2}
+.tt-axis:after{content:'';position:absolute;left:96px;right:0;bottom:-4px;height:2px;background:linear-gradient(90deg,var(--line),var(--blue),var(--line))}
+.tt-now{color:var(--blue)}
+.tt-grid{display:grid;gap:8px;margin-top:12px}
+.tt-row{display:grid;grid-template-columns:96px repeat(3,minmax(0,1fr));gap:8px;align-items:stretch}
+.tt-aspect{font-size:11px;font-weight:800;color:var(--muted);align-self:center}
+.tt-cell{display:grid;gap:2px;text-align:left;padding:12px;border-radius:16px;border:1px solid var(--line);background:var(--bg);min-height:64px;transition:background .2s,border-color .2s}
+.tt-cell b{font-size:12px;line-height:1.25}.tt-cell small{font-size:10px;color:var(--muted);line-height:1.3}
+.tt-cell.tt-past{background:var(--lavender)}.tt-cell.tt-present{background:var(--yellow)}.tt-cell.tt-future{background:var(--mint)}
+.tt-cell.seen b:after{content:' ✓';color:var(--blue)}
+.tt-cell.active{border-color:var(--blue);box-shadow:0 0 0 2px var(--blue) inset}
+.tt-cell:focus-visible,.flip-card:focus-visible,.speed-option:focus-visible{outline:3px solid var(--blue);outline-offset:2px}
+.tense-detail h3{margin:18px 0 8px;font-size:15px}
+.tense-uses{margin:0;padding-left:18px;font-size:13px;display:grid;gap:4px}
+.tense-examples{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.tense-examples li{display:flex;gap:10px;align-items:center;justify-content:space-between;background:var(--bg);border-radius:14px;padding:12px 14px}
+.tense-examples li>div{display:grid;gap:4px}.tense-examples li>div>span:last-child{font-size:12px;color:var(--muted)}
+.coloured{font-size:16px;line-height:1.9}
+.tense-detail .actions{margin-top:18px}
+
+/* Irregular verbs */
+.irregular-verbs h3{font-size:18px}
+.flip-card{display:block;width:100%;max-width:520px;min-height:190px;margin:8px auto 14px;border-radius:24px;background:var(--lavender);perspective:900px;padding:0}
+.flip-face{display:grid;justify-items:center;gap:10px;padding:28px 20px;text-align:center}
+.flip-face small{font-size:11px;color:var(--muted);font-weight:700;text-transform:uppercase;letter-spacing:.06em}
+.flip-forms{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;align-items:baseline}
+.flip-forms b{font-size:34px;letter-spacing:-.03em}.flip-forms span{color:var(--muted);font-size:22px}
+.flip-ru{font-size:14px}.flip-hint{font-size:11px;color:var(--blue);font-weight:700}
+.flip-actions{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.speed-timer{display:inline-flex;gap:6px;align-items:center;font-weight:800;background:var(--bg);border-radius:30px;padding:8px 14px;font-variant-numeric:tabular-nums}
+.speed-timer.low{background:var(--peach);color:#a35232}
+.speed-prompt{font-size:20px;font-weight:800;margin:10px 0 14px}.speed-prompt small{font-size:12px;color:var(--muted);font-weight:500}
+.speed-options{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}
+.speed-option{display:flex;gap:10px;align-items:center;min-height:52px;padding:12px 16px;border-radius:16px;border:1px solid var(--line);background:var(--panel);font-size:16px;font-weight:700;text-align:left}
+.speed-option:hover{border-color:var(--blue)}
+.speed-flash{min-height:22px;margin:12px 0 0;font-size:13px;font-weight:700}
+.speed-flash.ok{color:#2f8a5a}.speed-flash.bad{color:#c2410c}
+:root[data-theme=dark] .speed-flash.ok{color:#8fd8ae}:root[data-theme=dark] .speed-flash.bad{color:#f2b9a0}
+.speed-done,.mini-done{display:grid;justify-items:center;gap:10px;text-align:center;padding:20px}
+.speed-done b{font-size:56px;color:var(--blue);line-height:1}
+.mini-done b{font-size:28px}
+
+/* Mini-games */
+.mini-games{margin-top:24px;scroll-margin-top:20px}
+.mini-games .exercise{box-shadow:none;padding:0;background:none}
+.rule-ask{margin-top:14px}
+
+@media(max-width:1190px){.tense-timeline{grid-template-columns:1fr}}
+@media(max-width:650px){
+  .tt-axis,.tt-row{grid-template-columns:repeat(3,minmax(0,1fr))}
+  .tt-axis span:first-child{grid-column:1}.tt-axis:after{left:0}
+  .tt-aspect{grid-column:1 / -1;margin-top:6px}
+  .tt-cell{padding:9px;min-height:58px}.tt-cell b{font-size:11px}.tt-cell small{display:none}
+  .speed-options{grid-template-columns:1fr}
+  .flip-forms b{font-size:28px}
+}
+.tense-timeline .count-pill{white-space:nowrap}
+.signal-chips{display:flex;flex-wrap:wrap;gap:6px;list-style:none;padding:0;margin:0}
+.signal-chips li{font-size:12px;font-weight:700;padding:5px 10px;border-radius:9px;background:var(--bg);border:1px solid var(--line)}

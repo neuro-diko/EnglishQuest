@@ -1,0 +1,744 @@
+[
+{
+"id": "be",
+"v1": "be",
+"v2": "was/were",
+"v3": "been",
+"ru": "быть"
+},
+{
+"id": "have",
+"v1": "have",
+"v2": "had",
+"v3": "had",
+"ru": "иметь"
+},
+{
+"id": "do",
+"v1": "do",
+"v2": "did",
+"v3": "done",
+"ru": "делать"
+},
+{
+"id": "say",
+"v1": "say",
+"v2": "said",
+"v3": "said",
+"ru": "сказать"
+},
+{
+"id": "go",
+"v1": "go",
+"v2": "went",
+"v3": "gone",
+"ru": "идти, ехать"
+},
+{
+"id": "get",
+"v1": "get",
+"v2": "got",
+"v3": "got/gotten",
+"ru": "получать, становиться"
+},
+{
+"id": "make",
+"v1": "make",
+"v2": "made",
+"v3": "made",
+"ru": "делать, создавать"
+},
+{
+"id": "know",
+"v1": "know",
+"v2": "knew",
+"v3": "known",
+"ru": "знать"
+},
+{
+"id": "think",
+"v1": "think",
+"v2": "thought",
+"v3": "thought",
+"ru": "думать"
+},
+{
+"id": "take",
+"v1": "take",
+"v2": "took",
+"v3": "taken",
+"ru": "брать"
+},
+{
+"id": "see",
+"v1": "see",
+"v2": "saw",
+"v3": "seen",
+"ru": "видеть"
+},
+{
+"id": "come",
+"v1": "come",
+"v2": "came",
+"v3": "come",
+"ru": "приходить"
+},
+{
+"id": "give",
+"v1": "give",
+"v2": "gave",
+"v3": "given",
+"ru": "давать"
+},
+{
+"id": "find",
+"v1": "find",
+"v2": "found",
+"v3": "found",
+"ru": "находить"
+},
+{
+"id": "tell",
+"v1": "tell",
+"v2": "told",
+"v3": "told",
+"ru": "рассказывать, говорить"
+},
+{
+"id": "become",
+"v1": "become",
+"v2": "became",
+"v3": "become",
+"ru": "становиться"
+},
+{
+"id": "leave",
+"v1": "leave",
+"v2": "left",
+"v3": "left",
+"ru": "уходить, оставлять"
+},
+{
+"id": "feel",
+"v1": "feel",
+"v2": "felt",
+"v3": "felt",
+"ru": "чувствовать"
+},
+{
+"id": "bring",
+"v1": "bring",
+"v2": "brought",
+"v3": "brought",
+"ru": "приносить"
+},
+{
+"id": "begin",
+"v1": "begin",
+"v2": "began",
+"v3": "begun",
+"ru": "начинать"
+},
+{
+"id": "keep",
+"v1": "keep",
+"v2": "kept",
+"v3": "kept",
+"ru": "хранить, продолжать"
+},
+{
+"id": "hold",
+"v1": "hold",
+"v2": "held",
+"v3": "held",
+"ru": "держать"
+},
+{
+"id": "write",
+"v1": "write",
+"v2": "wrote",
+"v3": "written",
+"ru": "писать"
+},
+{
+"id": "stand",
+"v1": "stand",
+"v2": "stood",
+"v3": "stood",
+"ru": "стоять"
+},
+{
+"id": "hear",
+"v1": "hear",
+"v2": "heard",
+"v3": "heard",
+"ru": "слышать"
+},
+{
+"id": "let",
+"v1": "let",
+"v2": "let",
+"v3": "let",
+"ru": "позволять"
+},
+{
+"id": "mean",
+"v1": "mean",
+"v2": "meant",
+"v3": "meant",
+"ru": "означать, иметь в виду"
+},
+{
+"id": "set",
+"v1": "set",
+"v2": "set",
+"v3": "set",
+"ru": "устанавливать"
+},
+{
+"id": "meet",
+"v1": "meet",
+"v2": "met",
+"v3": "met",
+"ru": "встречать"
+},
+{
+"id": "run",
+"v1": "run",
+"v2": "ran",
+"v3": "run",
+"ru": "бежать"
+},
+{
+"id": "pay",
+"v1": "pay",
+"v2": "paid",
+"v3": "paid",
+"ru": "платить"
+},
+{
+"id": "sit",
+"v1": "sit",
+"v2": "sat",
+"v3": "sat",
+"ru": "сидеть"
+},
+{
+"id": "speak",
+"v1": "speak",
+"v2": "spoke",
+"v3": "spoken",
+"ru": "говорить"
+},
+{
+"id": "lie",
+"v1": "lie",
+"v2": "lay",
+"v3": "lain",
+"ru": "лежать"
+},
+{
+"id": "lead",
+"v1": "lead",
+"v2": "led",
+"v3": "led",
+"ru": "вести"
+},
+{
+"id": "read",
+"v1": "read",
+"v2": "read",
+"v3": "read",
+"ru": "читать"
+},
+{
+"id": "grow",
+"v1": "grow",
+"v2": "grew",
+"v3": "grown",
+"ru": "расти"
+},
+{
+"id": "lose",
+"v1": "lose",
+"v2": "lost",
+"v3": "lost",
+"ru": "терять, проигрывать"
+},
+{
+"id": "fall",
+"v1": "fall",
+"v2": "fell",
+"v3": "fallen",
+"ru": "падать"
+},
+{
+"id": "send",
+"v1": "send",
+"v2": "sent",
+"v3": "sent",
+"ru": "отправлять"
+},
+{
+"id": "build",
+"v1": "build",
+"v2": "built",
+"v3": "built",
+"ru": "строить"
+},
+{
+"id": "understand",
+"v1": "understand",
+"v2": "understood",
+"v3": "understood",
+"ru": "понимать"
+},
+{
+"id": "draw",
+"v1": "draw",
+"v2": "drew",
+"v3": "drawn",
+"ru": "рисовать"
+},
+{
+"id": "break",
+"v1": "break",
+"v2": "broke",
+"v3": "broken",
+"ru": "ломать"
+},
+{
+"id": "spend",
+"v1": "spend",
+"v2": "spent",
+"v3": "spent",
+"ru": "тратить, проводить (время)"
+},
+{
+"id": "cut",
+"v1": "cut",
+"v2": "cut",
+"v3": "cut",
+"ru": "резать"
+},
+{
+"id": "rise",
+"v1": "rise",
+"v2": "rose",
+"v3": "risen",
+"ru": "подниматься"
+},
+{
+"id": "drive",
+"v1": "drive",
+"v2": "drove",
+"v3": "driven",
+"ru": "водить машину"
+},
+{
+"id": "buy",
+"v1": "buy",
+"v2": "bought",
+"v3": "bought",
+"ru": "покупать"
+},
+{
+"id": "wear",
+"v1": "wear",
+"v2": "wore",
+"v3": "worn",
+"ru": "носить (одежду)"
+},
+{
+"id": "choose",
+"v1": "choose",
+"v2": "chose",
+"v3": "chosen",
+"ru": "выбирать"
+},
+{
+"id": "seek",
+"v1": "seek",
+"v2": "sought",
+"v3": "sought",
+"ru": "искать"
+},
+{
+"id": "throw",
+"v1": "throw",
+"v2": "threw",
+"v3": "thrown",
+"ru": "бросать"
+},
+{
+"id": "catch",
+"v1": "catch",
+"v2": "caught",
+"v3": "caught",
+"ru": "ловить"
+},
+{
+"id": "deal",
+"v1": "deal",
+"v2": "dealt",
+"v3": "dealt",
+"ru": "иметь дело"
+},
+{
+"id": "win",
+"v1": "win",
+"v2": "won",
+"v3": "won",
+"ru": "побеждать, выигрывать"
+},
+{
+"id": "forget",
+"v1": "forget",
+"v2": "forgot",
+"v3": "forgotten",
+"ru": "забывать"
+},
+{
+"id": "sell",
+"v1": "sell",
+"v2": "sold",
+"v3": "sold",
+"ru": "продавать"
+},
+{
+"id": "fight",
+"v1": "fight",
+"v2": "fought",
+"v3": "fought",
+"ru": "сражаться, бороться"
+},
+{
+"id": "teach",
+"v1": "teach",
+"v2": "taught",
+"v3": "taught",
+"ru": "учить, преподавать"
+},
+{
+"id": "eat",
+"v1": "eat",
+"v2": "ate",
+"v3": "eaten",
+"ru": "есть"
+},
+{
+"id": "drink",
+"v1": "drink",
+"v2": "drank",
+"v3": "drunk",
+"ru": "пить"
+},
+{
+"id": "sleep",
+"v1": "sleep",
+"v2": "slept",
+"v3": "slept",
+"ru": "спать"
+},
+{
+"id": "swim",
+"v1": "swim",
+"v2": "swam",
+"v3": "swum",
+"ru": "плавать"
+},
+{
+"id": "sing",
+"v1": "sing",
+"v2": "sang",
+"v3": "sung",
+"ru": "петь"
+},
+{
+"id": "ring",
+"v1": "ring",
+"v2": "rang",
+"v3": "rung",
+"ru": "звонить"
+},
+{
+"id": "fly",
+"v1": "fly",
+"v2": "flew",
+"v3": "flown",
+"ru": "летать"
+},
+{
+"id": "forgive",
+"v1": "forgive",
+"v2": "forgave",
+"v3": "forgiven",
+"ru": "прощать"
+},
+{
+"id": "freeze",
+"v1": "freeze",
+"v2": "froze",
+"v3": "frozen",
+"ru": "замерзать"
+},
+{
+"id": "hide",
+"v1": "hide",
+"v2": "hid",
+"v3": "hidden",
+"ru": "прятать"
+},
+{
+"id": "hit",
+"v1": "hit",
+"v2": "hit",
+"v3": "hit",
+"ru": "ударять"
+},
+{
+"id": "hurt",
+"v1": "hurt",
+"v2": "hurt",
+"v3": "hurt",
+"ru": "ранить, болеть"
+},
+{
+"id": "put",
+"v1": "put",
+"v2": "put",
+"v3": "put",
+"ru": "класть"
+},
+{
+"id": "shut",
+"v1": "shut",
+"v2": "shut",
+"v3": "shut",
+"ru": "закрывать"
+},
+{
+"id": "cost",
+"v1": "cost",
+"v2": "cost",
+"v3": "cost",
+"ru": "стоить"
+},
+{
+"id": "beat",
+"v1": "beat",
+"v2": "beat",
+"v3": "beaten",
+"ru": "бить, побеждать"
+},
+{
+"id": "bite",
+"v1": "bite",
+"v2": "bit",
+"v3": "bitten",
+"ru": "кусать"
+},
+{
+"id": "blow",
+"v1": "blow",
+"v2": "blew",
+"v3": "blown",
+"ru": "дуть"
+},
+{
+"id": "feed",
+"v1": "feed",
+"v2": "fed",
+"v3": "fed",
+"ru": "кормить"
+},
+{
+"id": "lend",
+"v1": "lend",
+"v2": "lent",
+"v3": "lent",
+"ru": "давать взаймы"
+},
+{
+"id": "light",
+"v1": "light",
+"v2": "lit",
+"v3": "lit",
+"ru": "зажигать"
+},
+{
+"id": "ride",
+"v1": "ride",
+"v2": "rode",
+"v3": "ridden",
+"ru": "ехать верхом, кататься"
+},
+{
+"id": "shake",
+"v1": "shake",
+"v2": "shook",
+"v3": "shaken",
+"ru": "трясти"
+},
+{
+"id": "shine",
+"v1": "shine",
+"v2": "shone",
+"v3": "shone",
+"ru": "светить, сиять"
+},
+{
+"id": "shoot",
+"v1": "shoot",
+"v2": "shot",
+"v3": "shot",
+"ru": "стрелять, снимать (кино)"
+},
+{
+"id": "show",
+"v1": "show",
+"v2": "showed",
+"v3": "shown",
+"ru": "показывать"
+},
+{
+"id": "steal",
+"v1": "steal",
+"v2": "stole",
+"v3": "stolen",
+"ru": "красть"
+},
+{
+"id": "stick",
+"v1": "stick",
+"v2": "stuck",
+"v3": "stuck",
+"ru": "приклеивать"
+},
+{
+"id": "strike",
+"v1": "strike",
+"v2": "struck",
+"v3": "struck",
+"ru": "ударять, бастовать"
+},
+{
+"id": "swear",
+"v1": "swear",
+"v2": "swore",
+"v3": "sworn",
+"ru": "клясться"
+},
+{
+"id": "tear",
+"v1": "tear",
+"v2": "tore",
+"v3": "torn",
+"ru": "рвать"
+},
+{
+"id": "wake",
+"v1": "wake",
+"v2": "woke",
+"v3": "woken",
+"ru": "просыпаться, будить"
+},
+{
+"id": "dig",
+"v1": "dig",
+"v2": "dug",
+"v3": "dug",
+"ru": "копать"
+},
+{
+"id": "hang",
+"v1": "hang",
+"v2": "hung",
+"v3": "hung",
+"ru": "вешать"
+},
+{
+"id": "bend",
+"v1": "bend",
+"v2": "bent",
+"v3": "bent",
+"ru": "сгибать"
+},
+{
+"id": "bet",
+"v1": "bet",
+"v2": "bet",
+"v3": "bet",
+"ru": "держать пари"
+},
+{
+"id": "burn",
+"v1": "burn",
+"v2": "burnt/burned",
+"v3": "burnt/burned",
+"ru": "жечь, гореть"
+},
+{
+"id": "dream",
+"v1": "dream",
+"v2": "dreamt/dreamed",
+"v3": "dreamt/dreamed",
+"ru": "мечтать, видеть сны"
+},
+{
+"id": "learn",
+"v1": "learn",
+"v2": "learnt/learned",
+"v3": "learnt/learned",
+"ru": "учить, узнавать"
+},
+{
+"id": "smell",
+"v1": "smell",
+"v2": "smelt/smelled",
+"v3": "smelt/smelled",
+"ru": "пахнуть, нюхать"
+},
+{
+"id": "spell",
+"v1": "spell",
+"v2": "spelt/spelled",
+"v3": "spelt/spelled",
+"ru": "писать по буквам"
+},
+{
+"id": "spill",
+"v1": "spill",
+"v2": "spilt/spilled",
+"v3": "spilt/spilled",
+"ru": "проливать"
+},
+{
+"id": "lay",
+"v1": "lay",
+"v2": "laid",
+"v3": "laid",
+"ru": "класть, накрывать (на стол)"
+},
+{
+"id": "mistake",
+"v1": "mistake",
+"v2": "mistook",
+"v3": "mistaken",
+"ru": "ошибаться, путать"
+},
+{
+"id": "overcome",
+"v1": "overcome",
+"v2": "overcame",
+"v3": "overcome",
+"ru": "преодолевать"
+},
+{
+"id": "undertake",
+"v1": "undertake",
+"v2": "undertook",
+"v3": "undertaken",
+"ru": "предпринимать, браться"
+}
+]

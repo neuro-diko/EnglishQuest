@@ -15,6 +15,14 @@ export interface Reading {id:string;title:string;topic:string;text:string;questi
 export interface Module {id:string;title:string;level:string;topics:string[];theme:string;reading:string;listening:string[];writing:string}
 export interface CardState {repetitions:number;interval:number;ease:number;due:string;learned:boolean}
 export interface Mistake {id:string;exercise:Exercise;given:string;consecutive:number;count:number}
-export interface Quest {id:string;type:'review'|'new'|'theory'|'practice'|'listening'|'speaking'|'writing'|'mistakes';title:string;target:number;progress:number;xp:number;claimed:boolean;topic:string}
+export type QuestType='review'|'new'|'theory'|'practice'|'listening'|'speaking'|'writing'|'mistakes'|'verbs'|'minigame'|'book';
+export const QUEST_TYPES:QuestType[]=['review','new','theory','practice','listening','speaking','writing','mistakes','verbs','minigame','book'];
+export interface Quest {id:string;type:QuestType;title:string;target:number;progress:number;xp:number;claimed:boolean;topic:string}
 export interface Day {xp:number;minutes:number;correct:number;total:number}
 export interface Settings {minutes:number;newWords:number;accent:'en-GB'|'en-US';rate:number;dark:boolean;sound:boolean}
+/** Sentence part colour role: s = subject, a = auxiliary, v = main verb, o = object/complement, x = everything else. */
+export type SentenceRole='s'|'a'|'v'|'o'|'x';
+export interface TenseExample {parts:[string,SentenceRole][];ru:string}
+export interface Tense {id:string;time:'past'|'present'|'future';aspect:'simple'|'continuous'|'perfect'|'perfect-continuous';name:string;ru:string;/** Matching grammar topic id, null when the course has none. */topic:string|null;formula:FormulaParts;uses:string[];signals:string[];examples:TenseExample[]}
+/** Alternatives in a form are separated by «/», e.g. «burnt/burned». */
+export interface IrregularVerb {id:string;v1:string;v2:string;v3:string;ru:string}
