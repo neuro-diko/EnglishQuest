@@ -12,3 +12,8 @@ export interface TutorTurn{role:'ai'|'user';text:string;feedback?:TutorReply}
 export interface TutorThread{id:string;at:number;mode:string;turns:TutorTurn[]}
 /** One saved calculator result. Raw scores are kept for Listening/Reading; bands are stored so later table edits do not rewrite history. */
 export interface CalcEntry{id:string;at:number;variant:Variant;listeningRaw:number|null;readingRaw:number|null;bands:{listening:number|null;reading:number|null;writing:number|null;speaking:number|null};overall:number|null;target:number|null}
+/** Cambridge IELTS practice-test book (Cambridge University Press & Assessment). `cover` = optional image path; null → generated cover. */
+export interface CambridgeBook{id:string;number:number;title:string;year:number;editions:'separate'|'combined';url:string;urlKind:'book'|'series';cover:string|null;description:string}
+export type BookSkill='L'|'R'|'W'|'S';
+/** One section of one test: done flag + raw score (L/R, 0–40) or band (W/S). */
+export interface BookEntry{done:boolean;score:number|null;rewarded:boolean;at:number}

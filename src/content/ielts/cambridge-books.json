@@ -1,0 +1,233 @@
+[
+ {
+  "id": "c21",
+  "number": 21,
+  "title": "Cambridge IELTS 21",
+  "year": 2026,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-21-practice-tests",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Свежий том с Digital Pack: аудио, ответы с пояснениями, образцы Writing и видео Speaking."
+ },
+ {
+  "id": "c20",
+  "number": 20,
+  "title": "Cambridge IELTS 20",
+  "year": 2025,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-20-practice-test",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Свежий том с Digital Pack: аудио, ответы с пояснениями, образцы Writing и видео Speaking."
+ },
+ {
+  "id": "c19",
+  "number": 19,
+  "title": "Cambridge IELTS 19",
+  "year": 2024,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-19",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре аутентичных теста, аудио, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c18",
+  "number": 18,
+  "title": "Cambridge IELTS 18",
+  "year": 2023,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-18",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре полных теста в отдельной книге для Academic или General Training, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c17",
+  "number": 17,
+  "title": "Cambridge IELTS 17",
+  "year": 2022,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-17",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре полных теста в отдельной книге для Academic или General Training, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c16",
+  "number": 16,
+  "title": "Cambridge IELTS 16",
+  "year": 2021,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-16",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре полных теста в отдельной книге для Academic или General Training, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c15",
+  "number": 15,
+  "title": "Cambridge IELTS 15",
+  "year": 2020,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-15",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре полных теста в отдельной книге для Academic или General Training, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c14",
+  "number": 14,
+  "title": "Cambridge IELTS 14",
+  "year": 2019,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts-14",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Четыре полных теста в отдельной книге для Academic или General Training, ответы с пояснениями и образцы Writing."
+ },
+ {
+  "id": "c13",
+  "number": 13,
+  "title": "Cambridge IELTS 13",
+  "year": 2018,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Четыре полных теста; выходил в версиях Academic и General Training."
+ },
+ {
+  "id": "c12",
+  "number": 12,
+  "title": "Cambridge IELTS 12",
+  "year": 2017,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Четыре полных теста; выходил в версиях Academic и General Training."
+ },
+ {
+  "id": "c11",
+  "number": 11,
+  "title": "Cambridge IELTS 11",
+  "year": 2016,
+  "editions": "separate",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Четыре полных теста; выходил в версиях Academic и General Training."
+ },
+ {
+  "id": "c10",
+  "number": 10,
+  "title": "Cambridge IELTS 10",
+  "year": 2015,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/cambridge-ielts-10",
+  "urlKind": "book",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c9",
+  "number": 9,
+  "title": "Cambridge IELTS 9",
+  "year": 2013,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c8",
+  "number": 8,
+  "title": "Cambridge IELTS 8",
+  "year": 2011,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c7",
+  "number": 7,
+  "title": "Cambridge IELTS 7",
+  "year": 2009,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c6",
+  "number": 6,
+  "title": "Cambridge IELTS 6",
+  "year": 2007,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c5",
+  "number": 5,
+  "title": "Cambridge IELTS 5",
+  "year": 2006,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c4",
+  "number": 4,
+  "title": "Cambridge IELTS 4",
+  "year": 2005,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c3",
+  "number": 3,
+  "title": "Cambridge IELTS 3",
+  "year": 2002,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c2",
+  "number": 2,
+  "title": "Cambridge IELTS 2",
+  "year": 2000,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ },
+ {
+  "id": "c1",
+  "number": 1,
+  "title": "Cambridge IELTS 1",
+  "year": 1996,
+  "editions": "combined",
+  "url": "https://www.cambridge.org/cambridgeenglish/catalog/cambridge-english-exams-ielts/ielts",
+  "urlKind": "series",
+  "cover": null,
+  "description": "Один том: четыре теста Academic и дополнительные модули General Training (Reading и Writing)."
+ }
+]
