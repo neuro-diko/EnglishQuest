@@ -1,0 +1,410 @@
+# id|pos of main meaning|extra meanings: pos~translation~example ;; …|synonyms,…|related,…|homonyms: word~note ;; …
+# pos: n v adj adv prep phr expr. The main meaning = existing `translation` + `example` of the word.
+1|phr|phr~будить (кого-то)~Please wake me up at six.|get up,awake|alarm clock,asleep,awake|
+2|phr||dress|clothes,get undressed,put on|
+3|n|||lunch,dinner,meal,cereal|
+4|n|v~принимать душ~I shower every morning.;;n~ливень~We got caught in a shower.|wash|bath,bathroom,soap,towel|
+5|n|||toothpaste,teeth,brush|
+6|n||cloth|bath,shower,dry|
+7|n||looking glass|reflection,bathroom|
+8|n|||cook,cooker,fridge,sink|
+9|n|||bed,bedroom furniture,wardrobe|
+10|n|||flat,terrace,view|
+11|n|||chair,table,sofa,wardrobe|
+12|n||ledge|bookshelf,cupboard|
+13|n||rug,throw|bed,pillow,sheet|
+14|n||cushion|bed,blanket,sheet|
+15|n||drape|window,blind|
+16|n||rug|floor,mat|
+17|n|||roof,wall,floor|
+18|n|n~этаж~I live on the third floor.|ground|ceiling,storey,wall|
+19|v|n~арендная плата~The rent is due on Monday.;;v~сдавать в аренду~They rent out their flat.|hire,lease|landlord,tenant,flat|
+20|n|||next door,neighbourhood|
+21|n||housework|clean,wash up,laundry|
+22|n|n~прачечная~There is a laundry on the corner.|washing|wash,washing machine,iron|
+23|adj|v~убирать, наводить порядок~Tidy your room!|neat,orderly|messy,clean|
+24|n|adj~обычный, рутинный~a routine check|schedule,habit|daily,usual|
+25|adv||normally,generally|usual,always,often|
+26|adv||occasionally,now and then|often,rarely|
+27|adv||seldom,hardly ever|sometimes,never|
+28|adv||constantly,forever|never,usually|
+29|adv||not ever|always,ever|
+30|v||rest,unwind,chill out|relaxed,relaxing,relaxation|
+31|n||custom,routine|habitual,bad habit|
+32|n|||meeting,arrangement,book|
+33|v|n~ремонт~The car is in for repair.|fix,mend|broken,repairman,service|
+34|adj||cosy,comfy|uncomfortable,comfort|
+35|n|n~задача, дело~It's my job to lock the door.|work,occupation,position|career,employer,profession|
+36|n||profession,occupation|job,promotion|
+37|n||co-worker|team,office|
+38|n||boss,head|management,manage,staff|
+39|n||conference,appointment|agenda,meet|meat~мясо (произносится так же)
+40|n||time limit|due,late|
+41|n||pay,wage,income|earn,bonus|
+42|n|v~проводить собеседование, брать интервью~They interviewed ten people.|conversation|applicant,candidate,job|
+43|n|v~испытывать~We experienced some problems.|practice,knowledge|experienced,skill|
+44|n||ability|skilled,talent|
+45|v|v~применять~Apply the rule to each sentence.|request|application,applicant,form|
+46|n|n~приложение (программа)~Download the app (application).|request,form|apply,applicant|
+47|n|n~компания (общество)~I enjoy her company.|firm,business|employee,office|
+48|n|||desk,workplace,official|
+49|n||plan,scheme|task,deadline,manage|
+50|n||job,assignment|project,deadline|
+51|n|v~сообщать, докладывать~Report any problems.|account,statement|reporter,news|
+52|n||client,buyer|shop,service|
+53|n|n~служба (автобусная и т. п.)~a bus service|help,assistance|serve,customer|
+54|n||group,crew|member,teamwork|
+55|n|n~тренировка~football training|teaching,education|train,course|
+56|n|n~продвижение, реклама~a sales promotion|advancement|career,raise|
+57|n||duty|responsible,blame|
+58|n|v~планировать (на время)~The meeting is scheduled for 3 pm.|timetable,plan|deadline,appointment|
+59|n|v~сдвигать, перемещать~Can you shift the table?;;n~сдвиг~a shift in attitude|turn|night shift,work|
+60|n|v~ломать, разбивать~Don't break the glass.;;v~нарушать~break the rules|pause,rest|break up,coffee break|brake~тормоз (произносится так же)
+61|v||make,get paid|salary,income,earnings|
+62|adj|adj~оживлённый (об улице)~a busy street;;adj~занято (о телефоне)~The line is busy.|occupied|business,free|
+63|adj||permanent|part-time,job|
+64|adj|||full-time,shift|
+65|v||stop working|pension,retirement|
+66|adj||prosperous|success,succeed|
+67|v||work out,resolve|solution,problem|
+68|v||get better,enhance|improvement,progress|
+69|n||trip,travel|journey time,voyage|
+70|n|v~спотыкаться~I tripped over a stone.|journey,excursion|holiday,travel|
+71|n|n~лестничный пролёт~a flight of stairs|trip|fly,airport,plane|
+72|n|||plane,flight,terminal|
+73|n|||ID,visa,border|
+74|n||baggage|suitcase,bag|
+75|n||case|luggage,pack|
+76|n|n~штраф (квитанция)~a parking ticket|pass|fare,booking|
+77|n|||gate,flight,check in|
+78|n|n~ворота, калитка~Close the gate.|door|boarding pass,airport|
+79|n|v~задерживать~The flight was delayed.|wait,hold-up|late,cancel|
+80|v||come,get to,reach|arrival,depart|
+81|n||leaving|depart,arrival|
+82|v|n~книга~a good book|reserve|booking,reservation|
+83|n|n~сомнение, оговорка~I have reservations about the plan.|booking|reserve,book|
+84|n||housing,lodging|hotel,hostel|
+85|n|n~приём (мероприятие); приём сигнала~a wedding reception|front desk|receptionist,hotel|
+86|n|||backpacker,dormitory,hotel|
+87|phr|phr~регистрироваться на рейс~Check in two hours before the flight.|register|check out,reception|
+88|phr|phr~посмотреть, проверить (разг.)~Check out this video!|leave|check in,hotel|
+89|n|v~вести, направлять~She guided us through the city.;;n~путеводитель~a travel guide|tour guide|tour,sightseeing|
+90|n||touring|sights,tour,guide|
+91|n||plan|route,directions|
+92|adv||overseas|foreign,travel|
+93|adj||overseas,alien|foreigner,abroad|
+94|adj|n~местный житель~Ask a local.|regional|local time,area|
+95|n||money|exchange,rate|
+96|v|n~обмен~a student exchange|swap,trade|currency,change|
+97|n||seaside,shore|sand,sea,coast|
+98|n|||sea,coast,ocean|
+99|v||discover,investigate|explorer,travel|
+100|n||goal,target|journey,arrive|
+101|v|n~возвращение, возврат~a return ticket|come back,give back|refund,back|
+102|n||experience|adventurous,trip|
+103|n||food|dish,breakfast,lunch,dinner|
+104|n|||dinner,lunch break|
+105|n||supper|lunch,meal|
+106|n||bite,refreshment|meal,snack bar|
+107|n||component|recipe,cook|
+108|n|||ingredient,cook,cookbook|
+109|n|||fruit,salad|
+110|n|||vegetable,juice|
+111|n|||vegetable,root|
+112|n|||garlic,vegetable|
+113|n|||chips,vegetable|
+114|n|||salad,vegetable|
+115|n|n~перец (молотый)~salt and pepper|chilli|salt,spicy|
+116|n|||poultry,meat,egg|
+117|n|||meat,steak|
+118|n|v~ловить рыбу~We fished in the lake.|seafood|fishing,fisherman|
+119|n|||grain,pasta|
+120|n|||spaghetti,noodles|
+121|n||loaf|bakery,flour|
+122|n|||milk,cheese,dairy|
+123|n|||milk,dairy|
+124|n|||bread,bake|flower~цветок (произносится так же)
+125|n|||sweet,salt|
+126|n|||pepper,salty|
+127|v||heat|boiling,cook|
+128|v||sauté|frying pan,oil|
+129|v||roast|baker,bakery,cake|
+130|n|v~иметь вкус~It tastes sweet.;;n~вкус (в одежде, искусстве)~She has good taste.|flavour|tasty,tasteless|
+131|adj|n~конфета, сладость~a bag of sweets;;adj~милый~How sweet of you!|sugary|sugar,dessert|
+132|adj|adj~испорченный (об отношениях)~Things went sour.|acid,sharp|lemon,sweet|
+133|adj||hot|pepper,chilli|
+134|adj|adj~новый, свежий (идея, начало)~a fresh start|new|stale,fridge|
+135|v|n~порядок~in alphabetical order;;n~приказ~an order from the boss|request|waiter,menu|
+136|n|n~законопроект~a new bill in parliament|check,invoice|pay,receipt|
+137|adj||fit,well|health,unhealthy|
+138|adj||sick,unwell|illness,healthy|
+139|n||ache,hurt|painful,painkiller|pane~оконное стекло (произносится так же)
+140|n|||pain,ache,migraine|
+141|n||belly,tummy|stomachache,food|
+142|n|||sore throat,neck|
+143|n|||cold,flu|
+144|n||temperature|flu,ill|
+145|n|adj~холодный~a cold day|flu,chill|cough,cold weather|
+146|n||drug,medication|pharmacy,doctor|
+147|n||chemist's,drugstore|medicine,prescription|
+148|n||physician,GP|hospital,patient|
+149|n|v~ухаживать (за больным)~She nursed her mother.|carer|hospital,doctor|
+150|n||clinic|doctor,nurse,patient|
+151|n|adj~терпеливый (см. отдельную карточку)~Be patient.|sick person|doctor,hospital|
+152|n||therapy,care|treat,cure|
+153|v||get better,heal|recovery,ill|
+154|n|n~остаток, остальные~the rest of the day|relaxation,break|restful,rest day|
+155|n|n~упражнение (задание)~Do exercise 3.|workout,training|exercise bike,gym|
+156|n||nutrition|food,weight|
+157|n||rest,nap|asleep,sleepy|
+158|n||pressure,tension|stressful,stressed|
+159|v||inhale|breath,breathing|
+160|n|n~центр, суть~the heart of the city|core|heart attack,heartbeat|
+161|n|||arm,neck|
+162|n|||leg,knee injury|
+163|n|||foot,leg|
+164|n||wound,damage|injure,injured|
+165|n|||allergic,reaction|
+166|n|||doctor,clinic|
+167|n||fever|thermometer,degree|
+168|n||heaviness|weigh,heavy|wait~ждать (произносится так же)
+169|adj|v~подходить по размеру (см. отдельную карточку)~These jeans fit me.|healthy,in shape|fitness,gym|
+170|n||crisis|ambulance,urgent|
+171|n|v~делать покупки~We shopped all day.|store|shopping,shop assistant|
+172|n|||shop,trolley|
+173|n|n~рынок (экономика)~the job market|bazaar|marketplace,trade|
+174|n||cost|expensive,cheap|
+175|v||price|costly,expense|
+176|adj||inexpensive,low-cost|expensive,cheaply|
+177|adj||costly,pricey|cheap,expense|
+178|n||reduction|sale,price|
+179|n||discount|sell,seller|sail~парус (произносится так же)
+180|n|||bill,refund|
+181|n|v~возвращать деньги~They refunded the money.|repayment|receipt,return|
+182|n|n~перемена, изменение~a big change|alter,swap|exchange,cash|
+183|n|v~обналичивать~cash a cheque|money,notes|card,wallet|
+184|n||credit card,postcard|wallet,pay|
+185|n||purse|money,card|
+186|n|||large,small,fit|
+187|v|||size,try on|
+188|phr|||changing room,fit|
+189|n||fitting room|try on,size|
+190|n|v~стоять в очереди~We queued for an hour.|line|wait|
+191|n|||trolley,shopping|
+192|n||cart|basket,supermarket|
+193|n|n~роды~a delivery room|shipping|deliver,parcel|
+194|n||make,label|logo|
+195|n||standard|high-quality,cheap|
+196|n||option,selection|choose|
+197|v|||expensive,afford it|
+198|v||pay out,use|spending|
+199|v|v~спасать~He saved her life.|keep,store|savings|
+200|v|||lend,loan|
+201|v|||borrow,loan|
+202|v||contrast|comparison,compared to|
+203|n||support|help desk,customer|
+204|adj||used|new,old|
+205|adj||glad,cheerful|happiness,unhappy|
+206|adj||unhappy,upset|sadness,cry|
+207|adj||thrilled|exciting,excitement|
+208|adj||anxious,concerned|worry,calm|
+209|adj||anxious,tense|nerve,calm|
+210|adj|v~успокаивать~Calm down!|relaxed,peaceful|nervous,calmly|
+211|adj||cross,furious|anger,annoyed|
+212|adj||amazed,shocked|surprise,surprising|
+213|adj|||boring,fed up|
+214|adj||dull,uninteresting|bored,interesting|
+215|adj|adj~уставший от (надоело)~I'm tired of waiting.|exhausted|tiredness,sleepy|
+216|adj||pleased|pride,proud of|
+217|adj||alone|loneliness,friend|
+218|adj||self-assured,sure|confidence,shy|
+219|adj||timid|confident,quiet|
+220|adj||ashamed|embarrassing,shy|
+221|adj||let down|disappointing,disappointment|
+222|adj||reassured|relief,worried|
+223|adj||interested,inquisitive|curiosity,question|
+224|v||expect|hopeful,wish|
+225|n||fright|afraid,scared|
+226|v|n~доверие~trust between friends|believe in,rely on|trustworthy,honest|
+227|v|||hope,dream|
+228|v||long for|missing,lose|
+229|v||like,love|enjoyable,fun|
+230|v||dislike,detest|love,hatred|
+231|v||favour|preference,choose|
+232|adj||glad,satisfied|please,happy|
+233|adj|v~расстраивать~The news upset her.|sad,unhappy|disappointed|
+234|adj|||patience,impatient|
+235|adj||optimistic,good|negative,positive thinking|
+236|adj||pessimistic,bad|positive|
+237|n||emotion,sense|feel,mood|
+238|n||temper,state of mind|moody,feeling|
+239|n||gadget,appliance|phone,tablet|
+240|n|||monitor,display|
+241|n|||keys,mouse,type|
+242|n|n~мышь (животное)~a little grey mouse|||
+243|n|||battery,plug,cable|
+244|n|||charge,charger|
+245|n||PIN,code|login,account|
+246|n|n~рассказ, отчёт~a detailed account of the trip|profile|log in,password|
+247|n||site|web page,browser|
+248|n|||web,internet,website|
+249|v||look for|search engine,find|
+250|v|||upload,file|
+251|v|||download,post|
+252|n|v~подавать (документы)~file a complaint|document|folder|
+253|n||directory|file|
+254|n||programs|hardware,app|
+255|n|n~хозяйственные товары~a hardware store|equipment|software,computer|
+256|n|||upgrade,new version|
+257|v||set up|installation,app|
+258|v||link,join|connection,network|
+259|n|n~связь (между идеями)~a connection between the two events|link|connect,network|
+260|adj||cordless|Wi-Fi,network|
+261|n||web,system|internet,social network|
+262|n||text,note|send,email|
+263|n|n~привязанность~a strong attachment to home|file|email,attach|
+264|n|v~связывать~Smoking is linked to cancer.|connection|website,click|
+265|v||press|mouse,link|
+266|v|n~доля, акция~a share of the profits|post,divide|social media|
+267|n||confidentiality|private,security|
+268|n||options,preferences|set up,change|
+269|n||copy|save,file|
+270|n||mistake,bug|fix,crash|
+271|v||reboot|turn off,update|
+272|adj||helpful|use,useless|
+273|v|||study,learner|
+274|v|n~кабинет~She works in her study.|learn,research|student,studies|
+275|n||class|teacher,course|
+276|n|n~блюдо (часть обеда)~a three-course meal;;expr~конечно (of course)~Of course!|programme|lesson,subject|coarse~грубый (произносится так же)
+277|n|n~подлежащее (грамматика)~the subject of the sentence|topic,discipline|school,course|
+278|n||test|pass,fail,result|
+279|n|v~проверять, тестировать~Test your English.|exam,quiz|result,check|
+280|n|n~след, пятно~a dirty mark;;v~отмечать, проверять (работы)~The teacher marked our essays.|grade,score|exam,test|
+281|n|||assignment,lesson|
+282|n||task|homework,essay|
+283|n|n~ноутбук~a notebook computer|exercise book|pen,notes|
+284|n|||word,meaning|
+285|n||sense,definition|mean,meaningful|
+286|n|||pronounce,accent|
+287|n|||rule,tense|
+288|n||lexis|word,dictionary|
+289|n|n~приговор~a prison sentence|clause|paragraph,word|
+290|n|||sentence,text|
+291|v|v~сомневаться, допрашивать~The police questioned him.|query|answer,ask|
+292|n|v~отвечать~Answer the phone.|reply,response|question|
+293|n||error,fault|mistaken,correct|
+294|v||train|practice,exercise|
+295|v|v~пересматривать, исправлять~They revised the plan.|review|exam,revision|
+296|v||recall|memory,forget|
+297|v|||forgetful,remember|
+298|v||get,see|understanding,explain|
+299|v||clarify|explanation,understand|
+300|n||improvement,advance|progressive,goal|
+301|n|n~гол~He scored a goal.|aim,target|achieve,purpose|
+302|n||attempt,work|try,effort|
+303|n||information,learning|know,skill|
+304|n|||study,scientist|
+305|v|n~фокус, центр внимания~the focus of the lesson|concentrate|attention|
+306|v||reach,accomplish|achievement,goal|
+307|n|||road,avenue|
+308|n||street,route|traffic,crossing|
+309|n|||street,turn|
+310|n|n~переправа, пересечение~a border crossing|crosswalk|traffic lights,road|
+311|n||transport|traffic jam,road|
+312|n||sidewalk|street,walk|
+313|n|||river,cross|
+314|n|n~квадрат; adj квадратный~a square table|plaza|centre,town|
+315|n|n~станция (радио, ТВ)~a radio station|stop|train,platform|
+316|n|||bus,stop|
+317|n|adj~подземный~an underground car park|metro,subway,tube|station,train|
+318|n|||book,borrow|
+319|n||gallery|exhibition,art|
+320|n||playhouse|play,actor,stage|
+321|n||movie theater|film,ticket|
+322|n|v~парковать~Park the car here.|garden|playground,car park|
+323|n|||letter,parcel,stamp|
+324|n|n~берег (реки)~the river bank|||
+325|n||city hall|mayor,council|
+326|n|||police,crime|
+327|n||middle|central,city centre|
+328|n||outskirts|city,commute|
+329|n|n~область (знаний)~an area of research|district,zone|region,neighbourhood|
+330|n|v~обращаться к; решать (проблему)~address the problem|location|street,postcode|
+331|n|n~указания (как пройти)~Can you give me directions?|way|direct,map|
+332|n||way in|exit,enter|
+333|n|v~выходить~Exit the building.|way out|entrance,leave|
+334|prep|adj~противоположный~the opposite side|across from|across,facing|
+335|prep|||among,middle|
+336|prep|||in front of,back|
+337|adv||close by|near,local|
+338|adj||packed,busy|crowd,empty|
+339|adj||silent,calm|noisy,quietly|quite~довольно (пишется похоже)
+340|adj|n~публика~open to the public|common,shared|private,public transport|
+341|n||nature,surroundings|pollution,environmental|
+342|n|||forecast,climate|whether~ли (произносится так же)
+343|n|||weather,climate change|
+344|n|v~приправлять~Season the soup.||spring,summer|
+345|n|n~пружина; родник~a metal spring|||
+346|n|||holiday,season|
+347|n||fall|season,leaves|
+348|n|||snow,cold|
+349|n||sunlight|sun,sunny|
+350|n|||cloudy,rain,sky|
+351|n|v~идёт дождь~It is raining.|shower|rainy,umbrella|
+352|n|v~идёт снег~It snowed last night.||snowy,winter|
+353|n||breeze|windy,storm|wind [waɪnd]~заводить (часы), виться — пишется так же, читается иначе
+354|n||tempest|thunder,rain|
+355|n||mist|foggy,cloud|
+356|n||wood,woods|tree,jungle|
+357|n|||hill,climb|
+358|n|||mountain,slope|
+359|n||stream|bank,bridge|
+360|n|||river,pond|
+361|n|||ocean,beach|see~видеть (произносится так же)
+362|n||sea|wave,island|
+363|n|n~сфера, область~her field of research|meadow|farm,grass|
+364|n|||plant,garden|flour~мука (произносится так же)
+365|n|v~листать (leaf through)~She leafed through the magazine.|sheet|tree,leaves|leave~уходить, оставлять (похоже звучит, другое слово)
+366|n|v~сажать~We planted trees.;;n~завод~a power plant||flower,grow|
+367|n||creature|pet,wild|
+368|n|||fly,nest|
+369|n||bug|fly,bee|
+370|n||contamination|pollute,environment|
+371|v||reuse|recycling,waste|
+372|n||rubbish,litter|recycle,wasteful|waist~талия (произносится так же)
+373|v||defend,guard|protection,safe|
+374|n||power|energetic,electricity|
+375|n||mate,buddy|friendship,friendly|
+376|n|||friend,relationship|
+377|n|||parent,relative|
+378|n|adj~относительный~relatively cheap|relation|family,cousin|
+379|n||companion|relationship,business partner|
+380|n|n~пара, несколько (a couple of)~a couple of days|pair|married,partner|
+381|adj|||wedding,husband,wife|
+382|adj|adj~единственный, один~a single ticket|unmarried|married,alone|
+383|n||marriage|bride,groom|
+384|v||ask|invitation,guest|
+385|n|||invite,party|
+386|n||visitor|host,invite|
+387|n|v~принимать, проводить (мероприятие)~host a party|presenter|guest,party|
+388|v|||celebration,party|
+389|n|n~дар, талант~a gift for music|present|birthday|
+390|v|v~болеть за (команду)~Which team do you support?|help,back|supportive|
+391|adj||useful|help,helpless|
+392|adj|n~вид, сорт~What kind of music?|nice,generous|kindness|
+393|adj||truthful|honesty,lie|
+394|adj||courteous|rude,manners|
+395|adj||impolite|polite|
+396|adj||kind|friend,unfriendly|
+397|v|v~утверждать, доказывать~She argued that…|quarrel,fight|argument|
+398|v|||agreement,disagree|
+399|v|||disagreement,agree|
+400|v||say sorry|apology,sorry|
+401|v||excuse|forgiveness|
+402|n||vow,word|keep a promise|
+403|v|n~уважение~respect for others|admire|respectful|
+404|v|v~вводить, внедрять~introduce a new rule|present|introduction|
+405|n||talk,chat|speak,dialogue|
+406|expr||stay in contact|contact,call|
+407|phr||get on|friendly,relationship|
+408|n||relations|relative,friendship|

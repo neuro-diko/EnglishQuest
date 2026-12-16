@@ -1,8 +1,11 @@
 import examVocabulary from './ielts/vocabulary.json';
 import readingVocabulary from './reading-words.json';
 import grammar from './grammar.json';import vocabulary from './words.json';import texts from './readings.json';import audio from './listening.json';import prompts from './writing.json';import route from './modules.json';
-import type {Topic,Word,Reading,Exercise,Module} from '../types';
-export const topics=grammar as Topic[];export const words=[...vocabulary,...readingVocabulary,...examVocabulary] as Word[];export const readings=texts as Reading[];export const listening=audio as Exercise[];export const writing=prompts as Exercise[];export const modules=route as Module[];
+import type {Topic,Word,Reading,Exercise,Module} from '../types';import bank from './placement.json';import type {PlacementQuestion} from '../lib/placement';
+export const topics=grammar as Topic[];/** Legacy `translation` is kept; when a word only has meanings, translation is derived from meanings[0]. */
+export function normalizeWord(w:Partial<Word>&Pick<Word,'id'|'word'>):Word{const translation=w.translation||w.meanings?.[0]?.translation||'';return {ipa:'',example:'',theme:'',...w,translation} as Word}
+export const words=([...vocabulary,...readingVocabulary,...examVocabulary] as Partial<Word>[]).map(w=>normalizeWord(w as Word));export const readings=texts as Reading[];export const listening=audio as Exercise[];export const writing=prompts as Exercise[];export const modules=route as Module[];
 export const allExercises=[...topics.flatMap(t=>t.exercises),...listening,...readings.flatMap(r=>r.questions),...writing];
 export const themes=[...new Set(words.map(w=>w.theme))];
-export const diagnostic:Exercise[]=[...topics.slice(0,14).flatMap(t=>t.exercises.filter(e=>e.type==='choice').slice(0,1)),...words.filter((_,i)=>i%70===0).slice(0,5).map((w,i)=>({id:'diagnostic-word-'+w.id,topic:'vocabulary',type:'choice' as const,prompt:`Что означает «${w.word}»?`,answer:[w.translation],options:[w.translation,...words.slice(i*5+1,i*5+3).map(x=>x.translation)].sort(),explanation:w.example})),...listening.slice(0,5)];
+/** Adaptive placement bank (A1–C1), see lib/placement.ts. */
+export const placementBank=bank as PlacementQuestion[];

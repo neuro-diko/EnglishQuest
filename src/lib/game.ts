@@ -1,8 +1,28 @@
 import type {CardState,Quest} from '../types';
 export function localDate(date=new Date()){return `${date.getFullYear()}-${String(date.getMonth()+1).padStart(2,'0')}-${String(date.getDate()).padStart(2,'0')}`}
 export function shiftDate(day:string,n:number){const d=new Date(day+'T12:00:00');d.setDate(d.getDate()+n);return localDate(d)}
-export function normalize(s:string){return s.toLowerCase().trim().replace(/[’]/g,"'").replace(/\b(can't)\b/g,'cannot').replace(/\b(won't)\b/g,'will not').replace(/\b(don't)\b/g,'do not').replace(/\b(doesn't)\b/g,'does not').replace(/\b(didn't)\b/g,'did not').replace(/\b(isn't)\b/g,'is not').replace(/\b(aren't)\b/g,'are not').replace(/\b(wasn't)\b/g,'was not').replace(/\b(weren't)\b/g,'were not').replace(/\b(haven't)\b/g,'have not').replace(/\b(hasn't)\b/g,'has not').replace(/\b(i'm)\b/g,'i am').replace(/\b(you're)\b/g,'you are').replace(/\b(we're)\b/g,'we are').replace(/\b(they're)\b/g,'they are').replace(/\b(i've)\b/g,'i have').replace(/\b(shouldn't)\b/g,'should not').replace(/[.!?,;:]/g,'').replace(/\s+/g,' ')}
-export function correct(input:string,answers:string[]){return answers.some(a=>normalize(a)===normalize(input))}
+/** Unify apostrophes/quotes, case, punctuation and spaces (no contraction expansion). */
+export function clean(s:string){return s.toLowerCase().normalize('NFC').replace(/[’‘`´ʼ′]/g,"'").replace(/[“”„«»"]/g,'').replace(/[.!?,;:…]+/g,' ').replace(/\s+'(s|d|re|ve|ll|m)\b/g,"'$1").replace(/\s+/g,' ').trim()}
+const NEG:[RegExp,string][]=[[/\bwon't\b/g,'will not'],[/\bshan't\b/g,'shall not'],[/\bcan't\b/g,'cannot'],[/\bcan not\b/g,'cannot'],[/\bain't\b/g,'am not'],[/\b(\w+)n't\b/g,'$1 not'],[/\bi'm\b/g,'i am'],[/\b(\w+)'re\b/g,'$1 are'],[/\b(\w+)'ve\b/g,'$1 have'],[/\b(\w+)'ll\b/g,'$1 will']];
+/** Canonical single form: unambiguous contractions expanded ('s → is, 'd → would for the canonical form). */
+export function normalize(s:string){let r=clean(s);for(const [re,to] of NEG)r=r.replace(re,to);return r.replace(/\b(he|she|it|that|there|here|what|who|where|how|when|why|this|everyone|nobody|somebody|someone|everything|nothing|something)'s\b/g,'$1 is').replace(/\b(\w+)'d\b/g,'$1 would').replace(/\s+/g,' ').trim()}
+const S_WORDS='he|she|it|that|there|here|what|who|where|how|when|why|this|everyone|nobody|somebody|someone|everything|nothing|something';
+/** Every reading of a string: ambiguous 's (is/has) and 'd (had/would) branch; capped to avoid blow-up. */
+export function expansions(s:string):Set<string>{let r=clean(s);for(const [re,to] of NEG)r=r.replace(re,to);let out=[r];const branch=(re:RegExp,alts:string[])=>{const next:string[]=[];for(const x of out){const m=x.match(re);if(!m){next.push(x);continue}for(const a of alts)next.push(x.replace(re,(_,w)=>w+' '+a))}out=next.slice(0,64)};for(let i=0;i<6;i++){branch(new RegExp(`\\b(${S_WORDS})'s\\b`),['is','has']);branch(/\b(\w+)'d\b/,['had','would'])}
+ // a bare contraction typed into a gap: "'s cooking", "'d left"
+ out=out.flatMap(x=>x.startsWith("'s ")?['is'+x.slice(2),'has'+x.slice(2)]:x.startsWith("'d ")?['had'+x.slice(2),'would'+x.slice(2)]:x.startsWith("'re ")?['are'+x.slice(3)]:x.startsWith("'ve ")?['have'+x.slice(3)]:x.startsWith("'ll ")?['will'+x.slice(3)]:x.startsWith("'m ")?['am'+x.slice(2)]:[x]);
+ return new Set(out.map(x=>x.replace(/\s+/g,' ').trim()))}
+const meet=(a:Set<string>,b:Set<string>)=>[...a].some(x=>b.has(x));
+/** Case/space/punctuation/apostrophe-insensitive comparison that accepts contracted and full forms. */
+export function correct(input:string,answers:string[]){if(!input.trim())return false;const given=expansions(input);return answers.some(a=>meet(expansions(a),given))}
+/** Remove the bracket hint and the gap: "He ____ (cook) dinner." → ["He", "dinner."] */
+export function gapParts(prompt:string){const p=prompt.replace(/(____)\s*\([^)]*\)/,'$1');const [before,after='']=p.split('____');return [before,after]}
+/**
+ * Gap answers are also compared as whole sentences, so "'s cooking", "he's cooking" (subject repeated)
+ * and "is cooking" all pass for "He ____ (cook) dinner".
+ */
+export function checkGap(prompt:string,input:string,answers:string[]){if(correct(input,answers))return true;if(!prompt.includes('____')||!input.trim())return false;const [before,after]=gapParts(prompt);const sentence=(x:string)=>expansions(`${before} ${x} ${after}`);const given=[sentence(input)];const prev=clean(before).split(' ').filter(Boolean);const typed=clean(input);for(let k=1;k<=Math.min(2,prev.length);k++){const tail=prev.slice(-k).join(' ');if(typed.startsWith(tail+' ')||typed.startsWith(tail+"'"))given.push(expansions(`${prev.slice(0,-k).join(' ')} ${typed} ${after}`))}return answers.some(a=>{const want=sentence(a);return given.some(g=>meet(g,want))})}
+export function checkAnswer(item:{type:string;prompt:string;answer:string[]},input:string){return item.type==='gap'?checkGap(item.prompt,input,item.answer):correct(input,item.answer)}
 export const levelThreshold=(level:number)=>Math.round(100*(level-1)**1.5);
 export function gameLevel(xp:number){let level=1;while(xp>=levelThreshold(level+1))level++;return level}
 export function sm2(prev:CardState|undefined,grade:number,today=localDate()):CardState{const p=prev??{repetitions:0,interval:0,ease:2.5,due:today,learned:false};const q=[1,3,4,5][grade];const ease=Math.max(1.3,p.ease+0.1-(5-q)*(0.08+(5-q)*0.02));const repetitions=q<3?0:p.repetitions+1;const interval=q<3?1:repetitions===1?1:repetitions===2?6:Math.round(p.interval*ease);return {repetitions,interval,ease,due:shiftDate(today,interval),learned:repetitions>=3}}

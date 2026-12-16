@@ -247,5 +247,54 @@
       "dialogue-11"
     ],
     "writing": "wr15"
+  },
+  {
+    "id": "m16",
+    "title": "Что было бы, если…",
+    "level": "B2",
+    "topics": [
+      "past-perfect",
+      "third-mixed-conditionals"
+    ],
+    "theme": "Истории",
+    "reading": "r9",
+    "listening": [
+      "l18-0",
+      "l18-1"
+    ],
+    "writing": "wr11"
+  },
+  {
+    "id": "m17",
+    "title": "Планы и сожаления",
+    "level": "B2",
+    "topics": [
+      "future-perfect-continuous",
+      "wish"
+    ],
+    "theme": "Чувства",
+    "reading": "r5",
+    "listening": [
+      "dialogue-10",
+      "dialogue-11"
+    ],
+    "writing": "wr13"
+  },
+  {
+    "id": "m18",
+    "title": "Академический стиль",
+    "level": "B2",
+    "topics": [
+      "passive-advanced",
+      "modals-deduction",
+      "inversion"
+    ],
+    "theme": "Наука",
+    "reading": "r10",
+    "listening": [
+      "l14-0",
+      "l14-1"
+    ],
+    "writing": "wr12"
   }
 ]

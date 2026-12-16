@@ -1,0 +1,1822 @@
+[
+ {
+  "id": "pl-a1-01",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "to-be",
+  "type": "choice",
+  "prompt": "My sister ____ a doctor.",
+  "options": [
+   "are",
+   "am",
+   "be",
+   "is"
+  ],
+  "answer": [
+   "is"
+  ],
+  "explanation": "С подлежащим в 3-м лице ед. числа (my sister = she) глагол to be имеет форму is."
+ },
+ {
+  "id": "pl-a1-02",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "to-be",
+  "type": "choice",
+  "prompt": "____ you from Kazakhstan?",
+  "options": [
+   "Are",
+   "Is",
+   "Am",
+   "Do"
+  ],
+  "answer": [
+   "Are"
+  ],
+  "explanation": "В вопросе с to be глагол ставится перед подлежащим; с you используется are. Do здесь не нужен — в предложении нет смыслового глагола."
+ },
+ {
+  "id": "pl-a1-03",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "pronouns",
+  "type": "choice",
+  "prompt": "This is Tom. ____ is my brother.",
+  "options": [
+   "It",
+   "He",
+   "Him",
+   "His"
+  ],
+  "answer": [
+   "He"
+  ],
+  "explanation": "В роли подлежащего о мужчине используется личное местоимение he; him — объектная форма, his — притяжательная."
+ },
+ {
+  "id": "pl-a1-04",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "pronouns",
+  "type": "choice",
+  "prompt": "We live in a big house. ____ house is near the park.",
+  "options": [
+   "We",
+   "Ours",
+   "Our",
+   "Us"
+  ],
+  "answer": [
+   "Our"
+  ],
+  "explanation": "Перед существительным (house) нужно притяжательное местоимение our; ours употребляется без существительного."
+ },
+ {
+  "id": "pl-a1-05",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "there-is",
+  "type": "choice",
+  "prompt": "____ a cat in the garden.",
+  "options": [
+   "There are",
+   "It is",
+   "Is there",
+   "There is"
+  ],
+  "answer": [
+   "There is"
+  ],
+  "explanation": "Чтобы сказать, что что-то где-то находится, используем there is; a cat — единственное число, поэтому is, а не are."
+ },
+ {
+  "id": "pl-a1-06",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "present",
+  "type": "choice",
+  "prompt": "She ____ coffee every morning.",
+  "options": [
+   "drinks",
+   "drink",
+   "is drink",
+   "drinking"
+  ],
+  "answer": [
+   "drinks"
+  ],
+  "explanation": "Every morning — регулярное действие, Present Simple; с she к глаголу добавляется окончание -s."
+ },
+ {
+  "id": "pl-a1-07",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "present",
+  "type": "choice",
+  "prompt": "I ____ like football.",
+  "options": [
+   "am not",
+   "don't",
+   "doesn't",
+   "not"
+  ],
+  "answer": [
+   "don't"
+  ],
+  "explanation": "Отрицание в Present Simple с I образуется через do not (don't); doesn't — только для he/she/it."
+ },
+ {
+  "id": "pl-a1-08",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "present",
+  "type": "choice",
+  "prompt": "____ your brother work in a bank?",
+  "options": [
+   "Is",
+   "Are",
+   "Does",
+   "Do"
+  ],
+  "answer": [
+   "Does"
+  ],
+  "explanation": "Your brother = he, а смысловой глагол work стоит в базовой форме, поэтому вопрос строится с does."
+ },
+ {
+  "id": "pl-a1-09",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "can",
+  "type": "choice",
+  "prompt": "My grandfather is 80, but he ____ swim very well.",
+  "options": [
+   "cans",
+   "can to",
+   "is can",
+   "can"
+  ],
+  "answer": [
+   "can"
+  ],
+  "explanation": "Can не меняется по лицам (без -s) и употребляется с глаголом без to."
+ },
+ {
+  "id": "pl-a1-10",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "articles",
+  "type": "choice",
+  "prompt": "She is ____ engineer.",
+  "options": [
+   "an",
+   "a",
+   "some",
+   "any"
+  ],
+  "answer": [
+   "an"
+  ],
+  "explanation": "Профессия в ед. числе требует неопределённого артикля; engineer начинается с гласного звука, поэтому an."
+ },
+ {
+  "id": "pl-a1-11",
+  "level": "A1",
+  "skill": "grammar",
+  "topic": "present",
+  "type": "choice",
+  "prompt": "Look! The children ____ in the park.",
+  "options": [
+   "is playing",
+   "are playing",
+   "play",
+   "plays"
+  ],
+  "answer": [
+   "are playing"
+  ],
+  "explanation": "Look! показывает, что действие происходит прямо сейчас — Present Continuous; children — мн. число, поэтому are."
+ },
+ {
+  "id": "pl-a1-12",
+  "level": "A1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: I usually ____ breakfast at 8 o'clock.",
+  "options": [
+   "make",
+   "take",
+   "have",
+   "do"
+  ],
+  "answer": [
+   "have"
+  ],
+  "explanation": "Устойчивое сочетание — have breakfast (завтракать). Make breakfast значит «готовить завтрак», а не «завтракать»."
+ },
+ {
+  "id": "pl-a1-13",
+  "level": "A1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The opposite of \"cheap\" is ____.",
+  "options": [
+   "small",
+   "old",
+   "poor",
+   "expensive"
+  ],
+  "answer": [
+   "expensive"
+  ],
+  "explanation": "Cheap — «дешёвый», его антоним — expensive («дорогой»)."
+ },
+ {
+  "id": "pl-a1-14",
+  "level": "A1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: My mother's brother is my ____.",
+  "options": [
+   "uncle",
+   "aunt",
+   "cousin",
+   "nephew"
+  ],
+  "answer": [
+   "uncle"
+  ],
+  "explanation": "Брат мамы — дядя, uncle. Aunt — тётя, cousin — двоюродный брат/сестра, nephew — племянник."
+ },
+ {
+  "id": "pl-a1-15",
+  "level": "A1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: We go to school ____ bus.",
+  "options": [
+   "with",
+   "by",
+   "on",
+   "in"
+  ],
+  "answer": [
+   "by"
+  ],
+  "explanation": "Способ передвижения без артикля выражается предлогом by: by bus, by car, by train."
+ },
+ {
+  "id": "pl-a1-16",
+  "level": "A1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The day after Monday is ____.",
+  "options": [
+   "Sunday",
+   "Wednesday",
+   "Tuesday",
+   "Thursday"
+  ],
+  "answer": [
+   "Tuesday"
+  ],
+  "explanation": "После понедельника (Monday) идёт вторник — Tuesday. Не путай с Thursday (четверг)."
+ },
+ {
+  "id": "pl-a1-17",
+  "level": "A1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что хочет говорящий?",
+  "audio": "I'm hungry. Let's have lunch.",
+  "options": [
+   "Поспать",
+   "Выпить воды",
+   "Пойти погулять",
+   "Пообедать"
+  ],
+  "answer": [
+   "Пообедать"
+  ],
+  "explanation": "I'm hungry — «я голоден», let's have lunch — «давай пообедаем»."
+ },
+ {
+  "id": "pl-a1-18",
+  "level": "A1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Сколько лет Анне?",
+  "audio": "My name is Anna. I'm twenty-five, and I'm a teacher.",
+  "options": [
+   "25",
+   "20",
+   "35",
+   "52"
+  ],
+  "answer": [
+   "25"
+  ],
+  "explanation": "Twenty-five = 25. Не путай twenty (20) и fifty-two (52)."
+ },
+ {
+  "id": "pl-a1-19",
+  "level": "A1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Во сколько закрывается магазин?",
+  "audio": "The shop opens at nine and closes at six.",
+  "options": [
+   "В 5 часов",
+   "В 6 часов",
+   "В 9 часов",
+   "В 7 часов"
+  ],
+  "answer": [
+   "В 6 часов"
+  ],
+  "explanation": "Closes at six — «закрывается в шесть»; в девять (nine) магазин открывается."
+ },
+ {
+  "id": "pl-a1-20",
+  "level": "A1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Какой перевод верный?",
+  "audio": "I've got two brothers, but I haven't got a sister.",
+  "options": [
+   "У меня два брата и сестра.",
+   "У меня нет братьев, но есть сестра.",
+   "У меня два брата, но нет сестры.",
+   "У меня есть брат и две сестры."
+  ],
+  "answer": [
+   "У меня два брата, но нет сестры."
+  ],
+  "explanation": "I've got two brothers — «у меня два брата», I haven't got a sister — «у меня нет сестры»."
+ },
+ {
+  "id": "pl-a2-01",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "past",
+  "type": "choice",
+  "prompt": "We ____ to Paris last summer.",
+  "options": [
+   "have gone",
+   "were go",
+   "went",
+   "go"
+  ],
+  "answer": [
+   "went"
+  ],
+  "explanation": "Last summer — законченный период в прошлом, нужен Past Simple; go — неправильный глагол, его 2-я форма went."
+ },
+ {
+  "id": "pl-a2-02",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "past",
+  "type": "choice",
+  "prompt": "She ____ the film yesterday because she was busy.",
+  "options": [
+   "doesn't watch",
+   "didn't watched",
+   "not watched",
+   "didn't watch"
+  ],
+  "answer": [
+   "didn't watch"
+  ],
+  "explanation": "Yesterday — Past Simple; в отрицании после didn't глагол стоит в начальной форме (watch, а не watched)."
+ },
+ {
+  "id": "pl-a2-03",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "past-continuous",
+  "type": "choice",
+  "prompt": "While I ____ a shower, the phone rang.",
+  "options": [
+   "was having",
+   "had",
+   "have",
+   "am having"
+  ],
+  "answer": [
+   "was having"
+  ],
+  "explanation": "While указывает на длительный процесс в прошлом, который прервало короткое действие (rang) — Past Continuous."
+ },
+ {
+  "id": "pl-a2-04",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "comparatives",
+  "type": "choice",
+  "prompt": "My new phone is ____ than my old one.",
+  "options": [
+   "the cheaper",
+   "cheaper",
+   "more cheap",
+   "cheapest"
+  ],
+  "answer": [
+   "cheaper"
+  ],
+  "explanation": "После прилагательного стоит than — нужна сравнительная степень; односложное cheap получает -er: cheaper."
+ },
+ {
+  "id": "pl-a2-05",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "comparatives",
+  "type": "choice",
+  "prompt": "It's ____ restaurant in our town.",
+  "options": [
+   "best",
+   "the most good",
+   "the best",
+   "the better"
+  ],
+  "answer": [
+   "the best"
+  ],
+  "explanation": "In our town — сравнение со всеми, нужна превосходная степень; good — неправильное: the best."
+ },
+ {
+  "id": "pl-a2-06",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "future",
+  "type": "choice",
+  "prompt": "We are going ____ our grandparents next weekend.",
+  "options": [
+   "visit",
+   "visiting",
+   "visited",
+   "to visit"
+  ],
+  "answer": [
+   "to visit"
+  ],
+  "explanation": "Конструкция be going to + глагол выражает план на будущее; после going нужна частица to."
+ },
+ {
+  "id": "pl-a2-07",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "quantity",
+  "type": "choice",
+  "prompt": "How ____ money do you need?",
+  "options": [
+   "much",
+   "many",
+   "lot",
+   "few"
+  ],
+  "answer": [
+   "much"
+  ],
+  "explanation": "Money — неисчисляемое существительное, поэтому how much; many — только с исчисляемыми."
+ },
+ {
+  "id": "pl-a2-08",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "quantity",
+  "type": "choice",
+  "prompt": "There aren't ____ eggs in the fridge.",
+  "options": [
+   "a",
+   "any",
+   "some",
+   "much"
+  ],
+  "answer": [
+   "any"
+  ],
+  "explanation": "В отрицательных предложениях с исчисляемыми во мн. числе используется any; much — для неисчисляемых."
+ },
+ {
+  "id": "pl-a2-09",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "modals",
+  "type": "choice",
+  "prompt": "You ____ wear a seatbelt in the car. It's the law.",
+  "options": [
+   "don't have to",
+   "can't",
+   "must",
+   "mustn't"
+  ],
+  "answer": [
+   "must"
+  ],
+  "explanation": "It's the law — это обязанность, поэтому must. Mustn't и can't — запрет, don't have to — отсутствие необходимости."
+ },
+ {
+  "id": "pl-a2-10",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "perfect",
+  "type": "choice",
+  "prompt": "I've never ____ sushi.",
+  "options": [
+   "ate",
+   "eat",
+   "eating",
+   "eaten"
+  ],
+  "answer": [
+   "eaten"
+  ],
+  "explanation": "Have never + третья форма глагола (Present Perfect); eat — неправильный: eat — ate — eaten."
+ },
+ {
+  "id": "pl-a2-11",
+  "level": "A2",
+  "skill": "grammar",
+  "topic": "articles",
+  "type": "choice",
+  "prompt": "____ sun rises in the east.",
+  "options": [
+   "The",
+   "A",
+   "An",
+   "—"
+  ],
+  "answer": [
+   "The"
+  ],
+  "explanation": "Sun — единственный в своём роде объект, с ним используется определённый артикль the."
+ },
+ {
+  "id": "pl-a2-12",
+  "level": "A2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: Can you ____ me a favour?",
+  "options": [
+   "take",
+   "do",
+   "make",
+   "give"
+  ],
+  "answer": [
+   "do"
+  ],
+  "explanation": "Устойчивое сочетание — do someone a favour («сделать одолжение»). Make a favour — типичная калька с русского."
+ },
+ {
+  "id": "pl-a2-13",
+  "level": "A2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: I'm very ____ in history; I read a lot about it.",
+  "options": [
+   "bored",
+   "boring",
+   "interested",
+   "interesting"
+  ],
+  "answer": [
+   "interested"
+  ],
+  "explanation": "Прилагательные на -ed описывают чувства человека (I'm interested in), на -ing — свойство предмета. Read a lot показывает интерес, а не скуку."
+ },
+ {
+  "id": "pl-a2-14",
+  "level": "A2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: Don't forget to ____ the lights when you leave.",
+  "options": [
+   "turn on",
+   "take off",
+   "put on",
+   "turn off"
+  ],
+  "answer": [
+   "turn off"
+  ],
+  "explanation": "Уходя, свет выключают — turn off. Take off и put on относятся к одежде."
+ },
+ {
+  "id": "pl-a2-15",
+  "level": "A2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: I ____ the bus and had to wait 20 minutes for the next one.",
+  "options": [
+   "missed",
+   "lost",
+   "passed",
+   "left"
+  ],
+  "answer": [
+   "missed"
+  ],
+  "explanation": "Опоздать на транспорт — miss the bus. Lose — «потерять» вещь."
+ },
+ {
+  "id": "pl-a2-16",
+  "level": "A2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: My flat is on the fifth ____.",
+  "options": [
+   "flat",
+   "floor",
+   "ground",
+   "room"
+  ],
+  "answer": [
+   "floor"
+  ],
+  "explanation": "Этаж — floor: on the fifth floor. Ground — земля (ground floor — первый этаж в BrE)."
+ },
+ {
+  "id": "pl-a2-17",
+  "level": "A2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Почему говорящий не придёт?",
+  "audio": "Sorry, I can't come to the party on Saturday. I have to work.",
+  "options": [
+   "Он не любит вечеринки",
+   "Он уезжает в субботу",
+   "Ему нужно работать",
+   "Он заболел"
+  ],
+  "answer": [
+   "Ему нужно работать"
+  ],
+  "explanation": "I have to work — «мне нужно работать», это и есть причина отказа."
+ },
+ {
+  "id": "pl-a2-18",
+  "level": "A2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. С какой платформы отправляется поезд?",
+  "audio": "The train to Manchester leaves from platform four at ten fifteen.",
+  "options": [
+   "С пятой",
+   "С четырнадцатой",
+   "С десятой",
+   "С четвёртой"
+  ],
+  "answer": [
+   "С четвёртой"
+  ],
+  "explanation": "Platform four — четвёртая платформа; ten fifteen — это время отправления (10:15)."
+ },
+ {
+  "id": "pl-a2-19",
+  "level": "A2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что имеет в виду говорящий?",
+  "audio": "Excuse me, could you tell me the way to the station, please?",
+  "options": [
+   "Спрашивает дорогу до вокзала",
+   "Покупает билет на поезд",
+   "Спрашивает, который час",
+   "Спрашивает, когда отходит поезд"
+  ],
+  "answer": [
+   "Спрашивает дорогу до вокзала"
+  ],
+  "explanation": "Could you tell me the way to… — вежливая просьба объяснить дорогу."
+ },
+ {
+  "id": "pl-a2-20",
+  "level": "A2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Какой перевод верный?",
+  "audio": "We went to the beach yesterday, but it was too cold to swim.",
+  "options": [
+   "Вчера мы не пошли на пляж, потому что было холодно.",
+   "Вчера мы ходили на пляж, но было слишком холодно, чтобы купаться.",
+   "Вчера мы ходили на пляж, и было достаточно тепло, чтобы купаться.",
+   "Завтра мы пойдём на пляж, если не будет холодно."
+  ],
+  "answer": [
+   "Вчера мы ходили на пляж, но было слишком холодно, чтобы купаться."
+  ],
+  "explanation": "We went… yesterday — «вчера ходили»; too cold to swim — «слишком холодно, чтобы купаться»."
+ },
+ {
+  "id": "pl-b1-01",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "perfect-past",
+  "type": "choice",
+  "prompt": "I ____ here since 2019.",
+  "options": [
+   "live",
+   "lived",
+   "am living",
+   "have lived"
+  ],
+  "answer": [
+   "have lived"
+  ],
+  "explanation": "Since 2019 — действие началось в прошлом и продолжается сейчас, нужен Present Perfect. Present Simple здесь — калька с русского «я живу здесь с 2019»."
+ },
+ {
+  "id": "pl-b1-02",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "perfect-past",
+  "type": "choice",
+  "prompt": "When ____ your driving test?",
+  "options": [
+   "did you pass",
+   "have you passed",
+   "do you pass",
+   "had you passed"
+  ],
+  "answer": [
+   "did you pass"
+  ],
+  "explanation": "Вопрос с when спрашивает о конкретном моменте в прошлом — нужен Past Simple; с when Present Perfect не употребляется."
+ },
+ {
+  "id": "pl-b1-03",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "used-to",
+  "type": "choice",
+  "prompt": "When I was a child, I ____ climb trees in our garden.",
+  "options": [
+   "am used to",
+   "used to",
+   "use to",
+   "was used to"
+  ],
+  "answer": [
+   "used to"
+  ],
+  "explanation": "Привычка в прошлом, которой больше нет, — used to + глагол. Be used to + -ing значит «привыкнуть к чему-то»."
+ },
+ {
+  "id": "pl-b1-04",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "first-conditional",
+  "type": "choice",
+  "prompt": "If it ____ tomorrow, we'll stay at home.",
+  "options": [
+   "rained",
+   "would rain",
+   "rains",
+   "will rain"
+  ],
+  "answer": [
+   "rains"
+  ],
+  "explanation": "Реальное условие в будущем (First Conditional): в части с if — Present Simple, will — только в главной части."
+ },
+ {
+  "id": "pl-b1-05",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "second-conditional",
+  "type": "choice",
+  "prompt": "If I ____ more money, I would buy a new car.",
+  "options": [
+   "have",
+   "would have",
+   "will have",
+   "had"
+  ],
+  "answer": [
+   "had"
+  ],
+  "explanation": "Would buy в главной части показывает нереальное условие (Second Conditional): после if — Past Simple."
+ },
+ {
+  "id": "pl-b1-06",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "passive",
+  "type": "choice",
+  "prompt": "This bridge ____ in 1890.",
+  "options": [
+   "was built",
+   "built",
+   "is building",
+   "was building"
+  ],
+  "answer": [
+   "was built"
+  ],
+  "explanation": "Мост не строил сам себя — нужен пассив; in 1890 указывает на прошлое: was + V3."
+ },
+ {
+  "id": "pl-b1-07",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "relative",
+  "type": "choice",
+  "prompt": "That's the woman ____ son plays for Barcelona.",
+  "options": [
+   "whom",
+   "whose",
+   "who",
+   "which"
+  ],
+  "answer": [
+   "whose"
+  ],
+  "explanation": "Whose выражает принадлежность («чей сын»); после пропуска сразу стоит существительное son."
+ },
+ {
+  "id": "pl-b1-08",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "gerund",
+  "type": "choice",
+  "prompt": "I'm thinking about ____ for a new job.",
+  "options": [
+   "look",
+   "to looking",
+   "looking",
+   "to look"
+  ],
+  "answer": [
+   "looking"
+  ],
+  "explanation": "После предлога (about) глагол всегда употребляется в форме -ing."
+ },
+ {
+  "id": "pl-b1-09",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "gerund",
+  "type": "choice",
+  "prompt": "She decided ____ abroad.",
+  "options": [
+   "studying",
+   "study",
+   "to studying",
+   "to study"
+  ],
+  "answer": [
+   "to study"
+  ],
+  "explanation": "Глагол decide требует после себя инфинитив с to: decide to do something."
+ },
+ {
+  "id": "pl-b1-10",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "reported",
+  "type": "choice",
+  "prompt": "She asked me where ____.",
+  "options": [
+   "I lived",
+   "did I live",
+   "do I live",
+   "I did live"
+  ],
+  "answer": [
+   "I lived"
+  ],
+  "explanation": "В косвенном вопросе прямой порядок слов (подлежащее + глагол) без вспомогательного did; asked в прошедшем — время сдвигается в Past."
+ },
+ {
+  "id": "pl-b1-11",
+  "level": "B1",
+  "skill": "grammar",
+  "topic": "modals",
+  "type": "choice",
+  "prompt": "You ____ take an umbrella. It's not going to rain.",
+  "options": [
+   "can't",
+   "don't have to",
+   "mustn't",
+   "have to"
+  ],
+  "answer": [
+   "don't have to"
+  ],
+  "explanation": "Don't have to — «нет необходимости». Mustn't означает запрет, что не подходит по смыслу."
+ },
+ {
+  "id": "pl-b1-12",
+  "level": "B1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: Could you ____ an eye on my bag while I go to the toilet?",
+  "options": [
+   "take",
+   "hold",
+   "keep",
+   "put"
+  ],
+  "answer": [
+   "keep"
+  ],
+  "explanation": "Устойчивое выражение keep an eye on something — «присмотреть за чем-то»."
+ },
+ {
+  "id": "pl-b1-13",
+  "level": "B1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: She ____ a lot of mistakes in her essay.",
+  "options": [
+   "did",
+   "took",
+   "had",
+   "made"
+  ],
+  "answer": [
+   "made"
+  ],
+  "explanation": "Ошибки «делают» с глаголом make: make a mistake. Do a mistake — типичная ошибка русскоговорящих."
+ },
+ {
+  "id": "pl-b1-14",
+  "level": "B1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The meeting has been ____ until next week because the manager is ill.",
+  "options": [
+   "put off",
+   "put out",
+   "called off",
+   "put on"
+  ],
+  "answer": [
+   "put off"
+  ],
+  "explanation": "Put off — «отложить»; until next week указывает на перенос. Called off значит «отменить» и не сочетается с until."
+ },
+ {
+  "id": "pl-b1-15",
+  "level": "B1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: I can't ____ to go on holiday this year; it's too expensive.",
+  "options": [
+   "cost",
+   "afford",
+   "spend",
+   "pay"
+  ],
+  "answer": [
+   "afford"
+  ],
+  "explanation": "Can't afford to do something — «не могу себе позволить» (по деньгам). Spend, pay, cost не сочетаются с to go в этом значении."
+ },
+ {
+  "id": "pl-b1-16",
+  "level": "B1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: Prices have ____ by 10% this year.",
+  "options": [
+   "grown up",
+   "arisen",
+   "risen",
+   "raised"
+  ],
+  "answer": [
+   "risen"
+  ],
+  "explanation": "Rise (rose, risen) — непереходный глагол «расти, подниматься»; raise требует дополнения (raise prices). Grow up — «взрослеть»."
+ },
+ {
+  "id": "pl-b1-17",
+  "level": "B1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что имеет в виду говорящий?",
+  "audio": "I'd love to come, but I've got an exam on Monday, so I'd better stay in and revise.",
+  "options": [
+   "Он придёт после экзамена",
+   "Он уже сдал экзамен и хочет отдохнуть",
+   "Он придёт, но ненадолго",
+   "Он не придёт, потому что ему нужно готовиться к экзамену"
+  ],
+  "answer": [
+   "Он не придёт, потому что ему нужно готовиться к экзамену"
+  ],
+  "explanation": "I'd love to come, but… — вежливый отказ; I'd better stay in and revise — «лучше останусь дома и повторю материал»."
+ },
+ {
+  "id": "pl-b1-18",
+  "level": "B1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Во сколько примерно приземлится самолёт?",
+  "audio": "The flight has been delayed by two hours due to bad weather, so we won't land until about eleven.",
+  "options": [
+   "Около одиннадцати",
+   "Около девяти",
+   "Около двух",
+   "Около часа ночи"
+  ],
+  "answer": [
+   "Около одиннадцати"
+  ],
+  "explanation": "We won't land until about eleven — «приземлимся не раньше одиннадцати». Two hours — это длительность задержки."
+ },
+ {
+  "id": "pl-b1-19",
+  "level": "B1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что советует говорящий?",
+  "audio": "If I were you, I'd take the job. The salary isn't great, but you'll learn a lot.",
+  "options": [
+   "Сначала пройти обучение",
+   "Согласиться на эту работу",
+   "Отказаться из-за низкой зарплаты",
+   "Поискать работу с зарплатой побольше"
+  ],
+  "answer": [
+   "Согласиться на эту работу"
+  ],
+  "explanation": "If I were you, I'd take the job — совет согласиться; низкая зарплата упомянута, но опыт важнее."
+ },
+ {
+  "id": "pl-b1-20",
+  "level": "B1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Какой перевод верный?",
+  "audio": "I've been waiting for you for half an hour!",
+  "options": [
+   "Я буду ждать тебя полчаса!",
+   "Я жду тебя уже час!",
+   "Я жду тебя уже полчаса!",
+   "Я ждал тебя вчера полчаса!"
+  ],
+  "answer": [
+   "Я жду тебя уже полчаса!"
+  ],
+  "explanation": "Present Perfect Continuous с for показывает действие, которое началось в прошлом и длится до сих пор: «жду уже полчаса»."
+ },
+ {
+  "id": "pl-b2-01",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "past-perfect",
+  "type": "choice",
+  "prompt": "By the time we arrived, the film ____.",
+  "options": [
+   "starts",
+   "would start",
+   "had started",
+   "has started"
+  ],
+  "answer": [
+   "had started"
+  ],
+  "explanation": "By the time + прошедшее время: фильм начался раньше другого прошлого действия (arrived), поэтому Past Perfect."
+ },
+ {
+  "id": "pl-b2-02",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "future-perfect-continuous",
+  "type": "choice",
+  "prompt": "By next June, I ____ here for ten years.",
+  "options": [
+   "will be working",
+   "have been working",
+   "will work",
+   "will have been working"
+  ],
+  "answer": [
+   "will have been working"
+  ],
+  "explanation": "By next June + for ten years — длительность действия к моменту в будущем: Future Perfect Continuous."
+ },
+ {
+  "id": "pl-b2-03",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "third-mixed-conditionals",
+  "type": "choice",
+  "prompt": "If you ____ me, I would have helped you.",
+  "options": [
+   "had told",
+   "told",
+   "would tell",
+   "have told"
+  ],
+  "answer": [
+   "had told"
+  ],
+  "explanation": "Would have helped — нереальное условие в прошлом (Third Conditional), поэтому после if — Past Perfect."
+ },
+ {
+  "id": "pl-b2-04",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "third-mixed-conditionals",
+  "type": "choice",
+  "prompt": "If I had studied medicine, I ____ a doctor now.",
+  "options": [
+   "had been",
+   "would be",
+   "would have been",
+   "will be"
+  ],
+  "answer": [
+   "would be"
+  ],
+  "explanation": "Смешанное условное: условие в прошлом (had studied), результат в настоящем (now) — would + глагол."
+ },
+ {
+  "id": "pl-b2-05",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "passive-advanced",
+  "type": "choice",
+  "prompt": "The thief is believed ____ the country last night.",
+  "options": [
+   "leaving",
+   "having left",
+   "to have left",
+   "to leave"
+  ],
+  "answer": [
+   "to have left"
+  ],
+  "explanation": "Is believed + перфектный инфинитив, так как действие (уехал) произошло раньше, чем «считается»: last night."
+ },
+ {
+  "id": "pl-b2-06",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "passive-advanced",
+  "type": "choice",
+  "prompt": "I'm going to ____ my car repaired tomorrow.",
+  "options": [
+   "make",
+   "let",
+   "do",
+   "have"
+  ],
+  "answer": [
+   "have"
+  ],
+  "explanation": "Каузатив have something done — «отдать что-то сделать кому-то»; make и let требуют инфинитива, а не V3."
+ },
+ {
+  "id": "pl-b2-07",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "wish",
+  "type": "choice",
+  "prompt": "I wish I ____ more time to see you yesterday.",
+  "options": [
+   "had had",
+   "had",
+   "would have",
+   "have had"
+  ],
+  "answer": [
+   "had had"
+  ],
+  "explanation": "Сожаление о прошлом (yesterday) после wish выражается Past Perfect: had had."
+ },
+ {
+  "id": "pl-b2-08",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "wish",
+  "type": "choice",
+  "prompt": "I wish you ____ making that noise — it's driving me crazy!",
+  "options": [
+   "had stopped",
+   "would stop",
+   "stop",
+   "will stop"
+  ],
+  "answer": [
+   "would stop"
+  ],
+  "explanation": "Wish + would выражает раздражение чужим поведением и желание, чтобы человек его изменил."
+ },
+ {
+  "id": "pl-b2-09",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "modals-deduction",
+  "type": "choice",
+  "prompt": "He ____ be at home — I saw him at the gym five minutes ago.",
+  "options": [
+   "must",
+   "shouldn't",
+   "can't",
+   "mustn't"
+  ],
+  "answer": [
+   "can't"
+  ],
+  "explanation": "Уверенность, что что-то невозможно, выражается can't; mustn't — это запрет, а не вывод."
+ },
+ {
+  "id": "pl-b2-10",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "modals-deduction",
+  "type": "choice",
+  "prompt": "The ground is wet. It ____ during the night.",
+  "options": [
+   "must rain",
+   "can't have rained",
+   "should rain",
+   "must have rained"
+  ],
+  "answer": [
+   "must have rained"
+  ],
+  "explanation": "Уверенный вывод о прошлом (during the night) на основе факта (мокрая земля): must have + V3."
+ },
+ {
+  "id": "pl-b2-11",
+  "level": "B2",
+  "skill": "grammar",
+  "topic": "reported",
+  "type": "choice",
+  "prompt": "She suggested ____ a taxi.",
+  "options": [
+   "taking",
+   "to take",
+   "us to take",
+   "take"
+  ],
+  "answer": [
+   "taking"
+  ],
+  "explanation": "После suggest используется -ing (или that-clause); suggest to do и suggest somebody to do — ошибки."
+ },
+ {
+  "id": "pl-b2-12",
+  "level": "B2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The company had to ____ 200 workers because of falling sales.",
+  "options": [
+   "set off",
+   "lay off",
+   "lay down",
+   "lay out"
+  ],
+  "answer": [
+   "lay off"
+  ],
+  "explanation": "Lay off — «сократить, уволить» (из-за нехватки работы/денег). Lay out — «выложить, спланировать», set off — «отправиться»."
+ },
+ {
+  "id": "pl-b2-13",
+  "level": "B2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: There's a ____ chance of rain this afternoon, so take an umbrella just in case.",
+  "options": [
+   "light",
+   "weak",
+   "slight",
+   "thin"
+  ],
+  "answer": [
+   "slight"
+  ],
+  "explanation": "Коллокация a slight chance — «небольшая вероятность»; just in case подтверждает, что дождь маловероятен."
+ },
+ {
+  "id": "pl-b2-14",
+  "level": "B2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: He ____ his promise and never called back.",
+  "options": [
+   "missed",
+   "lost",
+   "cut",
+   "broke"
+  ],
+  "answer": [
+   "broke"
+  ],
+  "explanation": "Нарушить обещание — break a promise; противоположное — keep a promise."
+ },
+ {
+  "id": "pl-b2-15",
+  "level": "B2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The new law will come into ____ next month.",
+  "options": [
+   "effect",
+   "affect",
+   "action",
+   "place"
+  ],
+  "answer": [
+   "effect"
+  ],
+  "explanation": "Come into effect — «вступить в силу». Affect — глагол «влиять», а не существительное."
+ },
+ {
+  "id": "pl-b2-16",
+  "level": "B2",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: Despite the bad reviews, the film was a huge box-office ____.",
+  "options": [
+   "achievement",
+   "success",
+   "win",
+   "victory"
+  ],
+  "answer": [
+   "success"
+  ],
+  "explanation": "Устойчивое сочетание — a box-office success («кассовый успех»). Win и victory относятся к соревнованиям."
+ },
+ {
+  "id": "pl-b2-17",
+  "level": "B2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что говорящий думает об отеле?",
+  "audio": "Honestly, the hotel looked nothing like the photos on the website. Still, the staff were lovely, and the location couldn't have been better.",
+  "options": [
+   "Персонал хороший, но расположение неудобное",
+   "Ему ничего не понравилось",
+   "Отель хуже, чем на фото, но персонал и расположение отличные",
+   "Отель полностью соответствовал фотографиям"
+  ],
+  "answer": [
+   "Отель хуже, чем на фото, но персонал и расположение отличные"
+  ],
+  "explanation": "Looked nothing like the photos — «совсем не похож на фото», но still… the staff were lovely, the location couldn't have been better — «лучше и быть не могло»."
+ },
+ {
+  "id": "pl-b2-18",
+  "level": "B2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что произошло?",
+  "audio": "I was going to call you last night, but by the time I got home from work, it was nearly midnight.",
+  "options": [
+   "Говорящий позвонил около полуночи",
+   "Говорящий звонил, но не дозвонился",
+   "Говорящий забыл позвонить",
+   "Говорящий не позвонил, потому что пришёл домой очень поздно"
+  ],
+  "answer": [
+   "Говорящий не позвонил, потому что пришёл домой очень поздно"
+  ],
+  "explanation": "Was going to call — «собирался позвонить» (но не сделал); причина — пришёл домой почти в полночь."
+ },
+ {
+  "id": "pl-b2-19",
+  "level": "B2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что имеет в виду говорящий?",
+  "audio": "You needn't have brought any food — we've got plenty. But thanks, it's a lovely thought.",
+  "options": [
+   "Еду можно было не приносить, но ему приятно",
+   "Гостю нужно было принести больше еды",
+   "Гость забыл принести еду",
+   "Приносить еду было запрещено"
+  ],
+  "answer": [
+   "Еду можно было не приносить, но ему приятно"
+  ],
+  "explanation": "Needn't have + V3 — действие совершено, но в нём не было необходимости; it's a lovely thought — благодарность за внимание."
+ },
+ {
+  "id": "pl-b2-20",
+  "level": "B2",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Какой вывод можно сделать?",
+  "audio": "If the tickets hadn't sold out so quickly, we'd be at the concert right now instead of sitting at home.",
+  "options": [
+   "Они сидят дома и ждут начала концерта",
+   "Билеты быстро раскупили, поэтому они сейчас дома, а не на концерте",
+   "Сейчас они на концерте",
+   "Они не пошли на концерт, потому что не захотели"
+  ],
+  "answer": [
+   "Билеты быстро раскупили, поэтому они сейчас дома, а не на концерте"
+  ],
+  "explanation": "Смешанное условное: билеты распроданы (прошлое) — поэтому сейчас они дома (настоящее)."
+ },
+ {
+  "id": "pl-c1-01",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "inversion",
+  "type": "choice",
+  "prompt": "Not only ____ late, but he also forgot the documents.",
+  "options": [
+   "he arrived",
+   "arrived he",
+   "he did arrive",
+   "did he arrive"
+  ],
+  "answer": [
+   "did he arrive"
+  ],
+  "explanation": "После отрицательного наречия в начале (Not only) нужна инверсия со вспомогательным глаголом: did he arrive."
+ },
+ {
+  "id": "pl-c1-02",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "inversion",
+  "type": "choice",
+  "prompt": "Hardly ____ sat down when the phone rang.",
+  "options": [
+   "had I",
+   "I had",
+   "did I",
+   "have I"
+  ],
+  "answer": [
+   "had I"
+  ],
+  "explanation": "Hardly… when требует инверсии и Past Perfect: Hardly had I sat down when… («едва я сел, как…»)."
+ },
+ {
+  "id": "pl-c1-03",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "inversion",
+  "type": "choice",
+  "prompt": "____ you need any further information, please do not hesitate to contact us.",
+  "options": [
+   "Did",
+   "Should",
+   "Would",
+   "Had"
+  ],
+  "answer": [
+   "Should"
+  ],
+  "explanation": "Should + подлежащее в начале — инверсия вместо if (формальный стиль): Should you need = If you need."
+ },
+ {
+  "id": "pl-c1-04",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "cleft",
+  "type": "choice",
+  "prompt": "____ I need is a long holiday.",
+  "options": [
+   "Which",
+   "It",
+   "What",
+   "That"
+  ],
+  "answer": [
+   "What"
+  ],
+  "explanation": "Псевдорасщеплённое предложение: What I need is… = «Что мне нужно, так это…»; what = «то, что»."
+ },
+ {
+  "id": "pl-c1-05",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "cleft",
+  "type": "choice",
+  "prompt": "It was only when I got home ____ I realised I'd lost my wallet.",
+  "options": [
+   "when",
+   "which",
+   "then",
+   "that"
+  ],
+  "answer": [
+   "that"
+  ],
+  "explanation": "В конструкции It was… that выделяемая часть (only when I got home) всегда связывается с остатком через that."
+ },
+ {
+  "id": "pl-c1-06",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "subjunctive",
+  "type": "choice",
+  "prompt": "The doctor insisted that he ____ smoking immediately.",
+  "options": [
+   "stop",
+   "stops",
+   "will stop",
+   "to stop"
+  ],
+  "answer": [
+   "stop"
+  ],
+  "explanation": "После insist that в значении требования используется сослагательное наклонение — базовая форма без -s (или should stop)."
+ },
+ {
+  "id": "pl-c1-07",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "subjunctive",
+  "type": "choice",
+  "prompt": "If need ____, we can postpone the meeting.",
+  "options": [
+   "being",
+   "be",
+   "is",
+   "been"
+  ],
+  "answer": [
+   "be"
+  ],
+  "explanation": "If need be — застывшее выражение с сослагательным be, «если потребуется»."
+ },
+ {
+  "id": "pl-c1-08",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "participle-clauses",
+  "type": "choice",
+  "prompt": "____ in 1890, the bridge is one of the oldest in the city.",
+  "options": [
+   "Having built",
+   "Being building",
+   "Built",
+   "Building"
+  ],
+  "answer": [
+   "Built"
+  ],
+  "explanation": "Мост построили (пассивное значение), поэтому причастие прошедшего времени Built = Which was built."
+ },
+ {
+  "id": "pl-c1-09",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "participle-clauses",
+  "type": "choice",
+  "prompt": "____ the report, she sent it to her manager.",
+  "options": [
+   "Finished",
+   "Being finished",
+   "To finish",
+   "Having finished"
+  ],
+  "answer": [
+   "Having finished"
+  ],
+  "explanation": "Having + V3 показывает, что одно действие (закончила отчёт) завершилось до другого (отправила), подлежащее то же — she."
+ },
+ {
+  "id": "pl-c1-10",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "advanced-modals",
+  "type": "choice",
+  "prompt": "You ____ me you were coming — I'd have cooked something special!",
+  "options": [
+   "might have told",
+   "must have told",
+   "mustn't have told",
+   "needn't have told"
+  ],
+  "answer": [
+   "might have told"
+  ],
+  "explanation": "Might have + V3 выражает упрёк: «мог бы и сказать». Must have — уверенный вывод, по смыслу не подходит."
+ },
+ {
+  "id": "pl-c1-11",
+  "level": "C1",
+  "skill": "grammar",
+  "topic": "unreal-past",
+  "type": "choice",
+  "prompt": "It's high time the government ____ something about housing prices.",
+  "options": [
+   "will do",
+   "did",
+   "does",
+   "do"
+  ],
+  "answer": [
+   "did"
+  ],
+  "explanation": "После It's high time используется Past Simple с значением настоящего: давно пора что-то сделать."
+ },
+ {
+  "id": "pl-c1-12",
+  "level": "C1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: I'm not going to ____ around the bush — your work hasn't been good enough.",
+  "options": [
+   "walk",
+   "run",
+   "beat",
+   "hit"
+  ],
+  "answer": [
+   "beat"
+  ],
+  "explanation": "Идиома beat around (BrE: about) the bush — «ходить вокруг да около»."
+ },
+ {
+  "id": "pl-c1-13",
+  "level": "C1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The minister's comments have ____ a heated debate.",
+  "options": [
+   "lit",
+   "fired",
+   "burned",
+   "sparked"
+  ],
+  "answer": [
+   "sparked"
+  ],
+  "explanation": "Коллокация spark a debate — «вызвать/спровоцировать дискуссию»; lit, fired, burned с debate не сочетаются."
+ },
+ {
+  "id": "pl-c1-14",
+  "level": "C1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: His explanation was so ____ that nobody could understand what he actually meant.",
+  "options": [
+   "convoluted",
+   "concise",
+   "lucid",
+   "straightforward"
+  ],
+  "answer": [
+   "convoluted"
+  ],
+  "explanation": "Convoluted — «запутанный, замысловатый»; concise, lucid и straightforward означают ясность, что противоречит nobody could understand."
+ },
+ {
+  "id": "pl-c1-15",
+  "level": "C1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: She took the criticism in her ____ and carried on.",
+  "options": [
+   "walk",
+   "stride",
+   "step",
+   "pace"
+  ],
+  "answer": [
+   "stride"
+  ],
+  "explanation": "Идиома take something in one's stride — «спокойно воспринять трудность»; carried on подтверждает спокойную реакцию."
+ },
+ {
+  "id": "pl-c1-16",
+  "level": "C1",
+  "skill": "vocabulary",
+  "topic": "vocabulary",
+  "type": "choice",
+  "prompt": "Choose the word: The success of the project ____ on securing enough funding.",
+  "options": [
+   "insists",
+   "leans",
+   "hinges",
+   "bases"
+  ],
+  "answer": [
+   "hinges"
+  ],
+  "explanation": "Hinge on — «зависеть от (ключевого фактора)». Base требует пассива (is based on), insist on — «настаивать»."
+ },
+ {
+  "id": "pl-c1-17",
+  "level": "C1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что имеет в виду говорящий?",
+  "audio": "Well, it's not that I don't appreciate the offer — it's just that the timing couldn't be worse. Ask me again in a couple of months, and who knows?",
+  "options": [
+   "Принимает предложение",
+   "Окончательно отказывается: предложение ему неинтересно",
+   "Просит перезвонить через пару дней",
+   "Сейчас отказывается, но позже может согласиться"
+  ],
+  "answer": [
+   "Сейчас отказывается, но позже может согласиться"
+  ],
+  "explanation": "Ценит предложение, но время неудачное (the timing couldn't be worse); ask me again… who knows? — оставляет возможность согласиться позже."
+ },
+ {
+  "id": "pl-c1-18",
+  "level": "C1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Как говорящий относится к курсу?",
+  "audio": "Had I known how demanding the course would be, I'd probably have thought twice before signing up — though I can't say I regret it.",
+  "options": [
+   "Курс оказался сложнее, чем он ожидал, но он не жалеет",
+   "Он жалеет, что записался на курс",
+   "Курс оказался легче, чем он думал",
+   "Он собирается бросить курс"
+  ],
+  "answer": [
+   "Курс оказался сложнее, чем он ожидал, но он не жалеет"
+  ],
+  "explanation": "Had I known… I'd have thought twice — курс тяжелее, чем ожидалось; though I can't say I regret it — но сожаления нет."
+ },
+ {
+  "id": "pl-c1-19",
+  "level": "C1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Какой вывод можно сделать?",
+  "audio": "The new manager's proposals, while ambitious on paper, have done little to win over a sceptical workforce.",
+  "options": [
+   "Предложениям не хватает амбициозности",
+   "Сотрудники по-прежнему скептически относятся к предложениям",
+   "Сотрудники поддержали предложения нового менеджера",
+   "Предложения уже успешно выполнены"
+  ],
+  "answer": [
+   "Сотрудники по-прежнему скептически относятся к предложениям"
+  ],
+  "explanation": "Have done little to win over — «мало что сделали, чтобы переубедить»: сотрудники остаются настроены скептически, хотя на бумаге планы амбициозные."
+ },
+ {
+  "id": "pl-c1-20",
+  "level": "C1",
+  "skill": "listening",
+  "topic": "listening",
+  "type": "listening",
+  "prompt": "Прослушай. Что имеет в виду говорящий?",
+  "audio": "I'd hardly call it a disaster, but let's just say the launch didn't go quite as smoothly as we'd hoped.",
+  "options": [
+   "Запуск полностью провалился",
+   "Запуск пришлось отложить",
+   "Запуск прошёл с проблемами, но не катастрофически",
+   "Запуск прошёл идеально"
+  ],
+  "answer": [
+   "Запуск прошёл с проблемами, но не катастрофически"
+  ],
+  "explanation": "I'd hardly call it a disaster — «катастрофой это не назовёшь», но didn't go quite as smoothly — были трудности (типичное британское преуменьшение)."
+ }
+]
